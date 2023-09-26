@@ -1,39 +1,68 @@
+@import '../../tokens/head.scss';
+$pulse-bp-sm: 23.4375rem; // 375px
+$pulse-bp-sm-2: 35rem; // 560px
+$pulse-bp-md: 48rem; // 768px
+$pulse-bp-lg: 60rem; // 960px
+$pulse-bp-xl: 75rem; // 1200px
+$pulse-bp-xxl: 87.5rem; // 1600px
 :root {
     display: block;
 }
 
-.pulse-heading {
+.pulse-c-heading {
     margin: 0;
     padding: 0;
     font-weight: var(--pulse-font-weight-regular);
-    font-family: var(--pulse-font-family-primary);
+    font-family: var(--pulse-font-family-secondary);
     color: var(--pulse-theme-color-content-default);
 }
 
-.pulse-heading--size-xxxl {
-    font-size: var(--pulse-font-size-xxxl);
-}
-
-.pulse-heading--size-xxl {
-    font-size: var(--pulse-font-size-xxl);
-}
-
-.pulse-heading--size-xl {
-    font-size: var(--pulse-font-size-xl);
-}
-
-.pulse-heading--size-l {
-    font-size: var(--pulse-font-size-l);
-}
-
-.pulse-heading--size-m {
-    font-size: var(--pulse-font-size-m);
-}
-
-.pulse-heading--size-s {
-    font-size: var(--pulse-font-size-s);
-}
-
-.pulse-heading--size-xs {
-    font-size: var(--pulse-font-size-xs);
-}
+/**
+ * Heading component
+ */
+.pulse-c-heading {
+    margin: 0;
+  }
+  
+  /**
+   * Heading with headline-lg preset applied
+   */
+  .pulse-c-heading--headline-lg {
+    @include pulse-theme-typography-headline-lg();
+  }
+  
+  /**
+   * Heading with headline preset applied
+   */
+  .pulse-c-heading--headline {
+    @include pulse-theme-typography-headline();
+  }
+  
+  /**
+   * Heading with headline-sm preset applied
+   */
+  .pulse-c-heading--headline-sm {
+    @include pulse-theme-typography-headline-sm();
+  }
+  
+  /**
+   * Heading with title-lg preset applied
+   */
+  .pulse-c-heading--title-lg {
+    @include pulse-theme-typography-title-lg();
+  }
+  
+  /**
+   * Heading with title preset applied
+   */
+  .pulse-c-heading--title {
+    @include pulse-theme-typography-title();
+  }
+  
+  /**
+   * Heading with title-sm preset applied
+   */
+  .pulse-c-heading--title-sm {
+    @include pulse-theme-typography-title-sm();
+  }
+  

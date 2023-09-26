@@ -19,13 +19,19 @@ export class PulseHeading extends LitElement {
   tagName: "h1" | "h2" | "h3" | "h4" | "h5" | "h6" = "h1";
 
   @property()
-  size: "sm" | "md" | "lg" | "xl" | "xxl" | "xxxl" = "xxxl";
+  variant?:
+    | "headline-lg"
+    | "headline"
+    | "headline-sm"
+    | "title-lg"
+    | "title"
+    | "title-sm" = "headline";
 
   render() {
     const classes = {
-      "pulse-heading": true,
-      [`pulse-heading--tag-${this.tagName}`]: true,
-      [`pulse-heading--size-${this.size}`]: true,
+      "pulse-c-heading": true,
+      [`pulse-c-heading--tag-${this.tagName}`]: true,
+      [`pulse-c-heading--${this.variant}`]: true,
     };
     switch (this.tagName) {
       case "h1":
