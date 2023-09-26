@@ -1,12 +1,4 @@
 {
-  "font-family": {
-    "primary": {
-      "value": "sans-serif"
-    },
-    "secondary": {
-      "value": "sans-serif"
-    }
-  },
   "font-size": {
     "xs": {
       "value": "0.75rem"
@@ -27,10 +19,10 @@
       "value": "1.5rem"
     },
     "xl": {
-      "value": "2rem"
+      "value": "1.6875rem"
     },
     "xxl": {
-      "value": "3rem"
+      "value": "2.625rem"
     },
     "xxxl": {
       "value": "4rem"
@@ -70,11 +62,11 @@
     }
   },
   "font-family": {
-    "heading": {
+    "primary": {
       "value": "Majer"
     },
-    "body": {
-      "value": "sans-serif"
+    "secondary": {
+      "value": "Montserrat"
     }
   }
 }

@@ -33,10 +33,10 @@
         },
         "knockout-brand": {
           "@": {
-            "value": "{color.brand.blue.100}"
+            "value": "{color.brand.magenta}"
           },
           "hover": {
-            "value": "{color.brand.blue.300}"
+            "value": "{color.brand.magenta}"
           }
         },
         "brand": {
