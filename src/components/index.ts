@@ -1,1 +1,2 @@
-export * from './heading/heading';
+import "./index.scss";
+export * from "./heading/heading";

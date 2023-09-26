@@ -1,3 +1,39 @@
-h1 {
-    color: green;
+:root {
+    display: block;
+}
+
+.pulse-heading {
+    margin: 0;
+    padding: 0;
+    font-weight: var(--pulse-font-weight-regular);
+    font-family: var(--pulse-font-family-heading);
+    color: var(--pulse-theme-color-content-default);
+}
+
+.pulse-heading--size-xxxl {
+    font-size: var(--pulse-font-size-xxxl);
+}
+
+.pulse-heading--size-xxl {
+    font-size: var(--pulse-font-size-xxl);
+}
+
+.pulse-heading--size-xl {
+    font-size: var(--pulse-font-size-xl);
+}
+
+.pulse-heading--size-l {
+    font-size: var(--pulse-font-size-l);
+}
+
+.pulse-heading--size-m {
+    font-size: var(--pulse-font-size-m);
+}
+
+.pulse-heading--size-s {
+    font-size: var(--pulse-font-size-s);
+}
+
+.pulse-heading--size-xs {
+    font-size: var(--pulse-font-size-xs);
 }

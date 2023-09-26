@@ -1,49 +1,69 @@
 {
   "color": {
     "brand": {
+      "magenta": {
+        "value": "#DB45A8"
+      },
       "blue": {
-        "value": "#0000ff"
-      },
-      "blue-light": {
-        "value": "#6666ff"
-      },
-      "blue-dark": {
-        "value": "#00007f"
+        "100": {
+          "value": "#EFF6FA"
+        },
+        "200": {
+          "value": "#CDE5F1"
+        },
+        "300": {
+          "value": "#ABD3E7"
+        },
+        "400": {
+          "value": "#89C1DD"
+        },
+        "500": {
+          "value": "#68AFD3"
+        },
+        "600": {
+          "value": "#449DC9"
+        },
+        "700": {
+          "value": "#2382B2"
+        },
+        "800": {
+          "value": "#195B7C"
+        },
+        "900": {
+          "value": "#0E3549"
+        }
       }
     },
     "neutral": {
       "white": {
         "value": "#ffffff"
       },
-      "02": {
-        "value": "#f9f9f9"
+      "100": {
+        "value": "#F1F1F2"
       },
-      "06": {
-        "value": "#efefef"
+      "200": {
+        "value": "#D0D2D5"
       },
-      "09": {
-        "value": "#e1e1e6"
+      "300": {
+        "value": "#B3B6BB"
       },
-      "11": {
-        "value": "#e3e3e4"
+      "400": {
+        "value": "#9699A0"
       },
-      "15": {
-        "value": "##d8d8d8"
+      "500": {
+        "value": "#7A7E87"
       },
-      "33": {
-        "value": "#a7a9ac"
+      "600": {
+        "value": "#61646B"
       },
-      "40": {
-        "value": "#939598"
+      "700": {
+        "value": "#484A4F"
       },
-      "50": {
-        "value": "#808080"
+      "800": {
+        "value": "#313337"
       },
-      "60": {
-        "value": "#666666"
-      },
-      "83": {
-        "value": "#2b2b2b"
+      "900": {
+        "value": "#263238"
       },
       "black": {
         "value": "#000000"

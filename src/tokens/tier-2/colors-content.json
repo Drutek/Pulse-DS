@@ -1,0 +1,101 @@
+{
+  "theme": {
+    "color": {
+      "content": {
+        "default": {
+          "@": {
+            "value": "{color.neutral.900}"
+          },
+          "hover": {
+            "value": "{color.neutral.black}"
+          }
+        },
+        "disabled": {
+          "@": {
+            "value": "{color.neutral.600}"
+          }
+        },
+        "subtle": {
+          "@": {
+            "value": "{color.neutral.500}"
+          },
+          "hover": {
+            "value": "{color.neutral.600}"
+          }
+        },
+        "knockout": {
+          "@": {
+            "value": "{color.neutral.white}"
+          },
+          "hover": {
+            "value": "{color.neutral.white}"
+          }
+        },
+        "knockout-brand": {
+          "@": {
+            "value": "{color.brand.blue.100}"
+          },
+          "hover": {
+            "value": "{color.brand.blue.300}"
+          }
+        },
+        "brand": {
+          "@": {
+            "value": "{color.brand.blue.700}"
+          },
+          "hover": {
+            "value": "{color.brand.blue.900}"
+          }
+        },
+        "utility": {
+          "information": {
+            "@": {
+              "value": "{color.other.blue}"
+            },
+            "hover": {
+              "value": "{color.other.blue}"
+            }
+          },
+          "success": {
+            "@": {
+              "value": "{color.other.green}"
+            },
+            "hover": {
+              "value": "{color.other.green}"
+            }
+          },
+          "warning": {
+            "@": {
+              "value": "{color.other.yellow}"
+            },
+            "hover": {
+              "value": "{color.other.yellow}"
+            }
+          },
+          "error": {
+            "@": {
+              "value": "{color.other.red}"
+            },
+            "hover": {
+              "value": "{color.other.red}"
+            }
+          }
+        },
+        "link": {
+          "@": {
+            "value": "{color.brand.blue.700}"
+          },
+          "hover": {
+            "value": "{color.brand.blue.900}"
+          },
+          "active": {
+            "value": "{color.brand.blue.900}"
+          },
+          "visited": {
+            "value": "{color.brand.blue.600}"
+          }
+        }
+      }
+    }
+  }
+}

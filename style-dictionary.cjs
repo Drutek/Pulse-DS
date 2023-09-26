@@ -20,7 +20,7 @@ const config = {
     platforms: {
       css: {
         transformGroup: 'css/pulse',  // Use the custom transform group
-        buildPath: "dist/scss/",
+        buildPath: "dist/css/",
         files: [{
           destination: "_variables.css",
           format: "css/variables",
