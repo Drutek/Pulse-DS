@@ -89,13 +89,13 @@
           "value": "{font-weight.400}"
         },
         "font-size": {
-          "value": "{font-size.48}"
+          "value": "{font-size.64}"
         },
         "line-height": {
           "value": "{line-height.56}"
         },
         "letter-spacing": {
-          "value": "-1.5px"
+          "value": "normal"
         },
         "text-transform": {
           "value": "none"
@@ -109,7 +109,7 @@
           "value": "{theme.typography.headline-lg.font-weight}"
         },
         "font-size": {
-          "value": "{font-size.40}"
+          "value": "{font-size.48}"
         },
         "line-height": {
           "value": "{line-height.48}"
@@ -129,13 +129,13 @@
           "value": "{font-weight.400}"
         },
         "font-size": {
-          "value": "{font-size.40}"
+          "value": "{font-size.42}"
         },
         "line-height": {
           "value": "{line-height.48}"
         },
         "letter-spacing": {
-          "value": "-1.5px"
+          "value": "normal"
         },
         "text-transform": {
           "value": "none"
@@ -149,7 +149,7 @@
           "value": "{theme.typography.headline.font-weight}"
         },
         "font-size": {
-          "value": "{font-size.32}"
+          "value": "{font-size.34}"
         },
         "line-height": {
           "value": "{line-height.40}"
@@ -169,13 +169,13 @@
           "value": "{font-weight.600}"
         },
         "font-size": {
-          "value": "{font-size.32}"
+          "value": "{font-size.28}"
         },
         "line-height": {
           "value": "{line-height.40}"
         },
         "letter-spacing": {
-          "value": "-1px"
+          "value": "normal"
         },
         "text-transform": {
           "value": "none"
@@ -195,7 +195,7 @@
           "value": "{line-height.36}"
         },
         "letter-spacing": {
-          "value": "-0.5px"
+          "value": "normal"
         },
         "text-transform": {
           "value": "{theme.typography.headline-sm.text-transform}"
