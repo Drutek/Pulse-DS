@@ -1,0 +1,87 @@
+{
+  "color": {
+    "brand": {
+      "blue": {
+        "value": "#0000ff"
+      },
+      "blue-light": {
+        "value": "#6666ff"
+      },
+      "blue-dark": {
+        "value": "#00007f"
+      }
+    },
+    "neutral": {
+      "white": {
+        "value": "#ffffff"
+      },
+      "02": {
+        "value": "#f9f9f9"
+      },
+      "06": {
+        "value": "#efefef"
+      },
+      "09": {
+        "value": "#e1e1e6"
+      },
+      "11": {
+        "value": "#e3e3e4"
+      },
+      "15": {
+        "value": "##d8d8d8"
+      },
+      "33": {
+        "value": "#a7a9ac"
+      },
+      "40": {
+        "value": "#939598"
+      },
+      "50": {
+        "value": "#808080"
+      },
+      "60": {
+        "value": "#666666"
+      },
+      "83": {
+        "value": "#2b2b2b"
+      },
+      "black": {
+        "value": "#000000"
+      }
+    },
+    "transparent": {
+      "25": {
+        "value": "rgba(0, 0, 0, .25)"
+      },
+      "90": {
+        "value": "rgba(0, 0, 0, .9)"
+      }
+    },
+    "other": {
+      "blue": {
+        "value": "#00539b"
+      },
+      "blue-light": {
+        "value": "#dff1ff"
+      },
+      "green": {
+        "value": "#377331"
+      },
+      "green-light": {
+        "value": "#e6f3e5"
+      },
+      "yellow": {
+        "value": "#AF851A"
+      },
+      "yellow-light": {
+        "value": "#fff5cc"
+      },
+      "red": {
+        "value": "#d50032"
+      },
+      "red-light": {
+        "value": "#ffeae6"
+      }
+    }
+  }
+}

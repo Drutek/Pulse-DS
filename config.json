@@ -1,0 +1,22 @@
+{
+  "source": ["src/tokens/**/*.json"],
+  "platforms": {
+    "css": {
+      "transformGroup": "scss",
+      "buildPath": "dist/scss/",
+      "files": [{
+        "destination": "_variables.css",
+        "format": "css/variables",
+        "transform": {
+          "type": "name",
+          "options": {
+            "name": "pulse-$1"
+          }
+        }
+      }],
+      "options": {
+        "outputReferences": true
+      }
+    }
+  }
+}
