@@ -16,7 +16,7 @@ type Story = StoryObj;
 export const HeadlineLG: Story = {
   render: () =>
     html`<pulse-heading variant="headline-lg"
-      >Stay on top of things</pulse-heading
+      >Stay on top of things<template slot="two">test</template></pulse-heading
     >`,
 };
 

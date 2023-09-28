@@ -35,7 +35,9 @@ export class PulseHeading extends LitElement {
     };
     switch (this.tagName) {
       case "h1":
-        return html`<h1 class=${classMap(classes)}><slot></slot></h1>`;
+        return html`<h1 class=${classMap(classes)}>
+          <slot></slot><slot name="two"></slot>
+        </h1>`;
       case "h2":
         return html`<h2 class=${classMap(classes)}><slot></slot></h2>`;
       case "h3":
