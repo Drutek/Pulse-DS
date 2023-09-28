@@ -1,0 +1,50 @@
+.pulse-c-button {
+    display: flex;
+    align-items: center;
+    padding: 14px 32px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    text-transform: uppercase;
+    gap: 8px;
+}
+
+.pulse-c-button--primary {
+    background: var(--pulse-theme-color-content-default);
+    color: var(--pulse-color-neutral-white);
+    border: 1px solid var(--pulse-theme-color-content-default);
+    border-radius: 8px;
+    &:hover {
+        background: darken(#263238, 5%);
+    }
+}
+
+.pulse-c-button--secondary {
+    background: var(--pulse-color-neutral-white);
+    color: var(--pulse-theme-color-content-default);
+    border: 1px solid  var(--pulse-theme-color-content-default);
+    border-radius: 8px;
+    &:hover {
+        background: darken(#ffffff, 5%);
+    }
+}
+
+.pulse-c-button--lg {
+    padding: 28px 58px;
+    font-size: 20px;
+    font-family: 'Majer', sans-serif;
+    max-height: 74px; // Not sure how to handle this right with the icon.
+}
+
+.pulse-c-button--full-width {
+    width: 100%;
+    text-align: center;
+}
+
+
+::slotted([slot="icon"]) {
+    height: 30px;
+    width: 30px;
+}
