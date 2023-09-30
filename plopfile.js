@@ -8,7 +8,7 @@ export default function (plop) {
         }, {
             type: 'list',
             name: 'category',
-            choices: ['Layout & Containers', 'Typography', 'Interactive', 'Data Display', 'Navigation'],
+            choices: ['Layout & Containers', 'Typography', 'Interactive', 'Data Display', 'Navigation', 'Global'],
             message: 'Component category please',
         }],
         actions: [{
