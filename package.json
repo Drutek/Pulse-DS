@@ -1,5 +1,5 @@
 {
-  "name": "pulse-ds",
+  "name": "@drutek/pulse-ds",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,7 +13,7 @@
     "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
     "chromatic": "npx chromatic",
     "generate": "plop",
-    "prestorybook:test": "npm run build-storybook",
+    "prestorybook:test": "npm run build && npm run build-storybook",
     "storybook:test": "concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"http-server storybook-static --port 6006 --silent\" \"sh -c 'while ! nc -z localhost 6006; do sleep 1; done; test-storybook'\""
   },
   "dependencies": {
