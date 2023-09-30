@@ -9,6 +9,11 @@ $pulse-bp-xxl: 87.5rem; // 1600px
     box-sizing: border-box;
 }
 
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
 img {
     max-width: 100%;
 }
