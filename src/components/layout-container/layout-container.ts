@@ -23,12 +23,12 @@ export class PulseLayoutContainer extends LitElement {
   }
 }
 
-if (customElements.get("ds-layout-container") === undefined) {
-  customElements.define("ds-layout-container", PulseLayoutContainer);
+if (customElements.get("pulse-layout-container") === undefined) {
+  customElements.define("pulse-layout-container", PulseLayoutContainer);
 }
 
 declare global {
   interface HTMLElementTagNameMap {
-    "ds-layout-container": PulseLayoutContainer;
+    "pulse-layout-container": PulseLayoutContainer;
   }
 }

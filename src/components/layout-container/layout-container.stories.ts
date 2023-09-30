@@ -7,6 +7,6 @@ export default {
 };
 
 export const Default = () =>
-  html`<ds-layout-container>
+  html`<pulse-layout-container>
     <f-po>Layout Container</f-po>
-  </ds-layout-container>`;
+  </pulse-layout-container>`;
