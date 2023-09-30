@@ -51,5 +51,8 @@
     "wait-on": "^7.0.1"
   },
   "readme": "ERROR: No README data found!",
-  "_id": "pulse-ds@0.0.0"
+  "_id": "pulse-ds@0.0.0",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/@drutek"
+  }
 }
