@@ -1,0 +1,34 @@
+@import '../../tokens/head.scss';
+.pulse-c-contact-card {
+    padding-left: 1rem;
+    display: flex;
+    gap: 12px;
+    &::before {
+        content: '';
+        border: 2px solid var(--pulse-theme-color-content-knockout-brand);
+        background-color: var(--pulse-theme-color-content-knockout-brand);
+        border-radius: 0.75rem;
+    }
+}
+
+.pulse-c-contact-card__content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    line-height: 1;
+}
+
+.pulse-c-contact-card__email {
+    @include pulse-theme-typography-label;
+    line-height: 1;
+}
+
+.pulse-c-contact-card__phone {
+    @include pulse-theme-typography-label-sm;
+    line-height: 1;
+}
+
+.pulse-c-contact-card__name {
+    @include pulse-theme-typography-label-lg;
+    line-height: 1;
+}
