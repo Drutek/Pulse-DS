@@ -4,6 +4,7 @@ import { unsafeHTML } from "lit/directives/unsafe-html.js";
 
 import { classMap } from "lit/directives/class-map.js";
 import { Logo } from "./defaultLogo.ts";
+import { newLogo } from "./newLogo.ts";
 
 import style from "./logo.scss?inline";
 
@@ -14,13 +15,18 @@ export class PulseLogo extends LitElement {
   @property()
   size: "lg" | "md" | "sm" = "md";
 
+  @property()
+  version: "default" | "new" = "default";
+
   render() {
     const classes = {
       "pulse-c-logo": true,
       [`pulse-c-logo--${this.size}`]: true,
     };
     return html`<div class="${classMap(classes)}">
-      <slot>${unsafeHTML(Logo)}</slot>
+      <slot>
+        ${this.version == "new" ? unsafeHTML(newLogo) : unsafeHTML(Logo)}
+      </slot>
     </div>`;
   }
 }
