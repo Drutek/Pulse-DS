@@ -2,7 +2,7 @@ import { html } from "lit";
 import "./layout-container";
 
 export default {
-  title: "Molecules/Layout & Containers/Layout Container",
+  title: "Layout & Containers/Layout Container",
   component: "layout-container",
 };
 

@@ -7,7 +7,7 @@ import { html } from "lit";
 
 const meta: Meta = {
   component: "pulse-heading",
-  title: "Components/Heading",
+  title: "Typography/Heading",
 };
 export default meta;
 

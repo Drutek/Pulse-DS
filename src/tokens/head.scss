@@ -4,4 +4,12 @@ $pulse-bp-md: 48rem; // 768px
 $pulse-bp-lg: 60rem; // 960px
 $pulse-bp-xl: 75rem; // 1200px
 $pulse-bp-xxl: 87.5rem; // 1600px
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
 @import 'typography-usage.scss';

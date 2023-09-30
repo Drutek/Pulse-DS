@@ -5,7 +5,7 @@ import { html } from "lit";
 
 const meta: Meta = {
   component: "pulse-button",
-  title: "Components/Button",
+  title: "Interactive/Button",
 };
 
 export default meta;
