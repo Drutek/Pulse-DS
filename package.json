@@ -13,7 +13,8 @@
     "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
     "chromatic": "npx chromatic",
     "generate": "plop",
-    "test-storybook": "test-storybook"
+    "prestorybook:test": "npm run build-storybook",
+    "storybook:test": "concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"http-server storybook-static --port 6006 --silent\" \"sh -c 'while ! nc -z localhost 6006; do sleep 1; done; test-storybook'\""
   },
   "dependencies": {
     "lit": "^2.7.6"
@@ -32,9 +33,13 @@
     "@typescript-eslint/eslint-plugin": "^6.7.3",
     "@typescript-eslint/parser": "^6.7.3",
     "chromatic": "^7.2.0",
+    "concurrently": "^8.2.1",
     "eslint": "^8.50.0",
     "eslint-config-prettier": "^9.0.0",
     "eslint-plugin-prettier": "^5.0.0",
+    "http-server": "^14.1.1",
+    "netcat": "^1.5.0",
+    "playwright": "^1.38.1",
     "plop": "^4.0.0",
     "prettier": "3.0.3",
     "react": "^18.2.0",
@@ -42,7 +47,8 @@
     "storybook": "^7.4.5",
     "style-dictionary": "^3.8.0",
     "typescript": "^5.0.2",
-    "vite": "^4.4.5"
+    "vite": "^4.4.5",
+    "wait-on": "^7.0.1"
   },
   "readme": "ERROR: No README data found!",
   "_id": "pulse-ds@0.0.0"
