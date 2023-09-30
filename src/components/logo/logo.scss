@@ -3,9 +3,6 @@
     width: 10rem;
     .pulse-c-logo--lg & {
         width: 20rem;
-        ::slotted(svg) {
-            width: 20rem;
-        }
     }
 
     .pulse-c-logo--sm & {
