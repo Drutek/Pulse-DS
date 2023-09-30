@@ -6,7 +6,7 @@ import { PulseFormElement } from "../PulseFormElement";
 import style from "./button.scss?inline";
 
 @customElement("pulse-button")
-class PulseButton extends PulseFormElement {
+export class PulseButton extends PulseFormElement {
   static styles = unsafeCSS(style);
   static formAssociated = true;
   @property()

@@ -1,0 +1,17 @@
+
+/*------------------------------------*\
+    #LAYOUT CONTAINER
+\*------------------------------------*/
+
+/**
+ * Layout Container
+ * 1) Caps the width of the content to the maximum width
+ *    and centers the container
+ */
+.pulse-c-layout-container {
+  width: 100%;
+  max-width: var(--pulse-l-max-width);
+  padding-right: 16px;
+  padding-left: 16px;
+  margin: 0 auto;
+}
