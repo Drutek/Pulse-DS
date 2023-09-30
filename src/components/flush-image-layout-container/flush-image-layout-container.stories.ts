@@ -315,16 +315,21 @@ const svgExample = () =>
 
 export const Primary: Story = {
   render: () =>
-    html` <pulse-flush-image-layout-container>
-      ${svgExample()}
-      <div>
-        adsf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf adssf
-        adssf adssf adssf adssf adssf adssf adsfd
-      </div>
-    </pulse-flush-image-layout-container>`,
+    html`<pulse-flush-image-layout-container>
+        ${svgExample()}
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto
+          neque, facere corporis repudiandae voluptas quibusdam eaque quisquam
+          obcaecati ratione veritatis eligendi voluptatum dolorum! Ad, quod
+          commodi sapiente fugiat facere ullam.
+        </p>
+      </pulse-flush-image-layout-container>
+      <pulse-layout-container>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto
+          neque, facere corporis repudiandae voluptas quibusdam eaque quisquam
+          obcaecati ratione veritatis eligendi voluptatum dolorum! Ad, quod
+          commodi sapiente fugiat facere ullam.
+        </p></pulse-layout-container
+      > `,
 };

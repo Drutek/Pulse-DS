@@ -14,11 +14,12 @@ export class PulseFlushImageLayoutContainer extends LitElement {
     };
 
     return html`<div class="${classMap(classes)}">
-      <div class="container">
-        <slot name="image"></slot>
-        <div class="content">
-          <slot></slot>
-        </div>
+      <slot
+        class="pulse-c-flush-image-layout-container__image"
+        name="image"
+      ></slot>
+      <div class="grid-content">
+        <slot></slot>
       </div>
     </div>`;
   }
