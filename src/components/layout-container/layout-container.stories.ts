@@ -6,7 +6,7 @@ export default {
   component: "layout-container",
 };
 
-export const Default = (args) =>
+export const Default = () =>
   html`<ds-layout-container>
     <f-po>Layout Container</f-po>
   </ds-layout-container>`;
