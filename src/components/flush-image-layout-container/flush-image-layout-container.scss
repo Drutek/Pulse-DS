@@ -1,0 +1,23 @@
+:root {
+  display: block;
+}
+
+.pulse-c-flush-image-layout-container {
+  --pulse-l-max-width: 70rem;
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  width: 100vw;
+
+  //   ::slotted(svg) {
+  //     border: 5px dotted pink;
+  //   }
+
+  .content {
+    grid-column: 2;
+    padding-right: calc((100vw - var(--pulse-l-max-width)) / 2 - 16px);
+
+    border: 5px dotted limegreen;
+  }
+}
