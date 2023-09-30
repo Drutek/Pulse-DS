@@ -19,10 +19,10 @@ jobs:
           registry-url: "https://npm.pkg.github.com"
 
       - name: Update version number in package.json
-        id: update-version
         run: |
-          NEW_VERSION=${{ github.ref }}
-          jq '.version = "'"$NEW_VERSION"'"' package.json > package.json.tmp
+          VERSION=${{ github.ref }} 
+          VERSION=${VERSION#refs/tags/}
+          jq '.version = "'"$VERSION"'"' package.json > package.json.tmp
           mv package.json.tmp package.json
 
       - name: Install dependencies
