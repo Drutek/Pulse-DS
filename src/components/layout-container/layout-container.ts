@@ -1,6 +1,7 @@
-import { LitElement, html, unsafeCSS, property } from "lit";
+import { LitElement, html, unsafeCSS } from "lit";
 import styles from "./layout-container.scss?inline";
 import { classMap } from "lit/directives/class-map.js";
+import { property } from "lit/decorators.js";
 
 /**
  * @slot - The contents of the layout container
