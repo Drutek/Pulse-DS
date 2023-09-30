@@ -7,6 +7,11 @@
   margin: 0;
   padding: 0;
 
+  @media (max-width: 767px) {
+    // just for mobile for now
+    padding-bottom: 8px;
+  }
+
   a {
     text-decoration: none;
     color: var(--pulse-theme-color-content-default);
