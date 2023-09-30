@@ -1,18 +1,18 @@
  @import '../../tokens/head.scss';
- 
+
  .pulse-c-flush-image-layout-container {
-  display: grid;
-  gap: 60px;
-  grid-template-columns: auto 1fr;
-  width: 100%; /* Take up the full width */
-}
+   display: grid;
+   gap: 60px;
+   grid-template-columns: auto 1fr;
+   width: 100%;
+   /* Take up the full width */
+ }
 
-.pulse-c-flush-image-layout-container__grid-image {
-  grid-column: 1;
-}
+ .pulse-c-flush-image-layout-container__grid-image {
+   grid-column: 1;
+ }
 
-.pulse-c-flush-image-layout-container__grid-content {
-  grid-column: 2;
-  padding-right: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
-}
-
+ .pulse-c-flush-image-layout-container__grid-content {
+   grid-column: 2;
+   padding-right: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
+ }
