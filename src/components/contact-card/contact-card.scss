@@ -2,7 +2,7 @@
 .pulse-c-contact-card {
     padding-left: 1rem;
     display: flex;
-    gap: 12px;
+    gap: 0.75rem;
     &::before {
         content: '';
         border: 2px solid var(--pulse-theme-color-content-knockout-brand);
