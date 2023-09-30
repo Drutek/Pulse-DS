@@ -73,6 +73,6 @@ export class PulseLogo extends LitElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    "pulse-logo": Pulselogo;
+    "pulse-logo": PulseLogo;
   }
 }
