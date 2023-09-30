@@ -11,7 +11,8 @@
     "build-storybook": "storybook build",
     "style-dictionary": "node style-dictionary.cjs",
     "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
-    "chromatic": "npx chromatic"
+    "chromatic": "npx chromatic",
+    "generate": "plop"
   },
   "dependencies": {
     "lit": "^2.7.6"

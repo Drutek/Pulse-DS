@@ -7,23 +7,23 @@ export default function (plop) {
             message: 'Component name please'
         }, {
             type: 'list',
-            name: 'type',
+            name: 'category',
             choices: ['Layout & Containers', 'Typography', 'Interactive', 'Data Display', 'Navigation'],
             message: 'Component category please',
         }],
         actions: [{
             type: 'add',
-            path: 'src/component/{{name}}/{{name}}.ts',
+            path: 'src/components/{{kebabCase name }}/{{kebabCase name }}.ts',
             templateFile: 'plop-templates/component.hbs'
         },
         {
             type: 'add',
-            path: 'src/component/{{name}}/{{name}}.stories.ts',
+            path: 'src/components/{{ kebabCase name  }}/{{ kebabCase name }}.stories.ts',
             templateFile: 'plop-templates/stories.hbs'
         },
         {
             type: 'add',
-            path: 'src/component/{{name}}/{{name}}.scss',
+            path: 'src/components/{{ kebabCase name }}/{{ kebabCase name }}.scss',
         }
     ]
     });

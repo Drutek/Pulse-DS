@@ -22,7 +22,6 @@ export class PulseButton extends PulseFormElement {
   text: string;
 
   render() {
-    console.log(this.fullWidth);
     const classes = {
       "pulse-c-button": true,
       [`pulse-c-button--${this.variant}`]: true,

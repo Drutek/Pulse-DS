@@ -1,0 +1,18 @@
+import type { Meta, StoryObj } from "@storybook/web-components";
+import "./{{lowerCase name}}";
+
+import { html } from "lit";
+
+const meta: Meta = {
+  component: "pulse-{{kebabCase name}}",
+  title: "{{ category }}/{{ name}}",
+};
+
+export default meta;
+
+type Story = StoryObj;
+
+export const Primary: Story = {
+  render: () =>
+    html`<pulse-{{kebabCase name}} variant="primary"></pulse-{{kebabCase name}}>`,
+};

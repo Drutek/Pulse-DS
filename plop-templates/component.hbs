@@ -1,0 +1,23 @@
+import { LitElement, html, unsafeCSS } from "lit";
+import { customElement, property } from "lit/decorators.js";
+import { classMap } from "lit/directives/class-map.js";
+
+import style from "./{{ kebabCase name }}.scss?inline";
+
+@customElement("pulse-{{ kebabCase name }}")
+export class Pulse{{ pascalCase name }} extends LitElement {
+    static styles = unsafeCSS(style);
+
+    render() {
+        const classes = {
+            "pulse-c-{{ kebabCase name }}": true,
+        };
+        return html`<div class="${classMap(classes)}"><slot></slot></div>`;
+    }
+}
+
+declare global {
+    interface HTMLElementTagNameMap {
+    "pulse-{{kebabCase name }}": Pulse{{camelCase name }};
+  }
+}
