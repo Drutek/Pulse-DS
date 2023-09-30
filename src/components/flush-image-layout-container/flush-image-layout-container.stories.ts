@@ -309,8 +309,6 @@ const svgExample = () =>
     </defs>
   </svg>`;
 
-//
-
 export const Primary: Story = {
   render: () =>
     html`<pulse-flush-image-layout-container>
@@ -322,6 +320,9 @@ export const Primary: Story = {
           commodi sapiente fugiat facere ullam.
         </p>
       </pulse-flush-image-layout-container>
+
+      <hr style="margin: 50px 0;" />
+
       <pulse-layout-container>
         <p>
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto
