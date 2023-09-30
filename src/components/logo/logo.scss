@@ -1,0 +1,14 @@
+.pulse-c-logo__svg, ::slotted(svg) {
+    max-width: 100%;
+    width: 10rem;
+    .pulse-c-logo--lg & {
+        width: 20rem;
+        ::slotted(svg) {
+            width: 20rem;
+        }
+    }
+
+    .pulse-c-logo--sm & {
+        width: 5rem;
+    }
+}
