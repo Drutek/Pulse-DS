@@ -1,6 +1,8 @@
  @import '../../tokens/head.scss';
 
  .pulse-c-flush-image-layout-container {
+  display: flex;
+  flex-direction: column-reverse;
   @media (min-width: $pulse-bp-md) {
     display: grid;
     gap: 60px;
