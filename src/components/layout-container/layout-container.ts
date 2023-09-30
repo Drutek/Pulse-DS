@@ -1,4 +1,4 @@
-import { LitElement, html, unsafeCSS } from "lit";
+import { LitElement, html, unsafeCSS, property } from "lit";
 import styles from "./layout-container.scss?inline";
 import { classMap } from "lit/directives/class-map.js";
 
@@ -10,9 +10,17 @@ export class PulseLayoutContainer extends LitElement {
     return unsafeCSS(styles);
   }
 
+  @property({ type: Boolean })
+  noLeftPad: boolean;
+
+  @property({ type: Boolean })
+  noRightPad: boolean;
+
   render() {
     const componentClassName = {
       "pulse-c-layout-container": true,
+      "pulse-c-layout-container--no-left-pad": this.noLeftPad,
+      "pulse-c-layout-container--no-right-pad": this.noRightPad,
     };
 
     return html`
