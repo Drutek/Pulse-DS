@@ -16,7 +16,6 @@ const svgExample = () =>
   html`<svg
     slot="image"
     width="555"
-    height="617"
     viewBox="0 0 555 617"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
