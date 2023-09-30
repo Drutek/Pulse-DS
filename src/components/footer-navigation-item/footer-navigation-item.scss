@@ -1,0 +1,26 @@
+:root {
+  display: block;
+}
+
+.pulse-c-footer-navigation-item {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    text-decoration: none;
+    color: var(--pulse-theme-color-content-default);
+    font-family: "Montserrat";
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  a:hover {
+    // @TODO: this color is right, but doesn't seem assigned right
+    color: var(--pulse-color-brand-magenta);
+    text-decoration: underline;
+  }
+}

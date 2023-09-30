@@ -1,0 +1,50 @@
+// @import "../../tokens/head.scss";
+
+:root {
+  display: block;
+}
+.pulse-c-footer {
+  display: grid;
+  grid-template-areas:
+    "left right"
+    "bottom bottom";
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+
+  .left {
+    grid-area: left;
+  }
+
+  .right {
+    grid-area: right;
+  }
+
+  .bottom {
+    grid-area: bottom;
+  }
+
+  @media (max-width: 767px) {
+    grid-template-areas:
+      "left"
+      "right"
+      "bottom";
+    grid-template-columns: 1fr;
+
+    .left,
+    .right,
+    .bottom {
+      width: 100%;
+    }
+  }
+}
+
+// general typography rules
+
+.pulse-c-footer {
+  color: var(--263238, #263238);
+  font-family: "Montserrat";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px; /* 157.143% */
+}

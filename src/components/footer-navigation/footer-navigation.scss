@@ -1,0 +1,28 @@
+// @import "../../tokens/head.scss";
+
+:root {
+  display: block;
+}
+
+.pulse-c-footer-navigation {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+.pulse-c-footer-navigation--cols-two {
+  @media (min-width: 768px) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+}
+
+.pulse-c-footer-navigation--cols-three {
+  @media (min-width: 768px) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
