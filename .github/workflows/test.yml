@@ -1,0 +1,31 @@
+name: Test Storybook
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    name: Run Storybook Tests
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18.x]
+    steps:
+      - id: checkout
+        uses: actions/checkout@v2
+      - id: setup-node
+        name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v2
+        with:
+          node-version: ${{ matrix.node-version }}
+      - id: install-deps
+        name: Install dependencies
+        run: npm ci
+      - id: run-test-storybook
+        name: Run test-storybook
+        run: npm run test-storybook
