@@ -1,0 +1,51 @@
+@import './../../tokens/head.scss';
+
+* {
+    box-sizing: border-box;
+}
+.pulse-c-site-header {
+    box-shadow: 0px 0.25rem 0.375rem 0px rgba(0, 0, 0, 0.10);
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+.pulse-c-site-header__wrapper {
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width: $pulse-bp-md) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+    }
+}
+
+.pulse-c-site-header__upper-header {
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    @media (min-width: $pulse-bp-md) {
+        display: block;
+        gap: 4rem;
+    }
+}
+
+.pulse-c-site-header__hamburger-trigger {
+    all: unset;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.pulse-c-site-header__lower-header {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-in-out;
+    .pulse-c-site-header--open & {
+        max-height: 200px;
+    }
+
+    @media (min-width: $pulse-bp-md) {
+        max-height: none;
+        display: block;
+    }
+}

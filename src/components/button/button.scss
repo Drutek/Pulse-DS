@@ -1,5 +1,5 @@
 .pulse-c-button {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     padding: 14px 32px;
@@ -10,6 +10,7 @@
     transition: all 0.2s ease-in-out;
     text-transform: uppercase;
     gap: 8px;
+    text-decoration: none;
 }
 
 .pulse-c-button--primary {
