@@ -3,7 +3,7 @@
  .pulse-c-flush-image-layout-container {
   display: flex;
   flex-direction: column-reverse;
-  @media (min-width: $pulse-bp-md) {
+  @media (min-width: $pulse-bp-lg) {
     display: grid;
     gap: 60px;
     grid-template-columns: auto 1fr;
@@ -22,7 +22,7 @@
  }
 
  .pulse-c-flush-image-layout-container__grid-content {
-  @media (min-width: $pulse-bp-md) {
+  @media (min-width: $pulse-bp-lg) {
     grid-column: 2;
     padding-left: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
   }
