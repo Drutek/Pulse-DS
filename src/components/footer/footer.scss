@@ -3,6 +3,7 @@
 :root {
   display: block;
 }
+
 .pulse-c-footer {
   display: grid;
   grid-template-areas:
@@ -36,6 +37,14 @@
       width: 100%;
     }
   }
+}
+
+// @TODO: discuss pattern
+
+::slotted([slot="about"]) {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 // general typography rules

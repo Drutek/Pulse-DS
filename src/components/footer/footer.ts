@@ -17,7 +17,7 @@ export class PulseFooter extends LitElement {
         <slot name="navigation"></slot>
       </div>
       <div class="right">
-        <slot></slot>
+        <slot name="about"></slot>
       </div>
       <div class="bottom">
         <slot class="copyright" name="copyright"></slot>

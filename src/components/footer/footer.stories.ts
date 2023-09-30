@@ -51,15 +51,20 @@ const footerMarkup = (cols = "two") => html`
         link="#terms"
       ></pulse-footer-navigation-item>
     </pulse-footer-navigation>
-    <div>
+
+    <div slot="about">
       <pulse-logo version="new"></pulse-logo>
-      <p>
+      <div>
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean congue
         nunc vitae finibus posuere. Aenean feugiat iaculis enim eget mattis.
-      </p>
-
-      <!-- kevins card -->
+      </div>
+      <pulse-contact-card
+        name="Charlotte T."
+        phone="+1 (555) 5555"
+        email="number22@example.com"
+      ></pulse-contact-card>
     </div>
+
     <p slot="copyright">Copyright © https://pulseapp.ai</p>
   </pulse-footer>
 `;
