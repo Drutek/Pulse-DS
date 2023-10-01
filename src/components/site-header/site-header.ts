@@ -12,7 +12,6 @@ export class PulseSiteHeader extends LitElement {
   open = false;
 
   private toggle() {
-    console.log("toggle", this.open);
     this.open = !this.open;
   }
   render() {
@@ -26,6 +25,7 @@ export class PulseSiteHeader extends LitElement {
           <div class="pulse-c-site-header__upper-header">
             <a href="/"><slot name="logo"></slot></a>
             <button
+              aria-label="Site Navigation"
               @click="${this.toggle}"
               class="pulse-c-site-header__hamburger-trigger"
             >

@@ -1,4 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/web-components";
+import userEvent from "@testing-library/user-event";
+import { expect } from "@storybook/jest";
 import "./site-header";
 import "../logo/logo";
 import "../primary-navigation/primary-navigation";
@@ -48,4 +50,15 @@ export const Primary: Story = {
           href="/sign-in"
         ></pulse-button> </pulse-button-group
     ></pulse-site-header>`,
+};
+
+Primary.play = async ({ canvasElement }) => {
+  const siteHeader = canvasElement.querySelector("pulse-site-header")!;
+  const hamburgerButton = siteHeader.shadowRoot?.querySelector(
+    ".pulse-c-site-header__hamburger-trigger",
+  ) as HTMLButtonElement | null;
+  if (hamburgerButton) {
+    await userEvent.click(hamburgerButton);
+  }
+  expect(siteHeader.open).toBeTruthy();
 };
