@@ -24,6 +24,7 @@ export default function (plop) {
         {
             type: 'add',
             path: 'src/components/{{ kebabCase name }}/{{ kebabCase name }}.scss',
+            templateFile: 'plop-templates/styles.hbs'
         }
     ]
     });
