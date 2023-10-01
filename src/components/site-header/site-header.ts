@@ -26,6 +26,8 @@ export class PulseSiteHeader extends LitElement {
             <a href="/"><slot name="logo"></slot></a>
             <button
               aria-label="Site Navigation"
+              aria-expanded="${this.open}"
+              aria-controls="site-navigation"
               @click="${this.toggle}"
               class="pulse-c-site-header__hamburger-trigger"
             >
@@ -42,7 +44,7 @@ export class PulseSiteHeader extends LitElement {
               </svg>
             </button>
           </div>
-          <div class="pulse-c-site-header__lower-header">
+          <div class="pulse-c-site-header__lower-header" id="site-navigation">
             <div class="pulse-c-site-header__navigation">
               <slot name="navigation"></slot>
             </div>

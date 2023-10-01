@@ -12,7 +12,9 @@
 .pulse-c-site-header__wrapper {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    .pulse-c-site-header--open & {
+        gap: 1rem;
+    }
     @media (min-width: $pulse-bp-lg) {
         flex-direction: row;
         gap: 0;
