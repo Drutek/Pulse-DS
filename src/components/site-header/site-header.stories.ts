@@ -57,8 +57,14 @@ Primary.play = async ({ canvasElement }) => {
   const hamburgerButton = siteHeader.shadowRoot?.querySelector(
     ".pulse-c-site-header__hamburger-trigger",
   ) as HTMLButtonElement | null;
-  if (hamburgerButton) {
-    await userEvent.click(hamburgerButton);
-  }
+
+  await userEvent.click(hamburgerButton!);
+
   expect(siteHeader.open).toBeTruthy();
+  expect(hamburgerButton?.getAttribute("aria-expanded")).toBe("true");
+
+  await userEvent.click(hamburgerButton!);
+
+  expect(siteHeader.open).toBeFalsy();
+  expect(hamburgerButton?.getAttribute("aria-expanded")).toBe("false");
 };
