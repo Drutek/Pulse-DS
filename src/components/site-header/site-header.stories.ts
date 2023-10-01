@@ -4,6 +4,7 @@ import "../logo/logo";
 import "../primary-navigation/primary-navigation";
 import "../primary-navigation-item/primary-navigation-item";
 import "../button/button";
+import "../button-group/button-group";
 
 import { html } from "lit";
 
@@ -35,13 +36,8 @@ export const Primary: Story = {
           href="/contact"
         ></pulse-primary-navigation-item>
       </pulse-primary-navigation>
-      <div
-        style="display: flex; gap: 2rem"
-        class="btn-group-placeholder"
-        slot="utility-navigation"
-      >
+      <pulse-button-group slot="utility-navigation">
         <pulse-button
-          slot="utility-navigation"
           variant="primary"
           href="/sign-up"
           text="Sign Up"
@@ -50,7 +46,6 @@ export const Primary: Story = {
           variant="secondary"
           text="Sign In"
           href="/sign-in"
-          slot="utility-navigation"
-        ></pulse-button></div
+        ></pulse-button> </pulse-button-group
     ></pulse-site-header>`,
 };

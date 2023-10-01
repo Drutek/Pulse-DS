@@ -43,7 +43,9 @@ export class PulseSiteHeader extends LitElement {
             </button>
           </div>
           <div class="pulse-c-site-header__lower-header">
-            <slot name="navigation"></slot>
+            <div class="pulse-c-site-header__navigation">
+              <slot name="navigation"></slot>
+            </div>
             <slot name="utility-navigation"></slot>
           </div>
         </div>
