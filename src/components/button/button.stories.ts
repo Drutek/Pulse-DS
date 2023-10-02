@@ -70,3 +70,12 @@ export const WithIcon: Story = {
       </span>
     </pulse-button>`,
 };
+
+export const AsALink: Story = {
+  render: () =>
+    html`<pulse-button
+      variant="primary"
+      text="Start for free"
+      href="/"
+    ></pulse-button>`,
+};

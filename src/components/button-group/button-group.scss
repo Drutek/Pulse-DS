@@ -1,0 +1,10 @@
+@import '../../tokens/head.scss';
+.pulse-c-button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    @media (min-width: $pulse-bp-md) {
+        flex-direction: row;
+        gap: 2rem;
+    }
+}

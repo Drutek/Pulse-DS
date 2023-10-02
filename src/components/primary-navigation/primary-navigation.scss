@@ -1,0 +1,9 @@
+@import '../../tokens/head.scss';
+.pulse-c-primary-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    @media (min-width: $pulse-bp-lg) {
+        flex-direction: row;
+    }
+}
