@@ -9,7 +9,8 @@ export class PulseFooterNavigationItem extends LitElement {
   static styles = unsafeCSS(style);
 
   // @TODO: Kevin - do we want tradtional HTML or this?
-  @property({ type: String }) text = "";
+  @property()
+  text: string;
   @property({ type: String }) link = "";
 
   @property()
