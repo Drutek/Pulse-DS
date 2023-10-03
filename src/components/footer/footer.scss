@@ -24,7 +24,7 @@
     grid-area: bottom;
   }
 
-  @media (max-width: 767px) {
+  @media (max-width: $pulse-bp-md) {
     grid-template-areas:
       "left"
       "right"
