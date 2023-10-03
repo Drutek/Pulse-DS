@@ -21,13 +21,23 @@ export class PulseButton extends PulseFormElement {
   @property()
   text: string;
 
+  @property()
+  href: string;
+
   render() {
     const classes = {
       "pulse-c-button": true,
       [`pulse-c-button--${this.variant}`]: true,
       [`pulse-c-button--${this.size}`]: true,
+      "pulse-c-button--is-link": this.href,
       "pulse-c-button--full-width": this.fullWidth,
     };
+
+    if (this.href) {
+      return html`<a class="${classMap(classes)}" href="${this.href}">
+        <slot name="icon"></slot>${this.text}
+      </a>`;
+    }
     return html`<button class="${classMap(classes)}">
       <slot name="icon"></slot>${this.text}
     </button>`;
