@@ -383,7 +383,7 @@
       },
       "body": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.400}"
