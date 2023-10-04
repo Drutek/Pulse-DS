@@ -22,7 +22,7 @@ export class PulseHero extends LitElement {
       class="${classMap(classes)}"
       ><slot name="image" slot="image"></slot>
       <div class="pulse-c-hero__body">
-        <pulse-heading>${this.title}</pulse-heading>
+        <pulse-heading class="pulse-c-hero__title">${this.title}</pulse-heading>
         <div class="pulse-c-hero__content">
           <slot name="content"></slot>
         </div>
