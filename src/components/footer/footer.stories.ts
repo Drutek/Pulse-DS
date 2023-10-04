@@ -17,7 +17,7 @@ export default meta;
 
 type Story = StoryObj;
 
-const footerMarkup = (cols = "two") => html`
+export const footerMarkup = (cols = "two") => html`
   <pulse-footer>
     <pulse-footer-navigation cols=${cols} slot="navigation">
       <pulse-footer-navigation-item
@@ -90,7 +90,7 @@ export const ThreeColumn: Story = {
     </div>`,
 };
 
-const svgExample = () =>
+export const svgExample = () =>
   html`<svg
     slot="image"
     width="555"
