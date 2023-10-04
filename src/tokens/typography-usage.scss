@@ -246,3 +246,12 @@
     text-transform: var(--pulse-theme-typography-meta-sm-text-transform) $important;
   }
   
+
+// @TODO: have Kevin review
+
+@mixin pulse-theme-typography-link($important: null) {
+  font-family: var(--pulse-font-family-primary) $important;
+  font-weight: var(--pulse-font-weight-700) $important;
+  font-size: var(--pulse-font-size-13) $important;
+  text-transform: var(--pulse-text-transform-uppercase) $important;
+}
