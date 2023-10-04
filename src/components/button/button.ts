@@ -10,7 +10,7 @@ export class PulseButton extends PulseFormElement {
   static styles = unsafeCSS(style);
   static formAssociated = true;
   @property()
-  variant: "primary" | "secondary" = "primary";
+  variant: "primary" | "secondary" | "danger" = "primary";
 
   @property()
   size: "lg" | "md" | "sm" = "md";
