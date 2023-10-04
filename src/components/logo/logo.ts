@@ -14,13 +14,16 @@ export class PulseLogo extends LitElement {
   @property()
   size: "lg" | "md" | "sm" = "md";
 
+  @property()
+  version: "default" | "new" = "default";
+
   render() {
     const classes = {
       "pulse-c-logo": true,
       [`pulse-c-logo--${this.size}`]: true,
     };
     return html`<div class="${classMap(classes)}">
-      <slot>${unsafeHTML(Logo)}</slot>
+      <slot> ${unsafeHTML(Logo)} </slot>
     </div>`;
   }
 }

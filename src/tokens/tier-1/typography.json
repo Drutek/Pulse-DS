@@ -11,6 +11,9 @@
     "12": {
       "value": "0.75rem"
     },
+    "13": {
+      "value": "0.8125rem"
+    },
     "14": {
       "value": "0.875rem"
     },
@@ -92,11 +95,32 @@
     },
     "600": {
       "value": "600"
+    },
+    "700": {
+      "value": "700"
     }
   },
   "letter-spacing": {
     "sm": {
       "value": "0.5px"
+    }
+  },
+  "font-style": {
+    "normal": {
+      "value": "normal"
+    }
+  },
+  "text-transform": {
+    "uppercase": {
+      "value": "uppercase"
+    }
+  },
+  "text-decoration": {
+    "none": {
+      "value": "none"
+    },
+    "underline": {
+      "value": "underline"
     }
   }
 }

@@ -1,0 +1,32 @@
+@import "../../tokens/head.scss";
+
+:root {
+  display: block;
+}
+
+.pulse-c-footer-navigation-item {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+
+  @media (max-width: $pulse-bp-md) {
+    padding-bottom: 0.5rem;
+  }
+
+  @include pulse-theme-typography-link;
+
+  .pulse-c-footer-navigation-item__link {
+    display: block;
+    @include pulse-theme-typography-label-sm;
+    color: var(--pulse-theme-color-content-default);
+    text-transform: uppercase;
+    text-decoration: none;
+    padding-right: 0.5rem;
+    padding-bottom: calc(0.5rem - 3px);
+    border-bottom: 3px solid transparent;
+
+    &:hover, &.pulse-c-primary-navigation-item--active  {
+        border-bottom: 3px solid var(--pulse-theme-color-content-knockout-brand);
+    }
+  }
+}
