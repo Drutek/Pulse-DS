@@ -1,0 +1,11 @@
+@import '../../tokens/head.scss';
+
+.pulse-c-text-passage {
+    
+}
+
+::slotted(p) {
+    margin-top: 0;
+    margin-bottom: 0;
+    @include pulse-theme-typography-body;
+}

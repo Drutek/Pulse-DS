@@ -1,0 +1,21 @@
+@import '../../tokens/head.scss';
+
+.pulse-c-hero {
+    
+}
+
+.pulse-c-hero__body {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.pulse-c-hero__title {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.pulse-c-hero__content {
+    display: block;
+    margin-bottom: 3rem;
+}
