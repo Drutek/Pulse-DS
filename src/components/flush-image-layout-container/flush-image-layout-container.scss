@@ -8,6 +8,10 @@
     gap: 60px;
     grid-template-columns: auto 1fr;
     width: 100%;
+
+    &.pulse-c-flush-image-layout-container--align-right {
+      grid-template-columns: 1fr auto;
+    }
   }
   /* Take up the full width */
 }
@@ -17,15 +21,25 @@
   max-width: 100%;
 }
 
-.pulse-c-flush-image-layout-container__grid-image {
+.pulse-c-flush-image-layout-container__image {
   grid-column: 1;
+  .pulse-c-flush-image-layout-container--align-right & {
+    grid-column: 2;
+  }
 }
 
-.pulse-c-flush-image-layout-container__grid-content {
+.pulse-c-flush-image-layout-container__content {
   @media (min-width: $pulse-bp-lg) {
     align-self: center;
     grid-column: 2;
+    grid-row: 1;
     padding-left: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
+
+    .pulse-c-flush-image-layout-container--align-right & {
+      grid-column: 1;
+      padding-left: 0;
+      padding-right: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
+    }
 
     // @TODO: what is a better way with props or calc to enforce this:
   }
