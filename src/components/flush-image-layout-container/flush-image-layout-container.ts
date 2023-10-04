@@ -1,5 +1,5 @@
 import { LitElement, html, unsafeCSS } from "lit";
-import { customElement } from "lit/decorators.js";
+import { customElement, property } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 
 import style from "./flush-image-layout-container.scss?inline";
@@ -8,16 +8,22 @@ import style from "./flush-image-layout-container.scss?inline";
 export class PulseFlushImageLayoutContainer extends LitElement {
   static styles = unsafeCSS(style);
 
+  @property({ type: String })
+  align: "left" | "right" = "left";
+
   render() {
     const classes = {
       "pulse-c-flush-image-layout-container": true,
+      "pulse-c-flush-image-layout-container--align-left": this.align === "left",
+      "pulse-c-flush-image-layout-container--align-right":
+        this.align === "right",
     };
 
     return html`<div class="${classMap(classes)}">
       <div class="pulse-c-flush-image-layout-container__image">
         <slot name="image"></slot>
       </div>
-      <div class="pulse-c-flush-image-layout-container__grid-content">
+      <div class="pulse-c-flush-image-layout-container__content">
         <slot></slot>
       </div>
     </div>`;
