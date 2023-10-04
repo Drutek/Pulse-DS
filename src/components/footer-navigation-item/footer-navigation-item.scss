@@ -1,5 +1,5 @@
- @import '../../tokens/head.scss';
- 
+@import "../../tokens/head.scss";
+
 :root {
   display: block;
 }
@@ -10,7 +10,6 @@
   padding: 0;
 
   @media (max-width: $pulse-bp-md) {
-    // just for mobile for now
     padding-bottom: 8px;
   }
 
