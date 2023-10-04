@@ -15,14 +15,18 @@
 
   @include pulse-theme-typography-link;
 
-  a {
-    color: var(--pulse-color-neutral-900);
-    text-decoration: var(--pulse-text-decoration-none);
-    font-weight: 700;
+  .pulse-c-footer-navigation-item__link {
+    display: block;
+    @include pulse-theme-typography-label-sm;
+    color: var(--pulse-theme-color-content-default);
     text-transform: uppercase;
-    &:hover {
-      color: var(--pulse-color-brand-magenta);
-      text-decoration: var(--pulse-text-decoration-underline);
+    text-decoration: none;
+    padding-right: 8px;
+    padding-bottom: 5px;
+    border: 3px solid transparent;
+
+    &:hover, &.pulse-c-primary-navigation-item--active  {
+        border-bottom: 3px solid var(--pulse-theme-color-content-knockout-brand);
     }
   }
 }

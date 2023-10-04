@@ -22,7 +22,9 @@ export class PulseFooterNavigationItem extends LitElement {
     };
     return html`
       <li class="${classMap(classes)}">
-        <a href="${this.link}"> ${this.text} </a>
+        <a class="pulse-c-footer-navigation-item__link" href="${this.link}">
+          ${this.text}
+        </a>
       </li>
     `;
   }
