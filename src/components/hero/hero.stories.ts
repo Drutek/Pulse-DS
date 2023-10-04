@@ -29,10 +29,20 @@ export const Primary: Story = {
         </pulse-text-passage>
       </div>
       <pulse-button-group slot="actions">
-        <pulse-button variant="primary" size="lg" text="Start for free">
+        <pulse-button
+          variant="primary"
+          size="lg"
+          fullwidth
+          text="Start for free"
+        >
           >Button</pulse-button
         >
-        <pulse-button variant="secondary" size="lg" text="Watch video">
+        <pulse-button
+          variant="secondary"
+          size="lg"
+          fullwidth
+          text="Watch video"
+        >
           <svg
             slot="icon"
             width="30"
