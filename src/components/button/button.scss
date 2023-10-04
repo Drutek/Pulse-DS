@@ -11,15 +11,24 @@
     text-transform: uppercase;
     gap: 8px;
     text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid transparent;
 }
 
 .pulse-c-button--primary {
     background: var(--pulse-theme-color-content-default);
     color: var(--pulse-color-neutral-white);
     border: 1px solid var(--pulse-theme-color-content-default);
-    border-radius: 8px;
     &:hover {
         background: darken(#263238, 5%);
+    }
+}
+
+.pulse-c-button--danger {
+    background: var(--pulse-theme-color-content-utility-error);
+    color: var(--pulse-color-neutral-white);
+    &:hover {
+        background: darken(#d32f2f, 5%);
     }
 }
 

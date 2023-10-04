@@ -79,3 +79,8 @@ export const AsALink: Story = {
       href="/"
     ></pulse-button>`,
 };
+
+export const Danger: Story = {
+  render: () =>
+    html`<pulse-button variant="danger" text="Delete"></pulse-button>`,
+};
