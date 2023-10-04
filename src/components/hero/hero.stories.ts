@@ -9,7 +9,7 @@ import { html } from "lit";
 
 const meta: Meta = {
   component: "pulse-hero",
-  title: "Layout &amp; Containers/Hero",
+  title: "Layout & Containers/Hero",
 };
 
 export default meta;
