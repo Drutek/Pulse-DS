@@ -18,6 +18,8 @@
   a {
     color: var(--pulse-color-neutral-900);
     text-decoration: var(--pulse-text-decoration-none);
+    font-weight: 700;
+    text-transform: uppercase;
     &:hover {
       color: var(--pulse-color-brand-magenta);
       text-decoration: var(--pulse-text-decoration-underline);

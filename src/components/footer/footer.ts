@@ -13,13 +13,13 @@ export class PulseFooter extends LitElement {
     };
 
     return html`<div class="${classMap(classes)}">
-      <div class="left">
+      <div class="pulse-c-footer__left">
         <slot name="navigation"></slot>
       </div>
-      <div class="right">
+      <div class="pulse-c-footer__right">
         <slot name="about"></slot>
       </div>
-      <div class="bottom">
+      <div class="pulse-c-footer__bottom">
         <slot class="copyright" name="copyright"></slot>
       </div>
     </div>`;

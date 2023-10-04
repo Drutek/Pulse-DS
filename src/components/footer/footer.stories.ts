@@ -61,13 +61,12 @@ const footerMarkup = (cols = "two") => html`
         nunc vitae finibus posuere. Aenean feugiat iaculis enim eget mattis.
       </div>
       <pulse-contact-card
-        name="Charlotte T."
         phone="+1 (555) 5555"
         email="number22@example.com"
       ></pulse-contact-card>
     </div>
 
-    <p slot="copyright">Copyright © https://pulseapp.ai</p>
+    <p slot="copyright">Copyright &copy; Drutek Inc. 2023</p>
   </pulse-footer>
 `;
 
