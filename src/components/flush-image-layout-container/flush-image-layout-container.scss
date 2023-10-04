@@ -28,6 +28,5 @@
     padding-left: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
 
     // @TODO: what is a better way with props or calc to enforce this:
-    width: 65vw;
   }
 }
