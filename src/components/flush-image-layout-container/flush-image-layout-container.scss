@@ -44,7 +44,7 @@
 .pulse-c-flush-image-layout-container--align-right .pulse-c-flush-image-layout-container__content {
   grid-column: 1;
   padding-right: 0;
-  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2 - 16px); 
+  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2 ); 
 }
 
 
