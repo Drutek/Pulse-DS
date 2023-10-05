@@ -21,6 +21,7 @@
 ::slotted(img),
 ::slotted(svg) {
   max-width: 100%;
+  height: auto;
 }
 
 .pulse-c-flush-image-layout-container__image {
