@@ -423,16 +423,16 @@
       },
       "body-sm": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.400}"
         },
         "font-size": {
-          "value": "{font-size.14}"
+          "value": "{font-size.16}"
         },
         "line-height": {
-          "value": "{line-height.20}"
+          "value": "{line-height.24}"
         },
         "letter-spacing": {
           "value": "normal"
