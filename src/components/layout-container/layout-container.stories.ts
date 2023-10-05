@@ -10,3 +10,8 @@ export const Default = () =>
   html`<pulse-layout-container>
     <f-po>Layout Container</f-po>
   </pulse-layout-container>`;
+
+export const Small = () =>
+  html`<pulse-layout-container size="sm">
+    <f-po>Layout Container</f-po>
+  </pulse-layout-container>`;
