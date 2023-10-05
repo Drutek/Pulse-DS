@@ -112,7 +112,7 @@ export const Primary: Story = {
       </pulse-hero>
       <pulse-layout-container size="sm">
         <pulse-callout-card
-          class="pulse-u-display-block pulse-u-mb-4"
+          class="pulse-u-display-block pulse-u-mb-7"
           variant="primary"
           title="Managing emails and multiple clients need not be so hard"
           ><svg
@@ -156,7 +156,7 @@ export const Primary: Story = {
         </pulse-callout-card>
       </pulse-layout-container>
       <pulse-layout-container>
-        <pulse-grid variant="3up">
+        <pulse-grid variant="3up" class="pulse-u-display-block pulse-u-mb-4">
           <pulse-card title="Card">
             <svg
               slot="image"
