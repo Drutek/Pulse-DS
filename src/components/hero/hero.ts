@@ -19,12 +19,16 @@ export class PulseHero extends LitElement {
     };
     return html`<pulse-flush-image-layout-container
       align="right"
+      gap="none"
       class="${classMap(classes)}"
-      ><slot name="image" slot="image"></slot>
+    >
       <div class="pulse-c-hero__body">
         <pulse-heading class="pulse-c-hero__title">${this.title}</pulse-heading>
         <div class="pulse-c-hero__content">
           <slot name="content"></slot>
+        </div>
+        <div class="pulse-c-hero__image">
+          <slot name="image" slot="image"></slot>
         </div>
         <div class="pulse-c-hero__actions">
           <slot name="actions"></slot>

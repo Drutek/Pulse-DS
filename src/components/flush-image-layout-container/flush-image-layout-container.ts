@@ -11,12 +11,16 @@ export class PulseFlushImageLayoutContainer extends LitElement {
   @property({ type: String })
   align: "left" | "right" = "left";
 
+  @property({ type: String })
+  gap?: "none";
+
   render() {
     const classes = {
       "pulse-c-flush-image-layout-container": true,
       "pulse-c-flush-image-layout-container--align-left": this.align === "left",
       "pulse-c-flush-image-layout-container--align-right":
         this.align === "right",
+      "pulse-c-flush-image-layout-container--gap-none": this.gap === "none",
     };
 
     return html`<div class="${classMap(classes)}">
