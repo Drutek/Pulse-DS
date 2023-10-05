@@ -1,10 +1,15 @@
 {
-    "l": {
-        "max-width": {
-            "value": "70rem"
-        },
-        "linelength-width": {
-            "value": "36rem"
-        }
+  "l": {
+    "max-width": {
+      "value": "70rem"
+    },
+    "linelength-width": {
+      "value": "36rem"
+    },
+    "sm": {
+      "max-width": {
+        "value": "60rem"
+      }
     }
+  }
 }

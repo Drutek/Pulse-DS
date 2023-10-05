@@ -1,4 +1,5 @@
 import { LitElement, html, unsafeCSS } from "lit";
+import { property } from "lit/decorators.js";
 import styles from "./layout-container.scss?inline";
 import { classMap } from "lit/directives/class-map.js";
 
@@ -10,9 +11,13 @@ export class PulseLayoutContainer extends LitElement {
     return unsafeCSS(styles);
   }
 
+  @property({ type: String })
+  size: "sm" | "md" | "lg" = "md";
+
   render() {
     const componentClassName = {
       "pulse-c-layout-container": true,
+      [`pulse-c-layout-container--${this.size}`]: true,
     };
 
     return html`
