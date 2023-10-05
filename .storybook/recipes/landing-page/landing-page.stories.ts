@@ -31,7 +31,9 @@ type Story = StoryObj;
 
 export const Primary: Story = {
   render: () =>
-    html`<pulse-site-header variant="primary"
+    html`<pulse-site-header
+        variant="primary"
+        class="pulse-u-display-block pulse-u-mb-4"
         ><pulse-logo slot="logo"></pulse-logo
         ><pulse-primary-navigation slot="navigation">
           <pulse-primary-navigation-item
@@ -60,7 +62,10 @@ export const Primary: Story = {
             href="/sign-in"
           ></pulse-button> </pulse-button-group
       ></pulse-site-header>
-      <pulse-hero variant="primary" title="Stay on top of things"
+      <pulse-hero
+        variant="primary"
+        title="Stay on top of things"
+        class="pulse-u-display-block pulse-u-mb-4"
         >${RightSvg()}
         <div slot="content">
           <pulse-text-passage>
@@ -107,6 +112,7 @@ export const Primary: Story = {
       </pulse-hero>
       <pulse-layout-container size="sm">
         <pulse-callout-card
+          class="pulse-u-display-block pulse-u-mb-4"
           variant="primary"
           title="Managing emails and multiple clients need not be so hard"
           ><svg
