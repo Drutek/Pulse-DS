@@ -3,17 +3,19 @@
 .pulse-c-flush-image-layout-container {
   display: flex;
   flex-direction: column-reverse;
+
   @media (min-width: $pulse-bp-lg) {
     display: grid;
     gap: 60px;
     grid-template-columns: auto 1fr;
     width: 100%;
-
-    &.pulse-c-flush-image-layout-container--align-right {
-      grid-template-columns: 1fr auto;
-    }
   }
-  /* Take up the full width */
+}
+
+.pulse-c-flush-image-layout-container--align-right {
+  @media (min-width: $pulse-bp-lg) {
+    grid-template-columns: 1fr auto;
+  }
 }
 
 ::slotted(img),
@@ -23,9 +25,10 @@
 
 .pulse-c-flush-image-layout-container__image {
   grid-column: 1;
-  .pulse-c-flush-image-layout-container--align-right & {
-    grid-column: 2;
-  }
+}
+
+.pulse-c-flush-image-layout-container--align-right .pulse-c-flush-image-layout-container__image {
+  grid-column: 2;
 }
 
 .pulse-c-flush-image-layout-container__content {
@@ -33,15 +36,15 @@
     align-self: center;
     grid-column: 2;
     grid-row: 1;
-    padding-left: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
-    padding-right: 2rem;
-
-    .pulse-c-flush-image-layout-container--align-right & {
-      grid-column: 1;
-      padding-left: 2rem;
-      padding-right: calc((100% - var(--pulse-l-max-width)) / 2 - 16px);
-    }
-
-    // @TODO: what is a better way with props or calc to enforce this:
+    padding-right: calc((100vw - var(--pulse-l-max-width)) / 2 - 16px);
   }
 }
+
+
+.pulse-c-flush-image-layout-container--align-right .pulse-c-flush-image-layout-container__content {
+  grid-column: 1;
+  padding-right: 0;
+  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2 - 16px); 
+}
+
+

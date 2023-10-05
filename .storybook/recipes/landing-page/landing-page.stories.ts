@@ -62,7 +62,7 @@ export const Primary: Story = {
         >${RightSvg()}
         <div slot="content">
           <pulse-text-passage>
-            <p>
+            <p style="max-width: 50ch">
               Imagine Pulse as your super-smart, always-on personal assistant
               that helps you manage your work more efficiently.
             </p>
