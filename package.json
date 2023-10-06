@@ -2,18 +2,25 @@
   "name": "@drutek/pulse-ds",
   "version": "0.0.0",
   "type": "module",
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && npm run style-dictionary",
-    "preview": "vite preview",
-    "storybook": "storybook dev -p 6006",
+    "prebuild": "npm run style-dictionary",
+    "build": "vite build",
+    "prebuild-storybook": "npm run build",
     "build-storybook": "storybook build",
-    "style-dictionary": "node style-dictionary.cjs",
-    "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
     "chromatic": "npx chromatic",
+    "dev": "npm run storybook",
     "generate": "plop",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
+    "prestorybook": "npm run style-dictionary",
     "prestorybook:test": "npm run build && npm run build-storybook",
-    "storybook:test": "concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"http-server storybook-static --port 6006 --silent\" \"sh -c 'while ! nc -z localhost 6006; do sleep 1; done; test-storybook'\""
+    "preview": "vite preview",
+    "start": "npm run storybook",
+    "storybook": "storybook dev -p 6006",
+    "storybook:test": "concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"http-server storybook-static --port 6006 --silent\" \"sh -c 'while ! nc -z localhost 6006; do sleep 1; done; test-storybook'\"",
+    "style-dictionary": "node style-dictionary.cjs"
   },
   "dependencies": {
     "lit": "^2.7.6"

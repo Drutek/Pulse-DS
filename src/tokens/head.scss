@@ -17,6 +17,8 @@ html, body {
 img, svg {
     max-width: 100%;
 }
+
+@import 'typography-usage.scss';
+@import 'utilities.scss';
 @import 'typography-usage.scss';
 
-@import 'utilities.scss';
