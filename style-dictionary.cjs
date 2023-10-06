@@ -22,7 +22,7 @@ const config = {
         transformGroup: 'css/pulse',  // Use the custom transform group
         buildPath: "dist/css/",
         files: [{
-          destination: "_variables.css",
+          destination: "_variables.scss",
           format: "css/variables",
         }],
         options: {

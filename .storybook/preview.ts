@@ -1,5 +1,4 @@
 import type { Preview } from "@storybook/web-components";
-import "../dist/css/_variables.css";
 import "../src/index.scss";
 
 const preview: Preview = {
