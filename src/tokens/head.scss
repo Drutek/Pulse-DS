@@ -17,5 +17,5 @@ html, body {
 img {
     max-width: 100%;
 }
-@import '../../dist/css/_variables.scss';
+@import '../tokens/_variables.scss';
 @import 'typography-usage.scss';
