@@ -31,6 +31,31 @@ export class PulseButton extends PulseFormElement {
   @query("button")
   field!: HTMLButtonElement;
 
+  formSubmit() {
+    const form = this.internals.form;
+    if (form) {
+      const submitEvent = new Event("submit", {
+        bubbles: true,
+        cancelable: true,
+      });
+      form.dispatchEvent(submitEvent);
+      form.submit();
+    }
+  }
+  clickHandler() {
+    if (this.type === "submit") {
+      this.formSubmit();
+    } else if (this.type === "reset") {
+      this.formReset();
+    }
+  }
+  formReset() {
+    const form = this.internals.form;
+    if (form) {
+      form.reset();
+    }
+  }
+
   render() {
     const classes = {
       "pulse-c-button": true,
@@ -45,7 +70,10 @@ export class PulseButton extends PulseFormElement {
         <slot name="icon"></slot>${this.text}
       </a>`;
     }
-    return html`<button class="${classMap(classes)}">
+    return html`<button
+      class="${classMap(classes)}"
+      @click="${this.clickHandler}"
+    >
       <slot name="icon"></slot>${this.text}
     </button>`;
   }
