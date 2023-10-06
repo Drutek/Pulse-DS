@@ -1,5 +1,6 @@
 import { html, unsafeCSS } from "lit";
 import { customElement, property } from "lit/decorators.js";
+import { query } from "lit/decorators/query.js";
 import { classMap } from "lit/directives/class-map.js";
 import { PulseFormElement } from "../PulseFormElement";
 
@@ -19,10 +20,16 @@ export class PulseButton extends PulseFormElement {
   fullWidth: boolean;
 
   @property()
-  text: string;
+  text!: string;
 
   @property()
   href: string;
+
+  @property()
+  type: "button" | "submit" | "reset" = "button";
+
+  @query("button")
+  field!: HTMLButtonElement;
 
   render() {
     const classes = {
