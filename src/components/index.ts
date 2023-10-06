@@ -10,6 +10,7 @@ export * from "./contact-card/contact-card";
 export * from "./flush-image-layout-container/flush-image-layout-container";
 export * from "./footer/footer";
 export * from "./footer-navigation/footer-navigation";
+export * from "./footer-navigation-item/footer-navigation-item";
 export * from "./grid/grid";
 export * from "./hero/hero";
 export * from "./logo/logo";
