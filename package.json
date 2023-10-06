@@ -6,7 +6,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build && npm run style-dictionary",
+    "prebuild": "npm run style-dictionary",
+    "build": "vite build",
     "build-storybook": "storybook build",
     "chromatic": "npx chromatic",
     "dev": "npm run storybook",
