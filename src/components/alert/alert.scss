@@ -1,0 +1,57 @@
+@import "../../tokens/head.scss";
+
+.pulse-c-alert {
+  @include pulse-theme-typography-body-sm;
+
+  display: flex;
+  align-items: top;
+  // align-items: center;
+
+  border: 2px solid var(--pulse-color-neutral-700);
+  border-radius: 0.5rem;
+  padding: 1rem;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  .content {
+    flex-grow: 1;
+  }
+
+  .icon {
+    margin-right: 1rem;
+
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+    svg {
+      path {
+        fill: currentColor;
+      }
+    }
+  }
+
+  &--info {
+    background-color: #f1f8ff;
+    border-color: #a4ccf1;
+    .icon {
+      color: #1a6ebd;
+    }
+  }
+
+  &--success {
+    background-color: #e6f4ea;
+    border-color: #5abf74;
+    .icon {
+      color: #156329;
+    }
+  }
+
+  &--error {
+    background-color: #fdecea;
+    border-color: #f76a6a;
+    .icon {
+      color: #812020;
+    }
+  }
+}
