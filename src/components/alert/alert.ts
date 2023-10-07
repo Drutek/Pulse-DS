@@ -8,8 +8,8 @@ import { successSvg } from "./assets/success-svg";
 
 import style from "./alert.scss?inline";
 
-const getSvgIcon = (variant: "info" | "success" | "error") => {
-  switch (variant) {
+const getSvgIcon = (type: string) => {
+  switch (type) {
     case "success":
       return successSvg();
     case "error":
@@ -23,16 +23,16 @@ const getSvgIcon = (variant: "info" | "success" | "error") => {
 export class PulseAlert extends LitElement {
   static styles = unsafeCSS(style);
 
-  @property()
-  variant: "info" | "success" | "error" = "info";
+  @property({ type: String })
+  type: "info" | "success" | "error" = "info";
 
   render() {
     const classes = {
       "pulse-c-alert": true,
-      [`pulse-c-alert--${this.variant}`]: true,
+      [`pulse-c-alert--${this.type}`]: true,
     };
 
-    const svgIcon = html`${getSvgIcon(this.variant)}`;
+    const svgIcon = html`${getSvgIcon(this.type)}`;
 
     return html`<div class="${classMap(classes)}">
       <div class="icon">${svgIcon}</div>
