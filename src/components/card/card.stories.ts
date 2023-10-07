@@ -1,6 +1,8 @@
 import type { Meta, StoryObj } from "@storybook/web-components";
 import "./card";
 import "../text-passage/text-passage";
+import "../button/button";
+import "../button-group/button-group";
 
 import { html } from "lit";
 
@@ -171,5 +173,44 @@ export const Primary: Story = {
         customizable AI. Pulse will extract tasks from the emails and add them
         to manual tasks that you have added yourself.
       </p>
+    </pulse-card>`,
+};
+
+// export const Info: Story = () => ({
+//   render: () => html``;
+// });
+
+export const Info: Story = {
+  render: () =>
+    html`<pulse-card variant="info" title="Pulse App">
+      <p>spencer.gleichner@yahoo.com</p>
+
+      <div class="pulse-u-display-block pulse-u-mb-4">
+        <span class="p-1 px-3 text-sm bg-gray-100 rounded">no projects</span>
+      </div>
+      <pulse-button-group class="pulse-u-display-block pulse-u-mb-2">
+        <pulse-button href="https://pulse.test/client/1" text="View"
+          >View</pulse-button
+        >
+        <pulse-button href="https://pulse.test/client/1/edit" text="Edit"
+          >Edit</pulse-button
+        >
+      </pulse-button-group>
+      <form action="https://pulse.test/client/1" method="POST">
+        <input
+          type="hidden"
+          name="_token"
+          value="oUC59BlRGWEMrwppyZZQSJNwIM1UNsEFJ65TflKa"
+        />
+        <input type="hidden" name="_method" value="DELETE" />
+        <pulse-button
+          type="submit"
+          variant="danger"
+          text="Delete"
+          data-dashlane-shadowhost="true"
+          data-dashlane-observed="true"
+          >Delete</pulse-button
+        >
+      </form>
     </pulse-card>`,
 };

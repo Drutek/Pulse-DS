@@ -6,15 +6,32 @@
    gap: 0.5rem;
 }
 
+.pulse-c-card--info {
+    border: 3px solid var(--pulse-color-neutral-700);
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
 .pulse-c-card__header {
     display: flex;
     flex-direction: column;
     gap: 2rem;
     text-align: center;
+    .pulse-c-card--info & {
+        text-align: left;
+    }
 }
 
 .pulse-c-card__body {
         margin-top: 0;
         margin-bottom: 0;
         @include pulse-theme-typography-body-sm;
+}
+
+.pulse-c-card__image {
+    display: none;
+
+    .pulse-c-card--has-image & {
+        display: block;
+    }
 }
