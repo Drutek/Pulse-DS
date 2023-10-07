@@ -11,13 +11,19 @@ export class PulseCard extends LitElement {
   static styles = unsafeCSS(style);
 
   @property({ type: String })
+  variant: "promo" | "info" = "promo";
+
+  @property({ type: String })
   title: string;
 
   render() {
+    const hasImage = this.querySelector("[slot='image']");
     const classes = {
       "pulse-c-card": true,
+      "pulse-c-card--marketing": this.variant === "promo",
+      "pulse-c-card--info": this.variant === "info",
+      "pulse-c-card--has-image": hasImage,
     };
-    console.log(this.image);
     return html`<article class="${classMap(classes)}">
       <div class="pulse-c-card__header">
         <div class="pulse-c-card__image">
