@@ -35,8 +35,8 @@ export class PulseAlert extends LitElement {
     const svgIcon = html`${getSvgIcon(this.type)}`;
 
     return html`<div class="${classMap(classes)}">
-      <div class="icon">${svgIcon}</div>
-      <div class="content">
+      <div class="pulse-c-alert__icon">${svgIcon}</div>
+      <div class="pulse-c-alert__content">
         <slot></slot>
       </div>
     </div>`;

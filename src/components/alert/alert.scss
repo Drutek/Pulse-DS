@@ -13,23 +13,7 @@
 
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 
-  .content {
-    flex-grow: 1;
-  }
 
-  .icon {
-    margin-right: 1rem;
-
-    width: 30px;
-    height: 30px;
-
-    flex-shrink: 0;
-    svg {
-      path {
-        fill: currentColor;
-      }
-    }
-  }
 
   &--info {
     background-color: #f1f8ff;
@@ -38,20 +22,38 @@
       color: #1a6ebd;
     }
   }
+}
 
-  &--success {
-    background-color: #e6f4ea;
-    border-color: #5abf74;
-    .icon {
-      color: #156329;
-    }
+.pulse-c-alert--success {
+  background-color: #e6f4ea;
+  border-color: #5abf74;
+  .icon {
+    color: #156329;
   }
+}
 
-  &--error {
-    background-color: #fdecea;
-    border-color: #f76a6a;
-    .icon {
-      color: #812020;
+.pulse-c-alert--error {
+  background-color: #fdecea;
+  border-color: #f76a6a;
+  .icon {
+    color: #812020;
+  }
+}
+
+.pulse-c-alert__content {
+  flex-grow: 1;
+}
+
+.pulse-c-alert__icon {
+  margin-right: 1rem;
+
+  width: 30px;
+  height: 30px;
+
+  flex-shrink: 0;
+  svg {
+    path {
+      fill: currentColor;
     }
   }
 }
