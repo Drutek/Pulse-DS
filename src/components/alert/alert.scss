@@ -8,25 +8,18 @@
   border-radius: 0.5rem;
   padding: 1rem;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-
-
-
-
 }
 
 .pulse-c-alert--info {
-  background-color: #f1f8ff;
-  border-color: #a4ccf1;
+  border-color: var(--pulse-theme-color-content-utility-information);
 }
 
 .pulse-c-alert--success {
-  background-color: #e6f4ea;
-  border-color: #5abf74;
+  border-color: var(--pulse-theme-color-content-utility-success);
 }
 
 .pulse-c-alert--error {
-  background-color: #fdecea;
-  border-color: #f76a6a;
+  border-color: var(--pulse-theme-color-content-utility-error);
 }
 
 .pulse-c-alert__content {
@@ -35,22 +28,20 @@
 
 .pulse-c-alert__icon {
   margin-right: 1rem;
-
   width: 30px;
   height: 30px;
-
   flex-shrink: 0;
 
   .pulse-c-alert--error & {
-      color: #812020;
+      color: var(--pulse-theme-color-content-utility-error);
   }
 
   .pulse-c-alert--success & {
-      color: #156329;
+      color: var(--pulse-theme-color-content-utility-success);
   }
 
   .pulse-c-alert--info & {
-      color: #1a6ebd;
+      color: var(--pulse-theme-color-content-utility-information);
   }
   // This shouldn't be nested but leaving it for now as it will be replaced with a proper icon component.
   svg {
