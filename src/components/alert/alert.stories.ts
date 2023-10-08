@@ -18,7 +18,8 @@ pulvinar sodales. Fusce porta nunc quam, sit amet mattis nisi iaculis a. Nunc
 bibendum tortor ut mauris volutpat pellentesque.`;
 
 const createStory = (type: string) => ({
-  render: () => html`<pulse-alert type=${type}> ${alertContent} </pulse-alert>`,
+  render: () =>
+    html`<pulse-alert variant=${type}> ${alertContent} </pulse-alert>`,
 });
 
 export const Default: Story = createStory("info");

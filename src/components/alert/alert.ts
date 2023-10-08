@@ -27,7 +27,7 @@ export class PulseAlert extends LitElement {
    * The type of alert. This will change the icon and the color of the alert.
    */
   @property({ type: String })
-  type: "info" | "success" | "error" = "info";
+  variant: "info" | "success" | "error" = "info";
 
   /**
    * The role attribute of the alert. When alert is used then it will be announced
@@ -41,7 +41,7 @@ export class PulseAlert extends LitElement {
   render() {
     const classes = {
       "pulse-c-alert": true,
-      [`pulse-c-alert--${this.type}`]: true,
+      [`pulse-c-alert--${this.variant}`]: true,
     };
 
     const svgIcon = html`
