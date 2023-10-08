@@ -45,7 +45,7 @@ export class PulseAlert extends LitElement {
     };
 
     const svgIcon = html`
-      <span aria-hidden="true">${getSvgIcon(this.type)}</span>
+      <span aria-hidden="true">${getSvgIcon(this.variant)}</span>
     `;
 
     return html`<div class="${classMap(classes)}" role="${this.role}">
