@@ -6,6 +6,7 @@ export const successSvg = () =>
     width="30"
     height="30"
     viewBox="0 0 24 24"
+    title="Success Icon"
   >
     <path
       fill="currentColor"

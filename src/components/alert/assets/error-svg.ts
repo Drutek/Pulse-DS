@@ -6,6 +6,7 @@ export const errorSvg = () =>
     width="30"
     height="30"
     viewBox="0 0 28 28"
+    title="Error Icon"
   >
     <g>
       <g>

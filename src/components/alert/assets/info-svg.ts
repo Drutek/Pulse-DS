@@ -6,6 +6,7 @@ export const infoSvg = () =>
     width="30"
     height="30"
     viewBox="0 0 24 24"
+    title="Info Icon"
   >
     <path
       fill="currentColor"
