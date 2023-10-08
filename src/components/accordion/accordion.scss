@@ -1,0 +1,11 @@
+@import "../../tokens/head.scss";
+
+pulse-accordion {
+  ::slotted(pulse-accordion-panel) {
+    display: block;
+  }
+}
+
+.pulse-c-accordion {
+  display: block;
+}

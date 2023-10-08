@@ -1,0 +1,33 @@
+@import "../../tokens/head.scss";
+
+.pulse-c-accordion-panel {
+  overflow: hidden;
+  * {
+    transition: all 0.2s ease-in-out;
+  }
+
+  &--summary {
+    @include pulse-theme-typography-body;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    cursor: pointer;
+    padding: 1em 0.5em;
+    border-bottom: 1px solid var(--pulse-theme-color-content-knockout-brand);
+
+    // .arrow svg { }
+    .arrow.open svg {
+      transform: rotate(180deg);
+    }
+
+    &:hover {
+      background-color: var(--pulse-color-neutral-100);
+    }
+  }
+
+  &--content {
+    @include pulse-theme-typography-body-sm;
+    padding: 1em 0.5em;
+  }
+}
