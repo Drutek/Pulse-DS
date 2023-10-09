@@ -97,7 +97,7 @@ export class PulseAccordionPanel extends LitElement {
     return html`
       <details class="${classMap(classes)}">
         <summary
-          class="pulse-c-accordion-panel--summary"
+          class="pulse-c-accordion-panel__summary"
           @click="${this.handleClick}"
         >
           <slot name="heading"></slot>
@@ -105,7 +105,7 @@ export class PulseAccordionPanel extends LitElement {
             >${toggleSvg()}</span
           >
         </summary>
-        <div class="pulse-c-accordion-panel--content">
+        <div class="pulse-c-accordion-panel__content">
           <slot>content</slot>
         </div>
       </details>

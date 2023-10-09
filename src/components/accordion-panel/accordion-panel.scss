@@ -7,7 +7,7 @@
   }
 }
 
-.pulse-c-accordion-panel--summary {
+.pulse-c-accordion-panel__summary {
   @include pulse-theme-typography-body;
   display: flex;
   justify-content: space-between;
@@ -24,7 +24,7 @@
   }
 }
 
-.pulse-c-accordion-panel--content {
+.pulse-c-accordion-panel__content {
   @include pulse-theme-typography-body-sm;
   padding: 1em 0.5em;
 }
