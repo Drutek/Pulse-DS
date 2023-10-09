@@ -19,3 +19,5 @@ export * from "./primary-navigation-item/primary-navigation-item";
 export * from "./site-header/site-header";
 export * from "./text-passage/text-passage";
 export * from "./alert/alert";
+export * from "./accordion/accordion";
+export * from "./accordion-panel/accordion-panel";
