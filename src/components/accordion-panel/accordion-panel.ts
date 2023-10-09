@@ -49,9 +49,9 @@ export class PulseAccordionPanel extends LitElement {
     const startHeight = this.details.scrollHeight + "px";
     const endHeight = this.summary.scrollHeight + "px";
     this.animation = this.animatePanel(startHeight, endHeight);
+    this.isOpen = false;
     this.animation.onfinish = () => {
       this.details.open = false;
-      this.isOpen = false;
       this.isAnimating = false;
     };
   }
@@ -87,10 +87,16 @@ export class PulseAccordionPanel extends LitElement {
   render() {
     const classes = {
       "pulse-c-accordion-panel": true,
+      "pulse-c-accordion-panel--open": this.isOpen,
     };
 
     const toggleSvg = () =>
-      html`<svg width="24" height="24" viewBox="0 0 24 24">
+      html`<svg
+        class="pulse-c-accordion-panel__arrow-image"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+      >
         <path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" />
       </svg>`;
 
@@ -101,7 +107,10 @@ export class PulseAccordionPanel extends LitElement {
           @click="${this.handleClick}"
         >
           <slot name="heading"></slot>
-          <span class="arrow ${this.isOpen ? "open" : "closed"}"
+          <span
+            class="pulse-c-accordion-panel__arrow ${this.isOpen
+              ? "open"
+              : "closed"}"
             >${toggleSvg()}</span
           >
         </summary>

@@ -16,9 +16,7 @@
   padding: 1em 0.5em;
 
 
-  .arrow.open svg {
-    transform: rotate(180deg);
-  }
+
   &:hover {
     background-color: var(--pulse-color-neutral-100);
   }
@@ -27,4 +25,11 @@
 .pulse-c-accordion-panel__content {
   @include pulse-theme-typography-body-sm;
   padding: 1em 0.5em;
+}
+
+.pulse-c-accordion-panel__arrow-image {
+  transition: transform 0.250s ease-in-out;
+  .pulse-c-accordion-panel--open & {
+    transform: rotate(180deg);
+  }
 }
