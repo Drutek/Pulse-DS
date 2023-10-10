@@ -23,7 +23,7 @@ export class PulseSiteHeader extends LitElement {
       <pulse-layout-container>
         <div class="pulse-c-site-header__wrapper">
           <div class="pulse-c-site-header__upper-header">
-            <a href="/"><slot name="logo"></slot></a>
+            <a href="/" aria-label="Home"><slot name="logo"></slot></a>
             <button
               aria-label="Site Navigation"
               aria-expanded="${this.open}"
