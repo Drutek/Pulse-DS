@@ -26,6 +26,7 @@
     "lit": "^2.7.6"
   },
   "devDependencies": {
+    "@storybook/addon-a11y": "^7.4.6",
     "@storybook/addon-coverage": "^0.0.9",
     "@storybook/addon-essentials": "^7.4.5",
     "@storybook/addon-interactions": "^7.4.5",
