@@ -14,7 +14,9 @@ html, body {
     padding: 0;
 }
 
-img {
+img, svg {
     max-width: 100%;
 }
+
+@import 'utilities.scss';
 @import 'typography-usage.scss';

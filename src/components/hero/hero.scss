@@ -1,21 +1,52 @@
-@import '../../tokens/head.scss';
-
-.pulse-c-hero {
-    
-}
+@import "../../tokens/head.scss";
 
 .pulse-c-hero__body {
-    text-align: left;
-    display: flex;
-    flex-direction: column;
+  display: grid;
+  width: 100%;
+
+  @media all and (min-width: $pulse-bp-lg) {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto auto;
+  }
 }
 
 .pulse-c-hero__title {
-    display: block;
-    margin-bottom: 0.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  text-align: left;
+
+  @media all and (min-width: $pulse-bp-lg) {
+    grid-column: 1;
+    grid-row: 2;
+  }
 }
 
 .pulse-c-hero__content {
-    display: block;
-    margin-bottom: 3rem;
+  display: block;
+  margin-bottom: 3rem;
+  text-align: left;
+
+  @media all and (min-width: $pulse-bp-lg) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}
+
+.pulse-c-hero__image {
+  @media all and (min-width: $pulse-bp-lg) {
+    grid-column: 2;
+    grid-row: span 6;
+  }
+}
+
+.pulse-c-hero__actions {
+  @media all and (min-width: $pulse-bp-lg) {
+    grid-column: 1;
+    grid-row: 4;
+  }
+}
+
+::slotted(svg), ::slotted(img) {
+  max-width: 100%;
+  height: auto;
 }
