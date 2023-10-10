@@ -1,5 +1,6 @@
 import { html, unsafeCSS } from "lit";
 import { customElement, property } from "lit/decorators.js";
+import { query } from "lit/decorators/query.js";
 import { classMap } from "lit/directives/class-map.js";
 import { PulseFormElement } from "../PulseFormElement";
 
@@ -19,10 +20,41 @@ export class PulseButton extends PulseFormElement {
   fullWidth: boolean;
 
   @property()
-  text: string;
+  text!: string;
 
   @property()
   href: string;
+
+  @property()
+  type: "button" | "submit" | "reset" = "button";
+
+  @query("button")
+  field!: HTMLButtonElement;
+
+  formSubmit() {
+    const form = this.internals.form;
+    if (form) {
+      const submitEvent = new Event("submit", {
+        bubbles: true,
+        cancelable: true,
+      });
+      form.dispatchEvent(submitEvent);
+      form.submit();
+    }
+  }
+  clickHandler() {
+    if (this.type === "submit") {
+      this.formSubmit();
+    } else if (this.type === "reset") {
+      this.formReset();
+    }
+  }
+  formReset() {
+    const form = this.internals.form;
+    if (form) {
+      form.reset();
+    }
+  }
 
   render() {
     const classes = {
@@ -38,7 +70,10 @@ export class PulseButton extends PulseFormElement {
         <slot name="icon"></slot>${this.text}
       </a>`;
     }
-    return html`<button class="${classMap(classes)}">
+    return html`<button
+      class="${classMap(classes)}"
+      @click="${this.clickHandler}"
+    >
       <slot name="icon"></slot>${this.text}
     </button>`;
   }
