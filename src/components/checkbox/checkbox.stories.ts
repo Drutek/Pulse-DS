@@ -12,7 +12,11 @@ export default meta;
 
 type Story = StoryObj;
 
-export const Primary: Story = {
+export const Checked: Story = {
   render: () =>
     html`<pulse-checkbox checked label="My Checkbox"></pulse-checkbox>`,
+};
+
+export const Unchecked: Story = {
+  render: () => html`<pulse-checkbox label="My Checkbox"></pulse-checkbox>`,
 };
