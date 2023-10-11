@@ -1,0 +1,54 @@
+@import '../../tokens/head.scss';
+
+.pulse-c-checkbox__input {
+    position: absolute;
+    clip: rect(1px, 1px, 1px, 1px);
+    padding: 0;
+    border: 0;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+    &:focus-visible + .pulse-c-checkbox__label:after {
+        outline: 2px solid black;
+        outline-offset: 0.25rem;
+    }
+}
+
+.pulse-c-checkbox__label {
+    @include pulse-theme-typography-label;
+    margin-right: 1rem;
+    font-weight: normal;
+    user-select: none;
+    &:after {
+        transition: background-color 0.4s ease-in-out;
+        content: "";
+        display: inline-block;
+        vertical-align: middle;
+        width: 24px;
+        height: 24px;
+        border: 2px solid var(--pulse-theme-color-content-knockout-brand);
+        border-radius: 0.5rem;
+        margin-left: 1rem;
+        @media (prefers-reduced-motion: reduce) {
+            transition: none;
+        }
+    }
+
+    .pulse-c-checkbox--checked & {
+        &:after {
+            background-color: var(--pulse-theme-color-content-knockout-brand);
+            border-color: var(--pulse-theme-color-content-knockout-brand);
+            content: "";
+            color: white;
+            display: inline-block;
+            vertical-align: middle;
+            width: 24px;
+            height: 24px;
+            background-size: 80%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="white" d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z"/></svg>');
+        }
+    }
+
+}
