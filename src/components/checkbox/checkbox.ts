@@ -27,16 +27,9 @@ export class PulseCheckbox extends PulseFormElement {
 
   protected override defaultValue: boolean;
 
-  /**
-   * Connected callback
-   * 1) Set the fieldId if it is not set
-   * 2) Set the form value if the checkbox is checked
-   * 3) Set the form value to null if the checkbox is not checked
-   * 4) Set the aria-describedby if the fieldNote is set
-   */
   connectedCallback() {
     super.connectedCallback();
-    this.setFormData(); // 2, 3
+    this.setFormData();
     this.defaultValue = this.checked;
   }
 
