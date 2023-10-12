@@ -20,3 +20,11 @@ export const Checked: Story = {
 export const Unchecked: Story = {
   render: () => html`<pulse-checkbox label="My Checkbox"></pulse-checkbox>`,
 };
+
+export const Errors: Story = {
+  render: () =>
+    html`<pulse-checkbox
+      label="My Checkbox"
+      errors='["This field is required", "This field is invalid"]'
+    ></pulse-checkbox>`,
+};

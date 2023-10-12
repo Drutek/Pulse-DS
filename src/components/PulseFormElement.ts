@@ -1,5 +1,7 @@
 import { property } from "lit/decorators.js";
 import { LitElement } from "lit";
+import { html } from "lit";
+import "./field-note/field-note";
 
 export interface DsElementInternals extends ElementInternals {
   formResetCallback: () => void;
@@ -57,6 +59,23 @@ export abstract class PulseFormElement extends LitElement {
   @property()
   get value() {
     return this.internalValue;
+  }
+
+  @property({ type: Array })
+  errors: string[] = [];
+
+  protected renderErrors() {
+    return html`<ul
+      class="pulse-errors"
+      style="padding-left: 0; list-style:none;"
+    >
+      ${this.errors.map(
+        (error) =>
+          html`<li>
+            <pulse-field-note variant="error">${error}</pulse-field-note>
+          </li>`,
+      )}
+    </ul>`;
   }
 
   /**
