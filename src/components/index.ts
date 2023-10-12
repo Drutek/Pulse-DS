@@ -21,4 +21,5 @@ export * from "./text-passage/text-passage";
 export * from "./alert/alert";
 export * from "./accordion/accordion";
 export * from "./accordion-panel/accordion-panel";
+export * from "./checkbox/checkbox";
 /* PLOP_INJECT_IMPORT */
