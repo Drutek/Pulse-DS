@@ -64,6 +64,9 @@ export abstract class PulseFormElement extends LitElement {
   @property({ type: Array })
   errors: string[] = [];
 
+  @property({ type: String })
+  name!: string;
+
   protected renderErrors() {
     return html`<ul
       class="pulse-errors"
