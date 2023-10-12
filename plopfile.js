@@ -25,6 +25,12 @@ export default function (plop) {
             type: 'add',
             path: 'src/components/{{ kebabCase name }}/{{ kebabCase name }}.scss',
             templateFile: 'plop-templates/styles.hbs'
+        },
+        {
+            type: 'append',
+            path: 'src/components/index.ts',
+            pattern: `/* PLOP_INJECT_IMPORT */`,
+            template: `export * from './{{ kebabCase name }}/{{ kebabCase name }}';`
         }
     ]
     });
