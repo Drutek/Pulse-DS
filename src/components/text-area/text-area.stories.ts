@@ -12,6 +12,21 @@ export default meta;
 
 type Story = StoryObj;
 
-export const Primary: Story = {
+export const Default: Story = {
   render: () => html`<pulse-text-area variant="primary"></pulse-text-area>`,
+};
+
+export const Errors: Story = {
+  render: () =>
+    html`<pulse-text-area
+      variant="primary"
+      errors='["This field is required", "This field is invalid"]'
+    ></pulse-text-area>`,
+};
+
+export const WithContent: Story = {
+  render: () =>
+    html`<pulse-text-area variant="primary" value="Hello World">
+      ></pulse-text-area
+    >`,
 };
