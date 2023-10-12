@@ -1,6 +1,7 @@
 import { property } from "lit/decorators.js";
 import { LitElement } from "lit";
 import { html } from "lit";
+import "./field-note/field-note";
 
 export interface DsElementInternals extends ElementInternals {
   formResetCallback: () => void;
