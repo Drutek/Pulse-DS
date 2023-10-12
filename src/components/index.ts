@@ -23,3 +23,4 @@ export * from "./accordion/accordion";
 export * from "./accordion-panel/accordion-panel";
 export * from "./checkbox/checkbox";
 /* PLOP_INJECT_IMPORT */
+export * from './field-note/field-note';

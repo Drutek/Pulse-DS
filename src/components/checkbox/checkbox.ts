@@ -71,6 +71,7 @@ export class PulseCheckbox extends PulseFormElement {
           >${this.label}</label
         >
       </div>
+      ${this.errors.length > 0 ? this.renderErrors() : null}
     `;
   }
 }

@@ -56,8 +56,10 @@ export class PulseInput extends PulseFormElement {
   }
 
   render() {
+    console.log(this.errors);
     const classes = {
       "pulse-c-input": true,
+      "pulse-c-input--has-errors": this.errors.length > 0,
     };
     return html`<label for="input" class="pulse-c-input__label">${
       this.label
@@ -66,7 +68,9 @@ export class PulseInput extends PulseFormElement {
       this.type
     }" class="${classMap(classes)}" placeholder="${ifDefined(
       this.placeholder,
-    )}"><slot></slot></input>`;
+    )}"><slot></slot></input>
+    ${this.errors.length > 0 ? this.renderErrors() : null}
+    `;
   }
 }
 
