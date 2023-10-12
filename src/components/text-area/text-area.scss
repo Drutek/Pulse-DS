@@ -8,3 +8,10 @@
     @include pulse-theme-typography-label;
     font-weight: normal;
 }
+
+.pulse-c-text-area__label {
+    @include pulse-theme-typography-label;
+    margin-bottom: 1rem;
+    display: block;
+    font-weight: normal;
+}
