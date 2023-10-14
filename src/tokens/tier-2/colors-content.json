@@ -39,6 +39,22 @@
             "value": "{color.brand.magenta}"
           }
         },
+        "knockout-brand-light": {
+          "@": {
+            "value": "{color.brand.magenta-light}"
+          },
+          "hover": {
+            "value": "{color.brand.magenta-light}"
+          }
+        },
+        "knockout-brand-dark": {
+          "@": {
+            "value": "{color.brand.magenta-dark}"
+          },
+          "hover": {
+            "value": "{color.brand.magenta-dark}"
+          }
+        },
         "brand": {
           "@": {
             "value": "{color.brand.blue.700}"

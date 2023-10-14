@@ -12,7 +12,7 @@ export class PulseSecondaryNavigation extends LitElement {
     const classes = {
       "pulse-c-secondary-navigation": true,
     };
-    return html`<nav class="${classMap(classes)}"><slot></slot></nav>`;
+    return html`<div class="${classMap(classes)}"><slot></slot></div>`;
   }
 }
 

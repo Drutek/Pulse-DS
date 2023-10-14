@@ -4,6 +4,12 @@
       "magenta": {
         "value": "#DB45A8"
       },
+      "magenta-light": {
+        "value": "#f9b3e2"
+      },
+      "magenta-dark": {
+        "value": "#9d1d73"
+      },
       "blue": {
         "100": {
           "value": "#EFF6FA"

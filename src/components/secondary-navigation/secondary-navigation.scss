@@ -1,9 +1,14 @@
 @import "../../tokens/head.scss";
 
+:root {
+  display: block;
+}
+
 .pulse-c-secondary-navigation {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1px;
+  border: 1px solid var(--pulse-color-neutral-200);
 
   @media (min-width: $pulse-bp-lg) {
     flex-direction: row;
