@@ -30,7 +30,7 @@
     "@storybook/addon-coverage": "^0.0.9",
     "@storybook/addon-essentials": "^7.4.5",
     "@storybook/addon-interactions": "^7.4.5",
-    "@storybook/addon-links": "^7.4.5",
+    "@storybook/addon-links": "^7.4.6",
     "@storybook/blocks": "^7.4.5",
     "@storybook/jest": "^0.2.2",
     "@storybook/test-runner": "^0.13.0",
