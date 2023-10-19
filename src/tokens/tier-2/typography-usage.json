@@ -92,13 +92,16 @@
           "value": "{font-size.64}"
         },
         "line-height": {
-          "value": "{line-height.56}"
+          "value": "1.25"
         },
         "letter-spacing": {
           "value": "normal"
         },
         "text-transform": {
           "value": "none"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "headline-lg-mobile": {
@@ -119,6 +122,9 @@
         },
         "text-transform": {
           "value": "{theme.typography.headline-lg.text-transform}"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "headline": {
@@ -132,13 +138,16 @@
           "value": "{font-size.42}"
         },
         "line-height": {
-          "value": "{line-height.48}"
+          "value": "1.25"
         },
         "letter-spacing": {
           "value": "normal"
         },
         "text-transform": {
           "value": "none"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "headline-mobile": {
@@ -159,6 +168,9 @@
         },
         "text-transform": {
           "value": "{theme.typography.headline.text-transform}"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "headline-sm": {
@@ -179,6 +191,9 @@
         },
         "text-transform": {
           "value": "none"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "headline-sm-mobile": {
@@ -199,6 +214,9 @@
         },
         "text-transform": {
           "value": "{theme.typography.headline-sm.text-transform}"
+        },
+        "text-wrap": {
+          "value": "balance"
         }
       },
       "title-lg": {
