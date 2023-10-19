@@ -53,6 +53,7 @@
     line-height: var(--pulse-theme-typography-headline-lg-mobile-line-height) $important;
     letter-spacing: var(--pulse-theme-typography-headline-lg-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-lg-mobile-text-transform) $important;
+    text-wrap: var(--pulse-theme-typography-headline-lg-mobile-text-wrap);
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-lg-font-family) $important;
@@ -61,6 +62,7 @@
       line-height: var(--pulse-theme-typography-headline-lg-line-height) $important;
       letter-spacing: var(--pulse-theme-typography-headline-lg-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-lg-text-transform) $important;
+      text-wrap: var(--pulse-theme-typography-headline-lg-text-wrap);
     }
   }
   
@@ -71,6 +73,8 @@
     line-height: var(--pulse-theme-typography-headline-mobile-line-height) $important;
     letter-spacing: var(--pulse-theme-typography-headline-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-mobile-text-transform) $important;
+    text-wrap: var(--pulse-theme-typography-headline-mobile-text-wrap);
+
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-font-family) $important;
@@ -79,6 +83,7 @@
       line-height: var(--pulse-theme-typography-headline-line-height) $important;
       letter-spacing: var(--pulse-theme-typography-headline-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-text-transform) $important;
+      text-wrap: var(--pulse-theme-typography-headline-text-wrap);
     }
   }
   
@@ -89,6 +94,8 @@
     line-height: var(--pulse-theme-typography-headline-sm-mobile-line-height) $important;
     letter-spacing: var(--pulse-theme-typography-headline-sm-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-sm-mobile-text-transform) $important;
+    text-wrap: var(--pulse-theme-typography-headline-sm-mobile-text-wrap);
+    
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-sm-font-family) $important;
@@ -97,6 +104,7 @@
       line-height: var(--pulse-theme-typography-headline-sm-line-height) $important;
       letter-spacing: var(--pulse-theme-typography-headline-sm-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-sm-text-transform) $important;
+      text-wrap: var(--pulse-theme-typography-headline-sm-text-wrap);
     }
   }
   
