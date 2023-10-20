@@ -114,7 +114,8 @@ export abstract class PulseFormElement extends LitElement {
   }
   protected firstUpdated() {
     if (this.type !== "checkbox" && this.type !== "radio") {
-      this.defaultValue = this.value || this.getAttribute("value") || null;
+      const value = this.value || this.getAttribute("value");
+      this.defaultValue = value !== null ? value : "";
     }
     this.updateField();
   }
