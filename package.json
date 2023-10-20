@@ -8,6 +8,7 @@
   "scripts": {
     "prebuild": "npm run style-dictionary",
     "build": "vite build",
+    "postbuild": "tsc",
     "prebuild-storybook": "npm run build",
     "build-storybook": "storybook build",
     "chromatic": "npx chromatic",

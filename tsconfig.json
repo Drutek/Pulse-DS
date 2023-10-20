@@ -13,13 +13,19 @@
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "noEmit": true,
+
+    /* Emit types only */
+    "emitDeclarationOnly": true,
+    "declaration": true,
+    "composite": false,
 
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "noFallthroughCasesInSwitch": true,
+
+    "outDir": "dist",
   },
-  "include": ["src/components/**/*.ts", "declarations.d.ts"]
+  "include": ["src/components/**/*.ts", "declarations.d.ts"],
 }
