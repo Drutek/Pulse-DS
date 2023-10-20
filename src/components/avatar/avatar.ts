@@ -14,11 +14,19 @@ export class PulseAvatar extends LitElement {
   @property()
   src: string;
 
+  @property()
+  alt = "Avatar";
+
   render() {
     const classes = {
       "pulse-c-avatar": true,
+      "pulse-c-avatar--small": this.size === "small",
+      "pulse-c-avatar--medium": this.size === "medium",
+      "pulse-c-avatar--large": this.size === "large",
     };
-    return html`<div class="${classMap(classes)}"><slot></slot></div>`;
+    return html`<div class="${classMap(classes)}">
+      <img class="pulse-c-avatar__image" src="${this.src}" alt="${this.alt}" />
+    </div>`;
   }
 }
 

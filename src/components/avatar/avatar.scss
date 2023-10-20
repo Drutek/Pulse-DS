@@ -3,3 +3,20 @@
 .pulse-c-avatar {
     
 }
+
+.pulse-c-avatar__image {
+    aspect-ratio: 1;
+    /** make sure the avatar image fits the container */
+    object-fit: cover;
+    .pulse-c-avatar--small & {
+        width: 100px;
+    }
+
+    .pulse-c-avatar--medium & {
+        width: 200px;
+    }
+
+    .pulse-c-avatar--large & {
+        width: 250px;
+    }
+}
