@@ -38,6 +38,10 @@ export const Primary: Story = {
       > `,
 };
 
+Primary.parameters = {
+  layout: "fullscreen",
+};
+
 export const AlignRight: Story = {
   render: () =>
     html`<pulse-flush-image-layout-container align="right">
@@ -49,4 +53,8 @@ export const AlignRight: Story = {
         commodi sapiente fugiat facere ullam.
       </p>
     </pulse-flush-image-layout-container>`,
+};
+
+AlignRight.parameters = {
+  layout: "fullscreen",
 };
