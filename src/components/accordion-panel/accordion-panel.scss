@@ -33,3 +33,7 @@
     transform: rotate(180deg);
   }
 }
+
+.pulse-c-accordion-panel__summary::-webkit-details-marker {
+  display:none;
+}

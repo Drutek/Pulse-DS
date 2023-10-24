@@ -29,3 +29,4 @@ jobs:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           onlyChanged: true
           exitOnceUploaded: true
+          untraced: ".storybook/recipes/landing-page/landing-page.stories.ts"

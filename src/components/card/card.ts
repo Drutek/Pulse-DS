@@ -17,7 +17,7 @@ export class PulseCard extends LitElement {
   title: string;
 
   render() {
-    const hasImage = this.querySelector("[slot='image']");
+    const hasImage = this.querySelector("[slot='image']") !== null;
     const classes = {
       "pulse-c-card": true,
       "pulse-c-card--marketing": this.variant === "promo",

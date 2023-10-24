@@ -14,7 +14,7 @@ export class PulseCheckbox extends PulseFormElement {
   field!: HTMLInputElement;
 
   @property()
-  name?: string;
+  name: string;
 
   @property()
   label!: string;
