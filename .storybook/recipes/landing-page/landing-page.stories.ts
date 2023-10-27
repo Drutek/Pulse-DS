@@ -634,3 +634,7 @@ export const Primary: Story = {
         ${svgExample()} ${footerMarkup()}
       </pulse-flush-image-layout-container>`,
 };
+
+Primary.parameters = {
+  layout: "fullscreen",
+};

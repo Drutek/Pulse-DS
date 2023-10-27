@@ -3,18 +3,29 @@
 .pulse-c-flush-image-layout-container {
   display: flex;
   flex-direction: column-reverse;
+  padding: 0 16px;
 
   @media (min-width: $pulse-bp-lg) {
     display: grid;
     gap: 60px;
     grid-template-columns: auto 1fr;
     width: 100%;
+    padding-left: 16px;
+    padding-right: 0;
   }
 }
 
 .pulse-c-flush-image-layout-container--align-right {
   @media (min-width: $pulse-bp-lg) {
     grid-template-columns: 1fr auto;
+  }
+}
+
+.pulse-c-flush-image-layout-container--align-left {
+  padding: 0 16px;
+  @media (min-width: $pulse-bp-lg) {
+    padding-left: 0;
+    padding-right: 16px;
   }
 }
 
@@ -50,5 +61,5 @@
   .pulse-c-flush-image-layout-container__content {
   grid-column: 1;
   padding-right: 0;
-  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2);
+  padding-left: calc(((100vw - var(--pulse-l-max-width)) / 2));
 }
