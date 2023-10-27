@@ -66,13 +66,18 @@ export class PulseButton extends PulseFormElement {
     };
 
     if (this.href) {
-      return html`<a class="${classMap(classes)}" href="${this.href}">
+      return html`<a
+        class="${classMap(classes)}"
+        href="${this.href}"
+        part="button"
+      >
         <slot name="icon"></slot>${this.text}
       </a>`;
     }
     return html`<button
       class="${classMap(classes)}"
       @click="${this.clickHandler}"
+      part="button"
     >
       <slot name="icon"></slot>${this.text}
     </button>`;
