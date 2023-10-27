@@ -1,3 +1,4 @@
+@import '../../tokens/head.scss';
 .pulse-c-button {
     display: flex;
     align-items: center;
@@ -51,7 +52,7 @@
 }
 
 .pulse-c-button--full-width {
-    width: 100%;
+    width: auto;
     text-align: center;
 }
 
