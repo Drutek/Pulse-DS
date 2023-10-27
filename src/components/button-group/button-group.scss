@@ -7,4 +7,10 @@
         flex-direction: row;
         gap: 2rem;
     }
+    pulse-button::part(button) {
+        width: 100%;
+        @media (min-width: $pulse-bp-md) {
+            width: auto;
+        }
+    }
 }

@@ -24,7 +24,7 @@ export const Secondary: Story = {
 
 export const FullWidth: Story = {
   render: () =>
-    html`<div style="width: 500px">
+    html`<div style="width: 500px; max-width: 100%;">
       <pulse-button fullWidth text="Full Width Button Is Long"></pulse-button>
     </div>`,
 };
