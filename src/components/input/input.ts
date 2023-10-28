@@ -56,7 +56,6 @@ export class PulseInput extends PulseFormElement {
   }
 
   render() {
-    console.log(this.errors);
     const classes = {
       "pulse-c-input": true,
       "pulse-c-input--has-errors": this.errors.length > 0,
