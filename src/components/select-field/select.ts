@@ -144,10 +144,6 @@ export class PulseSelectField extends PulseFormElement {
     this.dispatchEvent(new Event("change"));
   }
 
-  /**
-   * Set form data
-   * 1) Set the element internals to the selected item value if it exists, otherwise the default selected item is the first one
-   */
   private setFormData() {
     this.selectedItem
       ? this.internals.setFormValue(this.selectedItem)
