@@ -6,6 +6,19 @@ import { PulseFormElement } from "../PulseFormElement";
 
 import style from "./select-field.scss?inline";
 
+type OptionType = {
+  label: string;
+  value: string;
+  selected?: boolean;
+};
+
+type ItemType = {
+  optGroupLabel?: string;
+  options?: OptionType[];
+  label?: string;
+  value?: string;
+};
+
 @customElement("pulse-select-field")
 export class PulseSelectField extends PulseFormElement {
   readonly type = "select";
@@ -62,7 +75,7 @@ export class PulseSelectField extends PulseFormElement {
    * 2) `label` represents the `<option>` label
    */
   @property({ type: Array })
-  items: string[] = [];
+  items: ItemType[] = [];
 
   /**
    * Style variant
@@ -185,10 +198,10 @@ export class PulseSelectField extends PulseFormElement {
             aria-describedby="${ifDefined(this.ariaDescribedBy)}"
             @change="${this.handleChange}"
           >
-            ${this.items.map((item: any) => {
+            ${this.items.map((item: ItemType) => {
               if (item.optGroupLabel) {
                 return html`<optgroup label="${item.optGroupLabel}">
-                  ${item.options.map((option: any) => {
+                  ${item.options?.map((option: OptionType) => {
                     return html` <option
                       value="${option.value}"
                       .selected=${option?.selected === true}
@@ -198,7 +211,7 @@ export class PulseSelectField extends PulseFormElement {
                   })}
                 </optgroup>`;
               } else {
-                return html` <option value="${item.value}">
+                return html`<option value="${ifDefined(item.value)}">
                   ${item.label}
                 </option>`;
               }
