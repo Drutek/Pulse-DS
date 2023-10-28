@@ -1,0 +1,51 @@
+@import "../../tokens/head.scss";
+
+.pulse-c-select-field {
+  position: relative;
+}
+
+.pulse-c-select-field__label {
+  @include pulse-theme-typography-label;
+  margin-right: 1rem;
+  font-weight: normal;
+  user-select: none;
+  &:after {
+    transition: background-color 0.4s ease-in-out;
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    border: 2px solid var(--pulse-theme-color-content-knockout-brand);
+    border-radius: 0.5rem;
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+    }
+  }
+
+  .pulse-c-select-field.ds-is-error & {
+    color: var(--pulse-theme-color-content-utility-error);
+  }
+
+  .pulse-c-select-field.ds-is-success & {
+    color: var(--pulse-theme-color-content-utility-success);
+  }
+}
+
+.pulse-c-select-field__body {
+  position: relative;
+}
+
+.pulse-c-select-field__input {
+  border-radius: 0.5rem;
+  border: 1px solid rgba(38, 50, 56, 0.33);
+  width: 100%;
+  padding: 1.5rem;
+  @include pulse-theme-typography-label;
+  font-weight: normal;
+}
+
+/**
+* Remove native select icon
+*/
+select::-ms-expand {
+  display: none;
+}
