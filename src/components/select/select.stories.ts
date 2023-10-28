@@ -43,6 +43,5 @@ export default meta;
 type Story = StoryObj;
 
 export const Primary: Story = {
-  render: ({ items }) =>
-    html`<pulse-select-field .items=${items}></pulse-select-field>`,
+  render: ({ items }) => html`<pulse-select .items=${items}></pulse-select>`,
 };

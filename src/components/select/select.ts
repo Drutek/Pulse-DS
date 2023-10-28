@@ -4,7 +4,7 @@ import { customElement, property, query, queryAll } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 import { PulseFormElement } from "../PulseFormElement";
 
-import style from "./select-field.scss?inline";
+import style from "./select.scss?inline";
 
 type OptionType = {
   label: string;
@@ -19,7 +19,7 @@ type ItemType = {
   value?: string;
 };
 
-@customElement("pulse-select-field")
+@customElement("pulse-select")
 export class PulseSelectField extends PulseFormElement {
   readonly type = "select";
   static get styles() {
@@ -154,25 +154,18 @@ export class PulseSelectField extends PulseFormElement {
     //  console.log(this.errors);
 
     const classes = {
-      "pulse-c-select-field": true,
-      "pulse-c-select-field--display": this.variant === "display",
-      "pulse-c-select-field--inverted": this.inverted === true,
-      "pulse-is-error": !!this.isError,
-      "pulse-is-success": !!this.isSuccess,
+      "pulse-c-select": true,
     };
 
     return html`
       <div class="$${classMap(classes)}">
-        <label
-          class="pulse-c-select-field__label"
-          for="${ifDefined(this.fieldId)}"
-        >
+        <label class="pulse-c-select__label" for="${ifDefined(this.fieldId)}">
           ${this.label}
         </label>
 
-        <div class="pulse-c-select-field__body">
+        <div class="pulse-c-select__body">
           <select
-            class="pulse-c-select-field__input"
+            class="pulse-c-select__input"
             id="${ifDefined(this.fieldId)}"
             name="${ifDefined(this.name)}"
             value="${ifDefined(this.value)}"
@@ -208,6 +201,6 @@ export class PulseSelectField extends PulseFormElement {
 
 declare global {
   interface HTMLElementTagNameMap {
-    "pulse-select-field": PulseSelectField;
+    "pulse-select": PulseSelectField;
   }
 }
