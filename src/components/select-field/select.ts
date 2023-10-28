@@ -69,22 +69,9 @@ export class PulseSelectField extends PulseFormElement {
   @property({ type: Boolean })
   disabled?: boolean;
 
-  /**
-   * Select field option items
-   * 1) optGroupLabel groups `options` items. Only use `label` when not grouping items
-   * 2) `label` represents the `<option>` label
-   */
   @property({ type: Array })
   items: ItemType[] = [];
 
-  /**
-   * Style variant
-   * * <ds-text-passage size="sm">
-   * <ul>
-   * <li>**display** applies branded, bolder display form fields</li>
-   * </ul>
-   * </ds-text-passage>
-   */
   @property()
   variant?: "display";
 
@@ -218,17 +205,6 @@ export class PulseSelectField extends PulseFormElement {
             })}
           </select>
         </div>
-
-        ${this.fieldNote &&
-        html`<ds-field-note
-          id=${ifDefined(this.ariaDescribedBy)}
-          iconName=${ifDefined(this.iconName)}
-          ?isSuccess=${this.isSuccess}
-          ?isError=${this.isError}
-          ?inverted=${this.inverted}
-        >
-          ${this.fieldNote}
-        </ds-field-note> `}
       </div>
     `;
   }

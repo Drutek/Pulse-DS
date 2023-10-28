@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/web-components";
-import "./select-field";
+import "./select";
 
 import { html } from "lit";
 
 const meta: Meta = {
-  component: "pulse-select-field",
-  title: "Form/Select Field",
+  component: "pulse-select",
+  title: "Form/Select",
   args: {
     items: [
       {
