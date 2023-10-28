@@ -45,3 +45,11 @@ type Story = StoryObj;
 export const Primary: Story = {
   render: ({ items }) => html`<pulse-select .items=${items}></pulse-select>`,
 };
+
+export const WithErrors: Story = {
+  render: ({ items }) =>
+    html`<pulse-select
+      .items=${items}
+      errors='["This field is required", "This field is invalid"]'
+    ></pulse-select>`,
+};

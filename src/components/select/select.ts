@@ -194,6 +194,7 @@ export class PulseSelectField extends PulseFormElement {
             })}
           </select>
         </div>
+        ${this.errors.length > 0 ? this.renderErrors() : null}
       </div>
     `;
   }
