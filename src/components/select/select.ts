@@ -140,8 +140,12 @@ export class PulseSelectField extends PulseFormElement {
   handleChange(event: Event) {
     const select = event.target as HTMLSelectElement;
     this.value = select.value;
-    console.log("event", this.value);
-    this.dispatchEvent(new Event("change"));
+    // send out change event
+    const changeEvent = new Event("change", {
+      bubbles: true,
+      cancelable: true,
+    });
+    this.dispatchEvent(changeEvent);
   }
 
   private setFormData() {

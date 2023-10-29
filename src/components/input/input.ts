@@ -29,6 +29,12 @@ export class PulseInput extends PulseFormElement {
   handleInput(event: Event) {
     this.value = (event.target as HTMLInputElement).value;
     this.internals.setFormValue(this.value);
+    // send out a change event
+    const changeEvent = new Event("change", {
+      bubbles: true,
+      cancelable: true,
+    });
+    this.dispatchEvent(changeEvent);
   }
 
   /**
