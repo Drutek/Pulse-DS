@@ -42,6 +42,12 @@ export class PulseCheckbox extends PulseFormElement {
   handleOnChange() {
     this.checked = !this.checked;
     this.setFormData();
+    // send out a change event
+    const changeEvent = new Event("change", {
+      bubbles: true,
+      cancelable: true,
+    });
+    this.dispatchEvent(changeEvent);
   }
 
   formResetCallback(): void {
