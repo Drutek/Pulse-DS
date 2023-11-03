@@ -37,9 +37,9 @@
         position: absolute;
         top: 100%;
 
-        border-left: 1px solid grey;
-        border-right: 1px solid grey;
-        border-bottom: 1px solid grey;
+        border-left: 1px solid  var(--pulse-theme-color-content-default);
+        border-right: 1px solid  var(--pulse-theme-color-content-default);
+        border-bottom: 1px solid  var(--pulse-theme-color-content-default);
         border-bottom-left-radius: 0.25rem;
         border-bottom-right-radius: 0.25rem;
         width: calc(100% + 2px);
