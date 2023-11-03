@@ -86,10 +86,10 @@
           "value": "{font-family.secondary}"
         },
         "font-weight": {
-          "value": "{font-weight.400}"
+          "value": "{font-weight.200}"
         },
         "font-size": {
-          "value": "{font-size.64}"
+          "value": "{font-size.96}"
         },
         "line-height": {
           "value": "1.25"
@@ -132,10 +132,10 @@
           "value": "{font-family.secondary}"
         },
         "font-weight": {
-          "value": "{font-weight.400}"
+          "value": "{font-weight.200}"
         },
         "font-size": {
-          "value": "{font-size.42}"
+          "value": "{font-size.48}"
         },
         "line-height": {
           "value": "1.25"
@@ -178,7 +178,7 @@
           "value": "{font-family.secondary}"
         },
         "font-weight": {
-          "value": "{font-weight.600}"
+          "value": "{font-weight.200}"
         },
         "font-size": {
           "value": "{font-size.28}"

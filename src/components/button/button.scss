@@ -47,7 +47,7 @@
 .pulse-c-button--lg {
     padding: 28px 58px;
     font-size: 20px;
-    font-family: 'Majer', sans-serif;
+    font-family: --var(--pulse-font-family-secondary);
     max-height: 74px; // Not sure how to handle this right with the icon.
 }
 

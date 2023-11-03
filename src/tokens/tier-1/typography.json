@@ -4,7 +4,7 @@
       "value": "'Montserrat', sans-serif"
     },
     "secondary": {
-      "value": "'Majer', sans-serif"
+      "value": "'Geist', sans-serif"
     }
   },
   "font-size": {
@@ -52,6 +52,12 @@
     },
     "64": {
       "value": "4rem"
+    },
+    "72": {
+      "value": "4.5rem"
+    },
+    "96": {
+      "value": "6rem"
     }
   },
   "line-height": {
@@ -90,6 +96,9 @@
     }
   },
   "font-weight": {
+    "200": {
+      "value": "200"
+    },
     "400": {
       "value": "400"
     },
