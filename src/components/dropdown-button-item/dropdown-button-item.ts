@@ -12,6 +12,9 @@ export class PulseDropdownButtonItem extends LitElement {
   href?: string | null;
 
   @property()
+  text = "Item";
+
+  @property()
   target: "_blank" | "_self" | "_parent" | "_top" = "_self";
 
   @property()
@@ -24,12 +27,14 @@ export class PulseDropdownButtonItem extends LitElement {
       "pulse-c-dropdown-button-item--danger": this.variant === "danger",
     };
     return html`<li class="${classMap(classes)}">
-      <a
-        class="pulse-c-dropdown-button-item__link"
-        href=${this.href}
-        target=${this.target}
-        ><slot></slot
-      ></a>
+      <slot>
+        <a
+          class="pulse-c-dropdown-button-item__link"
+          href=${this.href}
+          target=${this.target}
+          >${this.text}</a
+        >
+      </slot>
     </li>`;
   }
 }
