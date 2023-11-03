@@ -19,6 +19,9 @@
     text-align: center;
     .pulse-c-card--info & {
         text-align: left;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
     }
 }
 
