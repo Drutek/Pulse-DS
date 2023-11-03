@@ -19,20 +19,12 @@ type Story = StoryObj;
 export const Primary: Story = {
   render: () =>
     html`<pulse-dropdown-button variant="primary" text="Options">
-        <<<<<<< HEAD
         <pulse-dropdown-button-item text="Item 1"></pulse-dropdown-button-item>
         <pulse-dropdown-button-item text="Item 2"></pulse-dropdown-button-item>
         <pulse-dropdown-button-item
           text="Danger Item"
           variant="danger"
         ></pulse-dropdown-button-item>
-        =======
-        <pulse-dropdown-button-item>Item 1</pulse-dropdown-button-item>
-        <pulse-dropdown-button-item>Item 2</pulse-dropdown-button-item>
-        <pulse-dropdown-button-item variant="danger"
-          >Item 3</pulse-dropdown-button-item
-        >
-        >>>>>>> f7f54b3 (Addition of Dropdown Button Component (#66))
       </pulse-dropdown-button>
       <p>lorem ipsum</p> `,
 };

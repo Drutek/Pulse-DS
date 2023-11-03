@@ -12,12 +12,9 @@ export class PulseDropdownButtonItem extends LitElement {
   href?: string | null;
 
   @property()
-<<<<<<< HEAD
   text = "Item";
 
   @property()
-=======
->>>>>>> f7f54b3 (Addition of Dropdown Button Component (#66))
   target: "_blank" | "_self" | "_parent" | "_top" = "_self";
 
   @property()
