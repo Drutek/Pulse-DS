@@ -1,0 +1,25 @@
+@import '../../tokens/head.scss';
+
+.pulse-c-dropdown-button-item {
+    @include pulse-theme-typography-label-sm;
+
+
+    &:hover {
+        background-color: var(--pulse-color-neutral-100);
+    }
+}
+
+.pulse-c-dropdown-button-item--danger {
+    background-color: var(--pulse-theme-color-content-utility-error);
+    color: white;
+    &:hover {
+        background-color: var(--pulse-theme-color-content-utility-error-hover);
+    }
+}
+
+.pulse-c-dropdown-button-item__link {
+    padding: 0.5rem;
+    text-decoration: none;
+    color: var(--pulse-color-grey-900);
+    display: block;
+}
