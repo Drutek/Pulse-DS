@@ -19,11 +19,12 @@ type Story = StoryObj;
 export const Primary: Story = {
   render: () =>
     html`<pulse-dropdown-button variant="primary" text="Options">
-        <pulse-dropdown-button-item>Item 1</pulse-dropdown-button-item>
-        <pulse-dropdown-button-item>Item 2</pulse-dropdown-button-item>
-        <pulse-dropdown-button-item variant="danger"
-          >Item 3</pulse-dropdown-button-item
-        >
+        <pulse-dropdown-button-item text="Item 1"></pulse-dropdown-button-item>
+        <pulse-dropdown-button-item text="Item 2"></pulse-dropdown-button-item>
+        <pulse-dropdown-button-item
+          text="Danger Item"
+          variant="danger"
+        ></pulse-dropdown-button-item>
       </pulse-dropdown-button>
       <p>lorem ipsum</p> `,
 };
@@ -45,22 +46,15 @@ Primary.play = async ({ canvasElement }) => {
   await userEvent.click(button);
   await userEvent.click(canvasElement);
   expect(dropdownButton.isOpen).toBeFalsy();
-  // const details = accordionOne.shadowRoot?.querySelector(
-  //   "details",
-  // ) as HTMLDetailsElement;
-  // const summary = accordionOne.shadowRoot?.querySelector(
-  //   "summary",
-  // ) as HTMLElement;
-  // // click the first accordion panel
-  // userEvent.click(summary);
-  // // wait for the animation to finish
-  // await new Promise((resolve) => setTimeout(resolve, 500));
-  // // check that the first accordion panel is open by checking the open attribute
-  // expect(details.open).toBeTruthy();
-  // // Now close it
-  // userEvent.click(summary);
-  // // wait for the animation to finish
-  // await new Promise((resolve) => setTimeout(resolve, 300));
-  // // check that the first accordion panel is closed by checking the open attribute
-  // expect(details.open).toBeFalsy();
+};
+
+export const withButton: Story = {
+  render: () =>
+    html`<pulse-dropdown-button variant="primary" text="Options">
+      <pulse-dropdown-button-item></pulse-dropdown-button-item>
+      <pulse-dropdown-button-item></pulse-dropdown-button-item>
+      <pulse-dropdown-button-item variant="danger"
+        ><form><button>Button</button></form></pulse-dropdown-button-item
+      >
+    </pulse-dropdown-button> `,
 };
