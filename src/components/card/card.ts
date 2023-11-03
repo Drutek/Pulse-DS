@@ -30,6 +30,7 @@ export class PulseCard extends LitElement {
           <slot name="image"></slot>
         </div>
         <pulse-heading>${this.title}</pulse-heading>
+        <slot name="actions"></slot>
       </div>
       <div class="pulse-c-card__body">
         <slot></slot>

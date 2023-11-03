@@ -3,6 +3,8 @@ import "./card";
 import "../text-passage/text-passage";
 import "../button/button";
 import "../button-group/button-group";
+import "../dropdown-button/dropdown-button";
+import "../dropdown-button-item/dropdown-button-item";
 
 import { html } from "lit";
 
@@ -212,5 +214,23 @@ export const Info: Story = {
           >Delete</pulse-button
         >
       </form>
+    </pulse-card>`,
+};
+
+export const InfoCardWithActions: Story = {
+  render: () =>
+    html`<pulse-card variant="info" title="Pulse App">
+      <p>spencer.gleichner@yahoo.com</p>
+      <pulse-dropdown-button slot="actions" variant="primary" text="Options">
+        <pulse-dropdown-button-item>Item 1</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item>Item 2</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item variant="danger"
+          >Item 3</pulse-dropdown-button-item
+        >
+      </pulse-dropdown-button>
+
+      <div class="pulse-u-display-block pulse-u-mb-4">
+        <span class="p-1 px-3 text-sm bg-gray-100 rounded">no projects</span>
+      </div>
     </pulse-card>`,
 };
