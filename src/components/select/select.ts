@@ -121,7 +121,6 @@ export class PulseSelectField extends PulseFormElement {
     super.connectedCallback();
 
     this.selectOptions.forEach((item) => {
-      console.log(item, item.selected);
       if (item.selected === true) {
         this.selectedItem = item.value;
         this.value = item.value;
