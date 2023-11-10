@@ -33,6 +33,7 @@ const meta: Meta = {
       {
         label: "No option group item 2",
         value: "no-option-group-item-2",
+        selected: true,
       },
     ],
   },

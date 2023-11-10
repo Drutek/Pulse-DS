@@ -17,6 +17,7 @@ type ItemType = {
   options?: OptionType[];
   label?: string;
   value?: string;
+  selected?: boolean;
 };
 
 @customElement("pulse-select")
@@ -122,6 +123,7 @@ export class PulseSelectField extends PulseFormElement {
     this.selectOptions.forEach((item) => {
       if (item.selected === true) {
         this.selectedItem = item.value;
+        this.value = item.value;
       }
     });
 
@@ -191,7 +193,10 @@ export class PulseSelectField extends PulseFormElement {
                   })}
                 </optgroup>`;
               } else {
-                return html`<option value="${ifDefined(item.value)}">
+                return html`<option
+                  value="${ifDefined(item.value)}"
+                  .selected="${item.selected}"
+                >
                   ${item.label}
                 </option>`;
               }
