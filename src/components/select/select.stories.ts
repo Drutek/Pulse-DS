@@ -14,7 +14,6 @@ const meta: Meta = {
           {
             label: "Option Group Item 1",
             value: "option-group-item-1",
-            selected: true,
           },
           {
             label: "Option Group Item 2",
@@ -29,11 +28,11 @@ const meta: Meta = {
       {
         label: "No option group item 1",
         value: "no-option-group-item-1",
+        selected: true,
       },
       {
         label: "No option group item 2",
         value: "no-option-group-item-2",
-        selected: true,
       },
     ],
   },
