@@ -186,7 +186,7 @@ export class PulseSelectField extends PulseFormElement {
                   ${item.options?.map((option: OptionType) => {
                     return html` <option
                       value="${option.value}"
-                      .selected=${option?.selected === true}
+                      ?selected=${option?.selected === true}
                     >
                       ${option.label}
                     </option>`;
@@ -195,7 +195,7 @@ export class PulseSelectField extends PulseFormElement {
               } else {
                 return html`<option
                   value="${ifDefined(item.value)}"
-                  .selected="${item.selected}"
+                  ?selected="${item.selected}"
                 >
                   ${item.label}
                 </option>`;
