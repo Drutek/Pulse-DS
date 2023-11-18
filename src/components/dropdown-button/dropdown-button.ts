@@ -1,6 +1,7 @@
 import { LitElement, html, unsafeCSS } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
+import { isServer } from "lit";
 
 import style from "./dropdown-button.scss?inline";
 
@@ -22,8 +23,10 @@ export class PulseDropdownButton extends LitElement {
 
   connectedCallback() {
     super.connectedCallback();
+    if (!isServer) {
+      document.addEventListener("click", this.closeOnOutsideClick.bind(this));
+    }
     // set up an event listener on the document to close the dropdown when clicking outside
-    document.addEventListener("click", this.closeOnOutsideClick.bind(this));
   }
 
   /**
