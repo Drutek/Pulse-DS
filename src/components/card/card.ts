@@ -1,5 +1,5 @@
 import { LitElement, html, unsafeCSS } from "lit";
-import { customElement, property } from "lit/decorators.js";
+import { customElement, property, state } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 
 import "../heading/heading";
@@ -16,13 +16,19 @@ export class PulseCard extends LitElement {
   @property({ type: String })
   title: string;
 
+  @state()
+  private hasImage = false;
+
+  firstUpdated() {
+    this.hasImage = this.querySelector("[slot='image']") !== null;
+  }
+
   render() {
-    const hasImage = this.querySelector("[slot='image']") !== null;
     const classes = {
       "pulse-c-card": true,
       "pulse-c-card--marketing": this.variant === "promo",
       "pulse-c-card--info": this.variant === "info",
-      "pulse-c-card--has-image": hasImage,
+      "pulse-c-card--has-image": this.hasImage,
     };
     return html`<article class="${classMap(classes)}">
       <div class="pulse-c-card__header">
