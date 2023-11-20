@@ -59,7 +59,7 @@
     "typescript": "^5.0.2",
     "vite": "^4.4.5",
     "vite-plugin-turbosnap": "^1.0.3",
-    "wait-on": "^7.0.1"
+    "wait-on": "^7.2.0"
   },
   "readme": "ERROR: No README data found!",
   "_id": "pulse-ds@0.0.0",
