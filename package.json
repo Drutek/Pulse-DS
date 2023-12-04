@@ -54,7 +54,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "sass": "^1.68.0",
-    "storybook": "^7.5.1",
+    "storybook": "^7.6.3",
     "style-dictionary": "^3.8.0",
     "typescript": "^5.0.2",
     "vite": "^4.4.5",
