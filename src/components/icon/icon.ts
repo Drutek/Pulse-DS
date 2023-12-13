@@ -9,7 +9,6 @@ export class PulseIcon extends LitElement {
   static styles = unsafeCSS(style);
 
   firstUpdated() {
-    console.log("firstUpdate");
     this.includeIconFont();
   }
 
