@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/web-components";
 import "./button";
+import "../icon/icon";
 
 import { html } from "lit";
 
@@ -68,6 +69,13 @@ export const WithIcon: Story = {
           />
         </svg>
       </span>
+    </pulse-button>`,
+};
+
+export const withPulseIcon: Story = {
+  render: () =>
+    html`<pulse-button variant="secondary" text="Start for free">
+      <pulse-icon slot="icon" icon="home"></pulse-icon>
     </pulse-button>`,
 };
 
