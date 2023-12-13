@@ -50,9 +50,9 @@ export class PulseIcon extends LitElement {
       "pulse-c-icon--large": this.size === "large",
       "pulse-c-icon--loaded": this.hasLoaded,
     };
-    return html`<span aria-hidden="true" class="${classMap(classes)}"
-      >${this.icon}</span
-    >`;
+    return html`<div aria-hidden="true" class="${classMap(classes)}">
+      ${this.icon}
+    </div>`;
   }
 }
 

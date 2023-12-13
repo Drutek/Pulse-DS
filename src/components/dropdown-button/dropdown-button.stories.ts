@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/web-components";
 import "./dropdown-button";
 import "../dropdown-button-item/dropdown-button-item";
+import "../icon/icon";
 import userEvent from "@testing-library/user-event";
 import { expect } from "@storybook/jest";
 
@@ -56,5 +57,15 @@ export const withButton: Story = {
       <pulse-dropdown-button-item variant="danger"
         ><form><button>Button</button></form></pulse-dropdown-button-item
       >
+    </pulse-dropdown-button> `,
+};
+
+export const withIconButton: Story = {
+  render: () =>
+    html`<pulse-dropdown-button variant="primary" text="Options">
+      <pulse-dropdown-button-item></pulse-dropdown-button-item>
+      <pulse-dropdown-button-item></pulse-dropdown-button-item>
+      <pulse-dropdown-button-item variant="danger"></pulse-dropdown-button-item>
+      <pulse-icon slot="text" icon="menu"></pulse-icon>
     </pulse-dropdown-button> `,
 };
