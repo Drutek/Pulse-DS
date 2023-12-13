@@ -8,6 +8,7 @@
     color: var(--pulse-theme-color-content-default);
     border: 1px solid  var(--pulse-theme-color-content-default);
     border-radius: 8px;
+
 }
 
 .pulse-c-dropdown-button--open  {
@@ -15,13 +16,17 @@
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
     box-shadow: unset;
+    border-top: 1px solid  var(--pulse-theme-color-content-default);
 }
 
 .pulse-c-dropdown-button__button {
     border: none;
     padding: 0.5rem;
     background: none;
+
     @include pulse-theme-typography-label;
+
+    line-height: 1 !important;
 }
 
 .pulse-c-dropdown-button__menu {
@@ -42,7 +47,9 @@
         border-bottom: 1px solid  var(--pulse-theme-color-content-default);
         border-bottom-left-radius: 0.25rem;
         border-bottom-right-radius: 0.25rem;
+        border-top: 1px solid  var(--pulse-theme-color-content-default);
         width: calc(100% + 2px);
+        min-width: fit-content;
         left: -1px;
     }
 }

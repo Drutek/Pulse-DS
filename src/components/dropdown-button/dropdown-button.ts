@@ -57,10 +57,11 @@ export class PulseDropdownButton extends LitElement {
         aria-expanded=${this.isOpen}
         aria-haspopup="true"
         aria-controls="menu"
+        aria-label=${this.text}
         class="pulse-c-dropdown-button__button"
         @click=${this.toggle}
       >
-        ${this.text}
+        <slot name="text">${this.text}</slot>
       </button>
       <menu class="pulse-c-dropdown-button__menu" id="menu">
         <ul class="pulse-c-dropdown-button__menu-list">

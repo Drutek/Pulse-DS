@@ -1,6 +1,9 @@
 @import '../../tokens/head.scss';
 /* fallback */
-  
+  :host {
+    pointer-events: none;
+    display: grid;
+  }
   .material-symbols-outlined {
     font-family: 'Material Symbols Outlined';
     font-weight: normal;
@@ -18,6 +21,7 @@
   }
 
 .pulse-c-icon {
+    pointer-events: none;
     color: inherit;
     visibility: hidden;
 }
