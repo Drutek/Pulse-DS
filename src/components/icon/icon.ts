@@ -8,8 +8,7 @@ import style from "./icon.scss?inline";
 export class PulseIcon extends LitElement {
   static styles = unsafeCSS(style);
 
-  connectedCallback(): void {
-    super.connectedCallback();
+  firstUpdated() {
     this.includeIconFont();
   }
 
