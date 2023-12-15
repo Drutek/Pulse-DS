@@ -25,9 +25,11 @@ export class PulseDialogCard extends LitElement {
           <pulse-heading variant="title-sm" tagname="h2"
             >${this.title}</pulse-heading
           >
-          <pulse-text-passage>
-            <slot></slot>
-          </pulse-text-passage>
+          <div class="inner-content">
+            <pulse-text-passage>
+              <slot></slot>
+            </pulse-text-passage>
+          </div>
         </div>
       </div>
     </div>`;

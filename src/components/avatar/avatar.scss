@@ -1,13 +1,13 @@
 @import '../../tokens/head.scss';
 
 .pulse-c-avatar {
-    
+    background: var(--pulse-color-neutral-white);
 }
 
 .pulse-c-avatar__image {
     aspect-ratio: 1;
     /** make sure the avatar image fits the container */
-    object-fit: cover;
+    object-fit: contain;
     .pulse-c-avatar--small & {
         width: 75px;
     }
