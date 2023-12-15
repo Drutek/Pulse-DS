@@ -39,3 +39,13 @@ export const WithContent: Story = {
       ></pulse-text-area
     >`,
 };
+
+export const WithHTMLInValue: Story = {
+  render: () =>
+    html`<pulse-text-area
+      label="Text Area"
+      variant="primary"
+      value="&lt;h1&gt;Hello World&lt;/h1&gt;"
+    >
+    </pulse-text-area>`,
+};

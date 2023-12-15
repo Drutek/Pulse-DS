@@ -2,6 +2,7 @@ import { html, unsafeCSS } from "lit";
 import { customElement, property, query } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 import { ifDefined } from "lit/directives/if-defined.js";
+import { unsafeHTML } from "lit/directives/unsafe-html.js";
 
 import style from "./text-area.scss?inline";
 import { PulseFormElement } from "../PulseFormElement";
@@ -36,6 +37,7 @@ export class PulseTextArea extends PulseFormElement {
         id="textarea"
         .value="${this.value}"
       >
+      ${unsafeHTML(this.value)}
 </textarea
       >
       ${this.errors.length > 0 ? this.renderErrors() : null}</label
