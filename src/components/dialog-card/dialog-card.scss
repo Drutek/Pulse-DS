@@ -1,7 +1,7 @@
 @import '../../tokens/head.scss';
 
 .pulse-c-dialog-card {
-    
+
 }
 
 .container {
@@ -23,11 +23,14 @@
     border-radius: 40px;  /* More rounded corners for the inset */
     box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);  /* Subtle shadow for depth */
     padding: 2rem;
-    padding-right: 75px;
-    position: absolute;
-    top: 20px;
-    left:0;
-    overflow-y: scroll;
+    overflow:hidden;
+    margin-top: 1rem;
+  }
+  .inner-content {
+    overflow-y: auto;
+    max-height: 400px;
+    position: relative;
+    margin-bottom: 1rem;
   }
   
   
