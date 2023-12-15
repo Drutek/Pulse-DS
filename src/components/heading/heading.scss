@@ -60,4 +60,9 @@
   .pulse-c-heading--title-sm {
     @include pulse-theme-typography-title-sm();
   }
+
+  .pulse-c-heading--title-xs {
+    @include pulse-theme-typography-title-sm();
+    font-size: 1.25rem;
+  }
   

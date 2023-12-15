@@ -23,6 +23,7 @@ export * from "./accordion/accordion";
 export * from "./accordion-panel/accordion-panel";
 export * from "./checkbox/checkbox";
 /* PLOP_INJECT_IMPORT */
+export * from './toast/toast';
 export * from './icon/icon';
 export * from './badge/badge';
 export * from './breadcrumb/breadcrumb';

@@ -26,6 +26,9 @@ export class PulseButton extends PulseFormElement {
   href: string;
 
   @property()
+  ariaLabel: string;
+
+  @property()
   type: "button" | "submit" | "reset" = "button";
 
   @query("button")
@@ -78,6 +81,7 @@ export class PulseButton extends PulseFormElement {
       class="${classMap(classes)}"
       @click="${this.clickHandler}"
       part="button"
+      aria-label="${this.ariaLabel}"
     >
       <slot name="icon"></slot>${this.text}
     </button>`;

@@ -56,6 +56,10 @@
     text-align: center;
 }
 
+.pulse-c-button--bare {
+    padding: 8px;
+}
+
 
 ::slotted([slot="icon"]) {
     height: 30px;
