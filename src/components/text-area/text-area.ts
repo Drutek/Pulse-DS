@@ -2,7 +2,6 @@ import { html, unsafeCSS } from "lit";
 import { customElement, property, query } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 import { ifDefined } from "lit/directives/if-defined.js";
-import { unsafeHTML } from "lit/directives/unsafe-html.js";
 
 import style from "./text-area.scss?inline";
 import { PulseFormElement } from "../PulseFormElement";
@@ -23,6 +22,12 @@ export class PulseTextArea extends PulseFormElement {
     this.internals.setFormValue(this.value);
   }
 
+  decodeHTMLSpecialChars(value: string) {
+    const txt = document.createElement("textarea");
+    txt.innerHTML = value;
+    return txt.value;
+  }
+
   render() {
     const classes = {
       "pulse-c-text-area": true,
@@ -35,11 +40,9 @@ export class PulseTextArea extends PulseFormElement {
         @input="${this.handleInput}"
         name="${ifDefined(this.name)}"
         id="textarea"
-        .value="${this.value}"
+        .value="${this.decodeHTMLSpecialChars(this.value)}"
       >
-      ${unsafeHTML(this.value)}
-</textarea
-      >
+</textarea>
       ${this.errors.length > 0 ? this.renderErrors() : null}</label
     >`;
   }
