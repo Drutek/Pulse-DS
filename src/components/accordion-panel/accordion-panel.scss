@@ -1,9 +1,12 @@
 @import "../../tokens/head.scss";
 
 .pulse-c-accordion-panel {
-  overflow: hidden;
   border: 3px solid var(--pulse-theme-color-content-knockout-brand);
   border-radius: 0.5rem;
+  &.pulse-c-accordion-panel--animating {
+    overflow: hidden;
+  
+  }
 }
 
 .pulse-c-accordion-panel__summary {

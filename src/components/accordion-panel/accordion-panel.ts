@@ -88,6 +88,7 @@ export class PulseAccordionPanel extends LitElement {
     const classes = {
       "pulse-c-accordion-panel": true,
       "pulse-c-accordion-panel--open": this.isOpen,
+      "pulse-c-accordion-panel--animating": this.isAnimating,
     };
 
     const toggleSvg = () =>
