@@ -3,7 +3,7 @@
     "typography": {
       "display": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.400}"
@@ -43,7 +43,7 @@
       },
       "display-sm": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.400}"
@@ -83,7 +83,7 @@
       },
       "headline-lg": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.200}"
@@ -129,7 +129,7 @@
       },
       "headline": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.200}"
@@ -175,7 +175,7 @@
       },
       "headline-sm": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.200}"
@@ -221,7 +221,7 @@
       },
       "title-lg": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.600}"
@@ -261,7 +261,7 @@
       },
       "title": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
           "value": "{font-weight.600}"
@@ -281,10 +281,10 @@
       },
       "title-sm": {
         "font-family": {
-          "value": "{font-family.secondary}"
+          "value": "{font-family.primary}"
         },
         "font-weight": {
-          "value": "{font-weight.600}"
+          "value": "{font-weight.400}"
         },
         "font-size": {
           "value": "{font-size.24}"

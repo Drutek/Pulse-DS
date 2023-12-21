@@ -7,7 +7,7 @@
 }
 
 .pulse-c-card--info {
-    border: 3px solid var(--pulse-color-neutral-700);
+    border: 1px solid var(--pulse-color-neutral-300);
     border-radius: 0.5rem;
     padding: 1rem;
 }
@@ -38,5 +38,13 @@
 
     .pulse-c-card--has-image & {
         display: block;
+    }
+}
+
+.pulse-c-card__title {
+    .pulse-c-card--info & {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
     }
 }
