@@ -5,6 +5,7 @@ import "../button/button";
 import "../button-group/button-group";
 import "../dropdown-button/dropdown-button";
 import "../dropdown-button-item/dropdown-button-item";
+import "../badge/badge";
 
 import { html } from "lit";
 
@@ -232,5 +233,19 @@ export const InfoCardWithActions: Story = {
       <div class="pulse-u-display-block pulse-u-mb-4">
         <span class="p-1 px-3 text-sm bg-gray-100 rounded">no projects</span>
       </div>
+    </pulse-card>`,
+};
+
+export const InfoCardWithBadgeInPostTitle: Story = {
+  render: () =>
+    html`<pulse-card variant="info" title="Pulse App">
+      <pulse-badge slot="post:title">No Projects</pulse-badge>
+      <pulse-dropdown-button slot="actions" variant="primary" text="Options">
+        <pulse-dropdown-button-item>Item 1</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item>Item 2</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item variant="danger"
+          >Item 3</pulse-dropdown-button-item
+        >
+      </pulse-dropdown-button>
     </pulse-card>`,
 };
