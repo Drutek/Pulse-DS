@@ -249,3 +249,21 @@ export const InfoCardWithBadgeInPostTitle: Story = {
       </pulse-dropdown-button>
     </pulse-card>`,
 };
+
+export const InfoCardWithBadgeInKicker: Story = {
+  render: () =>
+    html`<pulse-card variant="info" title="Pulse App">
+      <pulse-badge slot="kicker">No Projects</pulse-badge>
+      <pulse-badge slot="kicker" variant="success">New Emails</pulse-badge>
+      <pulse-badge slot="kicker" variant="warning"
+        >No contact since tuesday</pulse-badge
+      >
+      <pulse-dropdown-button slot="actions" variant="primary" text="Options">
+        <pulse-dropdown-button-item>Item 1</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item>Item 2</pulse-dropdown-button-item>
+        <pulse-dropdown-button-item variant="danger"
+          >Item 3</pulse-dropdown-button-item
+        >
+      </pulse-dropdown-button>
+    </pulse-card>`,
+};
