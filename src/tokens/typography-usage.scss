@@ -97,7 +97,7 @@
     text-wrap: var(--pulse-theme-typography-headline-sm-mobile-text-wrap);
     
   
-    @media all and (min-width: $pulse-bp-md) {
+    @media all and (min-width: $pulse-bp-md) { 
       font-family: var(--pulse-theme-typography-headline-sm-font-family) $important;
       font-weight: var(--pulse-theme-typography-headline-sm-font-weight) $important;
       font-size: var(--pulse-theme-typography-headline-sm-font-size) $important;
@@ -107,6 +107,29 @@
       text-wrap: var(--pulse-theme-typography-headline-sm-text-wrap);
     }
   }
+
+  
+  @mixin pulse-theme-typography-headline-xs($important: null) {
+    font-family: var(--pulse-theme-typography-headline-xs-mobile-font-family) $important;
+    font-weight: var(--pulse-theme-typography-headline-xs-mobile-font-weight) $important;
+    font-size: var(--pulse-theme-typography-headline-xs-mobile-font-size) $important;
+    line-height: var(--pulse-theme-typography-headline-xs-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-headline-xs-mobile-letter-spacing) $important;
+    text-transform: var(--pulse-theme-typography-headline-xs-mobile-text-transform) $important;
+    text-wrap: var(--pulse-theme-typography-headline-xs-mobile-text-wrap);
+    
+  
+    @media all and (min-width: $pulse-bp-md) { 
+      font-family: var(--pulse-theme-typography-headline-xs-font-family) $important;
+      font-weight: var(--pulse-theme-typography-headline-xs-font-weight) $important;
+      font-size: var(--pulse-theme-typography-headline-xs-font-size) $important;
+      line-height: var(--pulse-theme-typography-headline-xs-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-headline-xs-letter-spacing) $important;
+      text-transform: var(--pulse-theme-typography-headline-xs-text-transform) $important;
+      text-wrap: var(--pulse-theme-typography-headline-xs-text-wrap);
+    }
+  }
+  
   
   //
   // Title text

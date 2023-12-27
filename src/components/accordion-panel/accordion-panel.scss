@@ -5,7 +5,6 @@
   border-radius: 0.5rem;
   &.pulse-c-accordion-panel--animating {
     overflow: hidden;
-  
   }
 }
 
@@ -16,27 +15,32 @@
   align-items: center;
   list-style: none;
   cursor: pointer;
-  padding: 1rem 0.5rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem 0.5rem 0 0;
 
-
-
-  &:hover {
+  &:hover,
+  .pulse-c-accordion-panel--open & {
     background-color: var(--pulse-color-neutral-100);
+  }
+
+  // smaller header
+  .pulse-c-accordion-panel--small & {
+    @include pulse-theme-typography-headline-xs;
   }
 }
 
 .pulse-c-accordion-panel__content {
   @include pulse-theme-typography-body-sm;
-  padding: 1em 0.5em;
+  padding: 0.75rem;
 }
 
 .pulse-c-accordion-panel__arrow-image {
-  transition: transform 0.250s ease-in-out;
+  transition: transform 0.25s ease-in-out;
   .pulse-c-accordion-panel--open & {
     transform: rotate(180deg);
   }
 }
 
 .pulse-c-accordion-panel__summary::-webkit-details-marker {
-  display:none;
+  display: none;
 }

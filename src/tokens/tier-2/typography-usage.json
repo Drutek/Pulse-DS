@@ -219,6 +219,29 @@
           "value": "balance"
         }
       },
+      "headline-xs": {
+        "font-family": {
+          "value": "{font-family.primary}"
+        },
+        "font-weight": {
+          "value": "{font-weight.600}"
+        },
+        "font-size": {
+          "value": "{font-size.16}"
+        },
+        "line-height": {
+          "value": "{line-height.20}"
+        },
+        "letter-spacing": {
+          "value": "normal"
+        },
+        "text-transform": {
+          "value": "none"
+        },
+        "text-wrap": {
+          "value": "balance"
+        }
+      },
       "title-lg": {
         "font-family": {
           "value": "{font-family.primary}"

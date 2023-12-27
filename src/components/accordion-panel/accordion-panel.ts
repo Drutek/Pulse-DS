@@ -1,5 +1,5 @@
 import { LitElement, html, unsafeCSS } from "lit";
-import { customElement, query, state } from "lit/decorators.js";
+import { customElement, query, state, property } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 
 import style from "./accordion-panel.scss?inline";
@@ -7,6 +7,15 @@ import style from "./accordion-panel.scss?inline";
 @customElement("pulse-accordion-panel")
 export class PulseAccordionPanel extends LitElement {
   static styles = unsafeCSS(style);
+
+  @property()
+  size: "standard" | "small" = "standard";
+
+  @property({ type: String })
+  noContent = "No content available";
+
+  @query("slot:not([name])")
+  defaultSlot!: HTMLSlotElement;
 
   @query("details")
   details!: HTMLDetailsElement;
@@ -22,6 +31,9 @@ export class PulseAccordionPanel extends LitElement {
 
   @state()
   animation!: Animation;
+
+  @state()
+  hasContentSlot = false;
 
   handleClick(event: PointerEvent): void {
     event.preventDefault();
@@ -84,11 +96,27 @@ export class PulseAccordionPanel extends LitElement {
     return this.details.animate(keyframes, timing);
   }
 
+  firstUpdated() {
+    this.hasContentSlot = this.assignedTemplateSlots();
+  }
+
+  // Method to check if the slot is empty
+  assignedTemplateSlots() {
+    const availableSlot = this.defaultSlot;
+    if (availableSlot) {
+      return availableSlot.assignedNodes({ flatten: true })?.some((n) => {
+        return n.nodeName !== "#text";
+      });
+    }
+    return false;
+  }
+
   render() {
     const classes = {
       "pulse-c-accordion-panel": true,
       "pulse-c-accordion-panel--open": this.isOpen,
       "pulse-c-accordion-panel--animating": this.isAnimating,
+      [`pulse-c-accordion-panel--${this.size}`]: true,
     };
 
     const toggleSvg = () =>
@@ -112,11 +140,12 @@ export class PulseAccordionPanel extends LitElement {
             class="pulse-c-accordion-panel__arrow ${this.isOpen
               ? "open"
               : "closed"}"
-            >${toggleSvg()}</span
-          >
+            >${toggleSvg()}
+          </span>
         </summary>
         <div class="pulse-c-accordion-panel__content">
-          <slot>content</slot>
+          <slot></slot>
+          ${!this.hasContentSlot ? html`<p>${this.noContent}</p>` : ``}
         </div>
       </details>
     `;
