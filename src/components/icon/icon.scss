@@ -1,45 +1,45 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 /* fallback */
-  :host {
-    align-items: center;
-    pointer-events: none;
-    display: flex;
-    justify-content: center;
-  }
-  .material-symbols-outlined {
-    font-family: 'Material Symbols Outlined';
-    font-weight: normal;
-    font-style: normal;
-    font-size: 24px;
-    line-height: 1;
-    letter-spacing: normal;
-    text-transform: none;
-    display: inline-block;
-    white-space: nowrap;
-    word-wrap: normal;
-    direction: ltr;
-    -webkit-font-feature-settings: 'liga';
-    -webkit-font-smoothing: antialiased;
-  }
+:host {
+  align-items: center;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+}
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
 
 .pulse-c-icon {
-    pointer-events: none;
-    color: inherit;
-    visibility: hidden;
+  pointer-events: none;
+  color: inherit;
+  visibility: hidden;
 }
 
 .pulse-c-icon--loaded {
-    visibility: visible;
+  visibility: visible;
 }
 
 .pulse-c-icon--small {
-    font-size: 16px;
+  font-size: 16px;
 }
 
 .pulse-c-icon--medium {
-    font-size: 24px;
+  font-size: 24px;
 }
 
 .pulse-c-icon--large {
-    font-size: 32px;
+  font-size: 32px;
 }

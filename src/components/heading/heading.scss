@@ -1,68 +1,67 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 :root {
-    display: block;
+  display: block;
 }
 
 .pulse-c-heading {
-    margin: 0;
-    padding: 0;
-    font-weight: var(--pulse-font-weight-regular);
-    font-family: var(--pulse-font-family-secondary);
-    color: var(--pulse-theme-color-content-default);
+  margin: 0;
+  padding: 0;
+  font-weight: var(--pulse-font-weight-regular);
+  font-family: var(--pulse-font-family-secondary);
+  color: var(--pulse-theme-color-content-default);
 }
 
 /**
  * Heading component
  */
 .pulse-c-heading {
-    margin: 0;
-  }
-  
-  /**
+  margin: 0;
+}
+
+/**
    * Heading with headline-lg preset applied
    */
-  .pulse-c-heading--headline-lg {
-    @include pulse-theme-typography-headline-lg();
-  }
-  
-  /**
+.pulse-c-heading--headline-lg {
+  @include pulse-theme-typography-headline-lg();
+}
+
+/**
    * Heading with headline preset applied
    */
-  .pulse-c-heading--headline {
-    @include pulse-theme-typography-headline();
-  }
-  
-  /**
+.pulse-c-heading--headline {
+  @include pulse-theme-typography-headline();
+}
+
+/**
    * Heading with headline-sm preset applied
    */
-  .pulse-c-heading--headline-sm {
-    @include pulse-theme-typography-headline-sm();
-  }
-  
-  /**
+.pulse-c-heading--headline-sm {
+  @include pulse-theme-typography-headline-sm();
+}
+
+/**
    * Heading with title-lg preset applied
    */
-  .pulse-c-heading--title-lg {
-    @include pulse-theme-typography-title-lg();
-  }
-  
-  /**
+.pulse-c-heading--title-lg {
+  @include pulse-theme-typography-title-lg();
+}
+
+/**
    * Heading with title preset applied
    */
-  .pulse-c-heading--title {
-    @include pulse-theme-typography-title();
-  }
-  
-  /**
+.pulse-c-heading--title {
+  @include pulse-theme-typography-title();
+}
+
+/**
    * Heading with title-sm preset applied
    */
-  .pulse-c-heading--title-sm {
-    @include pulse-theme-typography-title-sm();
-  }
+.pulse-c-heading--title-sm {
+  @include pulse-theme-typography-title-sm();
+}
 
-  .pulse-c-heading--title-xs {
-    @include pulse-theme-typography-title-sm();
-    font-size: 1.25rem;
-  }
-  
+.pulse-c-heading--title-xs {
+  @include pulse-theme-typography-title-sm();
+  font-size: 1.25rem;
+}

@@ -25,8 +25,9 @@
     padding-bottom: calc(0.5rem - 3px);
     border-bottom: 3px solid transparent;
 
-    &:hover, &.pulse-c-primary-navigation-item--active  {
-        border-bottom: 3px solid var(--pulse-theme-color-content-knockout-brand);
+    &:hover,
+    &.pulse-c-primary-navigation-item--active {
+      border-bottom: 3px solid var(--pulse-theme-color-content-knockout-brand);
     }
   }
 }

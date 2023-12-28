@@ -34,15 +34,15 @@
   flex-shrink: 0;
 
   .pulse-c-alert--error & {
-      color: var(--pulse-theme-color-content-utility-error);
+    color: var(--pulse-theme-color-content-utility-error);
   }
 
   .pulse-c-alert--success & {
-      color: var(--pulse-theme-color-content-utility-success);
+    color: var(--pulse-theme-color-content-utility-success);
   }
 
   .pulse-c-alert--info & {
-      color: var(--pulse-theme-color-content-utility-information);
+    color: var(--pulse-theme-color-content-utility-information);
   }
   // This shouldn't be nested but leaving it for now as it will be replaced with a proper icon component.
   svg {

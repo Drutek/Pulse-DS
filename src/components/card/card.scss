@@ -1,51 +1,51 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 .pulse-c-card {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 .pulse-c-card--info {
-    border: 1px solid var(--pulse-color-neutral-300);
-    border-radius: 0.5rem;
-    padding: 1rem;
-    gap: 0;
+  border: 1px solid var(--pulse-color-neutral-300);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  gap: 0;
 }
 
 .pulse-c-card__header {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
 
-    .pulse-c-card--info & {
-        text-align: left;
-        flex-direction: row;
-        justify-content: space-between;
-        gap: 0;
-        align-items: flex-start;
-    }
+  .pulse-c-card--info & {
+    text-align: left;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+    align-items: flex-start;
+  }
 }
 
 .pulse-c-card__body {
-    margin-top: 0;
-    margin-bottom: 0;
-    @include pulse-theme-typography-body-sm;
+  margin-top: 0;
+  margin-bottom: 0;
+  @include pulse-theme-typography-body-sm;
 }
 
 .pulse-c-card__image {
-    display: none;
+  display: none;
 
-    .pulse-c-card--has-image & {
-        display: block;
-    }
+  .pulse-c-card--has-image & {
+    display: block;
+  }
 }
 
 .pulse-c-card__title {
-    .pulse-c-card--info & {
-        display: flex;
-        gap: 0.5rem;
-        align-items: center;
-    }
+  .pulse-c-card--info & {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
 }

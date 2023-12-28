@@ -46,7 +46,8 @@
   }
 }
 
-::slotted(svg), ::slotted(img) {
+::slotted(svg),
+::slotted(img) {
   max-width: 100%;
   height: auto;
 }

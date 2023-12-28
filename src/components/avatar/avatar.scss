@@ -1,24 +1,24 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 .pulse-c-avatar {
 }
 
 .pulse-c-avatar__image {
-    aspect-ratio: 1;
-    border-radius: 50%;
-    // add a shadow
-    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
-    /** make sure the avatar image fits the container */
-    object-fit: contain;
-    .pulse-c-avatar--small & {
-        width: 75px;
-    }
+  aspect-ratio: 1;
+  border-radius: 50%;
+  // add a shadow
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  /** make sure the avatar image fits the container */
+  object-fit: contain;
+  .pulse-c-avatar--small & {
+    width: 75px;
+  }
 
-    .pulse-c-avatar--medium & {
-        width: 200px;
-    }
+  .pulse-c-avatar--medium & {
+    width: 200px;
+  }
 
-    .pulse-c-avatar--large & {
-        width: 250px;
-    }
+  .pulse-c-avatar--large & {
+    width: 250px;
+  }
 }
