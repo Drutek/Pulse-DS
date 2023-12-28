@@ -4,10 +4,10 @@
 }
 
 .pulse-c-avatar__image {
+  aspect-ratio: 1;
+  border-radius: 50%;
   // add a shadow
   box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
-  aspect-ratio: 1;
-  border-radius: 50%;addashadowbox-shadow
   /** make sure the avatar image fits the container */
   object-fit: contain;
   .pulse-c-avatar--small & {

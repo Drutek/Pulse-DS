@@ -16,8 +16,6 @@
     "generate": "plop",
     "lint": "eslint --ext .js,.jsx,.ts,.tsx src && npm run prettier",
     "lint:fix": "npm run lint -- --fix",
-    "lint:css": "stylelint \"src/**/*.scss\" --config .stylelintrc.json",
-    "lint:css:fix": "npm run lint:css -- --fix",
     "prestorybook": "npm run style-dictionary",
     "prestorybook:test": "npm run build && npm run build-storybook",
     "preview": "vite preview",

@@ -17,11 +17,11 @@
 }
 
 .pulse-c-dropdown-button-item__link {
-  color: var(--pulse-color-grey-900);
-  display: block;
+  transition: padding-inline-start 0.2s ease-in-out;
   padding: 0.5rem;
   text-decoration: none;
-  transition: padding-inline-start 0.2s ease-in-out;
+  color: var(--pulse-color-grey-900);
+  display: block;
 
   &:hover {
     padding-inline-start: 1rem;

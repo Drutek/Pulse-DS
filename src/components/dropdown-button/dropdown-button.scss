@@ -1,64 +1,64 @@
 @import "../../tokens/head.scss";
 
 .pulse-c-dropdown-button {
+  display: inline-block;
+  box-shadow: var(--pulse-box-shadow-md);
+  position: relative;
   background: var(--pulse-color-neutral-white);
+  color: var(--pulse-theme-color-content-default);
   border: 1px solid var(--pulse-theme-color-content-default);
   border-radius: 8px;
-  box-shadow: var(--pulse-box-shadow-md);
-  color: var(--pulse-theme-color-content-default);
-  display: inline-block;
-  position: relative;
 }
 
 .pulse-c-dropdown-button--open {
   border-bottom: 0;
   border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
-  border-top: 1px solid var(--pulse-theme-color-content-default);
   box-shadow: unset;
+  border-top: 1px solid var(--pulse-theme-color-content-default);
 }
 
 .pulse-c-dropdown-button__button {
-  background: none;
   border: none;
-
-  line-height: 1 !important;
   padding: 0.5rem;
+  background: none;
 
   @include pulse-theme-typography-label;
+
+  line-height: 1 !important;
 }
 
 .pulse-c-dropdown-button__menu {
-  background: white;
   display: none;
-  margin: 0;
   padding: 0;
+  margin: 0;
   width: 100%;
+  background: white;
 
   .pulse-c-dropdown-button--open & {
-    border-bottom: 1px solid var(--pulse-theme-color-content-default);
-    border-bottom-left-radius: 0.25rem;
-    border-bottom-right-radius: 0.25rem;
+    display: block;
+    list-style: none;
+    position: absolute;
+    top: 100%;
 
     border-left: 1px solid var(--pulse-theme-color-content-default);
     border-right: 1px solid var(--pulse-theme-color-content-default);
+    border-bottom: 1px solid var(--pulse-theme-color-content-default);
+    border-bottom-left-radius: 0.25rem;
+    border-bottom-right-radius: 0.25rem;
     border-top: 1px solid var(--pulse-theme-color-content-default);
-    display: block;
-    left: -1px;
-    list-style: none;
-    min-width: fit-content;
-    position: absolute;
-    top: 100%;
     width: calc(100% + 2px);
+    min-width: fit-content;
+    left: -1px;
   }
 }
 
 .pulse-c-dropdown-button__menu-list {
-  box-shadow: var(--pulse-box-shadow-md);
+  padding: 0;
+  margin: 0;
+  list-style: none;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+  box-shadow: var(--pulse-box-shadow-md);
 }

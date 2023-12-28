@@ -10,11 +10,11 @@
 
 .pulse-c-accordion-panel__summary {
   @include pulse-theme-typography-headline-sm;
-  align-items: center;
-  cursor: pointer;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   list-style: none;
+  cursor: pointer;
   padding: 1rem 0.5rem;
 
   &:hover {

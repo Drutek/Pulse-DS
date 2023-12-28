@@ -24,8 +24,8 @@
 
 ::slotted(img),
 ::slotted(svg) {
-  height: auto;
   max-width: 100%;
+  height: auto;
 }
 
 .pulse-c-flush-image-layout-container__image {
@@ -49,6 +49,6 @@
 .pulse-c-flush-image-layout-container--align-right
   .pulse-c-flush-image-layout-container__content {
   grid-column: 1;
-  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2);
   padding-right: 0;
+  padding-left: calc((100vw - var(--pulse-l-max-width)) / 2);
 }

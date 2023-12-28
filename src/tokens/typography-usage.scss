@@ -9,36 +9,36 @@
 
 @mixin pulse-theme-typography-display($important: null) {
     font-family: var(--pulse-theme-typography-display-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-display-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-display-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-display-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-display-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-display-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-display-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-display-mobile-text-transform) $important;
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-display-font-family) $important;
-      font-size: var(--pulse-theme-typography-display-font-size) $important;
       font-weight: var(--pulse-theme-typography-display-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-display-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-display-font-size) $important;
       line-height: var(--pulse-theme-typography-display-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-display-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-display-text-transform) $important;
     }
   }
   
   @mixin pulse-theme-typography-display-sm($important: null) {
     font-family: var(--pulse-theme-typography-display-sm-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-display-sm-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-display-sm-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-display-sm-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-display-sm-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-display-sm-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-display-sm-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-display-sm-mobile-text-transform) $important;
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-display-sm-font-family) $important;
-      font-size: var(--pulse-theme-typography-display-sm-font-size) $important;
       font-weight: var(--pulse-theme-typography-display-sm-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-display-sm-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-display-sm-font-size) $important;
       line-height: var(--pulse-theme-typography-display-sm-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-display-sm-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-display-sm-text-transform) $important;
     }
   }
@@ -48,19 +48,19 @@
   //
   @mixin pulse-theme-typography-headline-lg($important: null) {
     font-family: var(--pulse-theme-typography-headline-lg-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-headline-lg-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-headline-lg-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-headline-lg-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-headline-lg-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-headline-lg-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-headline-lg-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-lg-mobile-text-transform) $important;
     text-wrap: var(--pulse-theme-typography-headline-lg-mobile-text-wrap);
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-lg-font-family) $important;
-      font-size: var(--pulse-theme-typography-headline-lg-font-size) $important;
       font-weight: var(--pulse-theme-typography-headline-lg-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-headline-lg-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-headline-lg-font-size) $important;
       line-height: var(--pulse-theme-typography-headline-lg-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-headline-lg-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-lg-text-transform) $important;
       text-wrap: var(--pulse-theme-typography-headline-lg-text-wrap);
     }
@@ -68,20 +68,20 @@
   
   @mixin pulse-theme-typography-headline($important: null) {
     font-family: var(--pulse-theme-typography-headline-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-headline-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-headline-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-headline-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-headline-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-headline-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-headline-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-mobile-text-transform) $important;
     text-wrap: var(--pulse-theme-typography-headline-mobile-text-wrap);
 
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-font-family) $important;
-      font-size: var(--pulse-theme-typography-headline-font-size) $important;
       font-weight: var(--pulse-theme-typography-headline-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-headline-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-headline-font-size) $important;
       line-height: var(--pulse-theme-typography-headline-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-headline-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-text-transform) $important;
       text-wrap: var(--pulse-theme-typography-headline-text-wrap);
     }
@@ -89,20 +89,20 @@
   
   @mixin pulse-theme-typography-headline-sm($important: null) {
     font-family: var(--pulse-theme-typography-headline-sm-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-headline-sm-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-headline-sm-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-headline-sm-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-headline-sm-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-headline-sm-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-headline-sm-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-headline-sm-mobile-text-transform) $important;
     text-wrap: var(--pulse-theme-typography-headline-sm-mobile-text-wrap);
     
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-headline-sm-font-family) $important;
-      font-size: var(--pulse-theme-typography-headline-sm-font-size) $important;
       font-weight: var(--pulse-theme-typography-headline-sm-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-headline-sm-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-headline-sm-font-size) $important;
       line-height: var(--pulse-theme-typography-headline-sm-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-headline-sm-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-headline-sm-text-transform) $important;
       text-wrap: var(--pulse-theme-typography-headline-sm-text-wrap);
     }
@@ -113,37 +113,37 @@
   //
   @mixin pulse-theme-typography-title-lg($important: null) {
     font-family: var(--pulse-theme-typography-title-lg-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-title-lg-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-title-lg-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-title-lg-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-title-lg-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-title-lg-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-title-lg-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-title-lg-mobile-text-transform) $important;
   
     @media all and (min-width: $pulse-bp-md) {
       font-family: var(--pulse-theme-typography-title-lg-font-family) $important;
-      font-size: var(--pulse-theme-typography-title-lg-font-size) $important;
       font-weight: var(--pulse-theme-typography-title-lg-font-weight) $important;
-      letter-spacing: var(--pulse-theme-typography-title-lg-letter-spacing) $important;
+      font-size: var(--pulse-theme-typography-title-lg-font-size) $important;
       line-height: var(--pulse-theme-typography-title-lg-line-height) $important;
+      letter-spacing: var(--pulse-theme-typography-title-lg-letter-spacing) $important;
       text-transform: var(--pulse-theme-typography-title-lg-text-transform) $important;
     }
   }
   
   @mixin pulse-theme-typography-title($important: null) {
     font-family: var(--pulse-theme-typography-title-font-family) $important;
-    font-size: var(--pulse-theme-typography-title-font-size) $important;
     font-weight: var(--pulse-theme-typography-title-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-title-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-title-font-size) $important;
     line-height: var(--pulse-theme-typography-title-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-title-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-title-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-title-sm($important: null) {
     font-family: var(--pulse-theme-typography-title-sm-font-family) $important;
-    font-size: var(--pulse-theme-typography-title-sm-font-size) $important;
     font-weight: var(--pulse-theme-typography-title-sm-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-title-sm-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-title-sm-font-size) $important;
     line-height: var(--pulse-theme-typography-title-sm-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-title-sm-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-title-sm-text-transform) $important;
   }
   
@@ -152,28 +152,28 @@
   //
   @mixin pulse-theme-typography-label-lg($important: null) {
     font-family: var(--pulse-theme-typography-label-lg-font-family) $important;
-    font-size: var(--pulse-theme-typography-label-lg-font-size) $important;
     font-weight: var(--pulse-theme-typography-label-lg-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-label-lg-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-label-lg-font-size) $important;
     line-height: var(--pulse-theme-typography-label-lg-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-label-lg-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-label-lg-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-label($important: null) {
     font-family: var(--pulse-theme-typography-label-font-family) $important;
-    font-size: var(--pulse-theme-typography-label-font-size) $important;
     font-weight: var(--pulse-theme-typography-label-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-label-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-label-font-size) $important;
     line-height: var(--pulse-theme-typography-label-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-label-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-label-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-label-sm($important: null) {
     font-family: var(--pulse-theme-typography-label-sm-font-family) $important;
-    font-size: var(--pulse-theme-typography-label-sm-font-size) $important;
     font-weight: var(--pulse-theme-typography-label-sm-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-label-sm-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-label-sm-font-size) $important;
     line-height: var(--pulse-theme-typography-label-sm-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-label-sm-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-label-sm-text-transform) $important;
   }
   
@@ -182,55 +182,55 @@
   //
   @mixin pulse-theme-typography-body-lg($important: null) {
     font-family: var(--pulse-theme-typography-body-lg-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-lg-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-lg-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-lg-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-lg-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-body-lg-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-lg-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-lg-mobile-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-body-lg-bold($important: null) {
     font-family: var(--pulse-theme-typography-body-lg-bold-mobile-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-lg-bold-mobile-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-lg-bold-mobile-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-lg-bold-mobile-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-lg-bold-mobile-font-size) $important;
     line-height: var(--pulse-theme-typography-body-lg-bold-mobile-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-lg-bold-mobile-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-lg-bold-mobile-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-body($important: null) {
     font-family: var(--pulse-theme-typography-body-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-font-size) $important;
     line-height: var(--pulse-theme-typography-body-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-body-bold($important: null) {
     font-family: var(--pulse-theme-typography-body-bold-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-bold-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-bold-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-bold-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-bold-font-size) $important;
     line-height: var(--pulse-theme-typography-body-bold-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-bold-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-bold-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-body-sm($important: null) {
     font-family: var(--pulse-theme-typography-body-sm-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-sm-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-sm-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-sm-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-sm-font-size) $important;
     line-height: var(--pulse-theme-typography-body-sm-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-sm-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-sm-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-body-sm-bold($important: null) {
     font-family: var(--pulse-theme-typography-body-sm-bold-font-family) $important;
-    font-size: var(--pulse-theme-typography-body-sm-bold-font-size) $important;
     font-weight: var(--pulse-theme-typography-body-sm-bold-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-body-sm-bold-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-body-sm-bold-font-size) $important;
     line-height: var(--pulse-theme-typography-body-sm-bold-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-body-sm-bold-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-body-sm-bold-text-transform) $important;
   }
   
@@ -238,19 +238,19 @@
   
   @mixin pulse-theme-typography-meta($important: null) {
     font-family: var(--pulse-theme-typography-meta-font-family) $important;
-    font-size: var(--pulse-theme-typography-meta-font-size) $important;
     font-weight: var(--pulse-theme-typography-meta-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-meta-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-meta-font-size) $important;
     line-height: var(--pulse-theme-typography-meta-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-meta-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-meta-text-transform) $important;
   }
   
   @mixin pulse-theme-typography-meta-sm($important: null) {
     font-family: var(--pulse-theme-typography-meta-sm-font-family) $important;
-    font-size: var(--pulse-theme-typography-meta-sm-font-size) $important;
     font-weight: var(--pulse-theme-typography-meta-sm-font-weight) $important;
-    letter-spacing: var(--pulse-theme-typography-meta-sm-letter-spacing) $important;
+    font-size: var(--pulse-theme-typography-meta-sm-font-size) $important;
     line-height: var(--pulse-theme-typography-meta-sm-line-height) $important;
+    letter-spacing: var(--pulse-theme-typography-meta-sm-letter-spacing) $important;
     text-transform: var(--pulse-theme-typography-meta-sm-text-transform) $important;
   }
   
@@ -259,7 +259,7 @@
 
 @mixin pulse-theme-typography-link($important: null) {
   font-family: var(--pulse-font-family-primary) $important;
-  font-size: var(--pulse-font-size-13) $important;
   font-weight: var(--pulse-font-weight-700) $important;
+  font-size: var(--pulse-font-size-13) $important;
   text-transform: var(--pulse-text-transform-uppercase) $important;
 }
