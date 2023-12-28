@@ -32,7 +32,7 @@
   border-radius: 0.5rem;
   border: 1px solid rgba(38, 50, 56, 0.33);
   width: 100%;
-  padding: 1.5rem;
+  padding: 1rem;
   @include pulse-theme-typography-label;
   font-weight: normal;
   // hide the default dropdown arrow
@@ -42,7 +42,7 @@
   // Add a custom arrow
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath stroke='%233E4C59' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
-  background-position: right 1.5rem center;
+  background-position: right 1rem center;
   background-size: 1rem;
 }
 
