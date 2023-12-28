@@ -14,7 +14,7 @@
     "chromatic": "npx chromatic",
     "dev": "concurrently \"npm run storybook\" \"npm run tsc:watch\"",
     "generate": "plop",
-    "lint": "eslint --ext .js,.jsx,.ts,.tsx src && npm run prettier",
+    "lint": "eslint --ext .js,.jsx,.ts,.tsx src && npm run prettier && npm run stylelint",
     "lint:fix": "npm run lint -- --fix",
     "prestorybook": "npm run style-dictionary",
     "prestorybook:test": "npm run build && npm run build-storybook",
