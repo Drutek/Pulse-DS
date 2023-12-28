@@ -9,8 +9,11 @@
 .pulse-c-breadcrumb__link {
     color: var(--pulse-color-neutral-800);
     text-decoration: none;
-    padding-bottom: 4px;
+    padding-bottom: 1.5px;
     border-bottom: 2px solid var(--pulse-theme-color-content-knockout-brand);
+    &:hover {
+        color: var(--pulse-theme-color-content-knockout-brand);
+    }
 }
 
 :host {
