@@ -1,33 +1,33 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 .pulse-c-grid {
-    display: grid;
-    gap: 2rem;
-    grid-template-columns: 1fr;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
 }
 
 .pulse-c-grid--1up {
-    grid-template-columns: 1fr;
+  grid-template-columns: 1fr;
 }
 
 .pulse-c-grid--2up {
-    @media (min-width: $pulse-bp-md) {
-        grid-template-columns: 1fr 1fr;
-    }
+  @media (min-width: $pulse-bp-md) {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .pulse-c-grid--3up {
-    @media (min-width: $pulse-bp-md) {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
+  @media (min-width: $pulse-bp-md) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
 }
 
 .pulse-c-grid--compact {
-    gap: 1rem;
+  gap: 1rem;
 }
 
 // This is to stop grid blowout.
 ::slotted(*) {
-    display: block;
-    min-width: 0;
+  display: block;
+  min-width: 0;
 }

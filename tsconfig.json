@@ -25,7 +25,7 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
 
-    "outDir": "dist",
+    "outDir": "dist"
   },
-  "include": ["src/components/**/*.ts", "declarations.d.ts"],
+  "include": ["src/components/**/*.ts", "declarations.d.ts"]
 }
