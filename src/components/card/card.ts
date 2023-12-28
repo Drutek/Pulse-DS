@@ -35,13 +35,19 @@ export class PulseCard extends LitElement {
         <div class="pulse-c-card__image">
           <slot name="image"></slot>
         </div>
-        <div class="pulse-c-card__title">
-          <slot name="pre:title"></slot>
-          <pulse-heading
-            variant="${this.variant == "info" ? "title-xs" : "title"}"
-            tagname="h2"
-            >${this.title}</pulse-heading
-          ><slot name="post:title"></slot>
+
+        <div class="pulse-c-card__heading">
+          <div class="pulse-c-card__kicker">
+            <slot name="kicker"></slot>
+          </div>
+          <div class="pulse-c-card__title">
+            <slot name="pre:title"></slot>
+            <pulse-heading
+              variant="${this.variant == "info" ? "title-xs" : "title"}"
+              tagname="h2"
+              >${this.title}</pulse-heading
+            ><slot name="post:title"></slot>
+          </div>
         </div>
         <slot name="actions"></slot>
       </div>
