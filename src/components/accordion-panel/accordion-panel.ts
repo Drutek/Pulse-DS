@@ -11,12 +11,6 @@ export class PulseAccordionPanel extends LitElement {
   @property()
   size: "standard" | "small" = "standard";
 
-  @property({ type: String })
-  noContent = "No content available";
-
-  @query("slot:not([name])")
-  defaultSlot!: HTMLSlotElement;
-
   @query("details")
   details!: HTMLDetailsElement;
 
@@ -96,21 +90,6 @@ export class PulseAccordionPanel extends LitElement {
     return this.details.animate(keyframes, timing);
   }
 
-  firstUpdated() {
-    this.hasContentSlot = this.assignedTemplateSlots();
-  }
-
-  // Method to check if the slot is empty
-  assignedTemplateSlots() {
-    const availableSlot = this.defaultSlot;
-    if (availableSlot) {
-      return availableSlot.assignedNodes({ flatten: true })?.some((n) => {
-        return n.nodeName !== "#text";
-      });
-    }
-    return false;
-  }
-
   render() {
     const classes = {
       "pulse-c-accordion-panel": true,
@@ -145,7 +124,6 @@ export class PulseAccordionPanel extends LitElement {
         </summary>
         <div class="pulse-c-accordion-panel__content">
           <slot></slot>
-          ${!this.hasContentSlot ? html`<p>${this.noContent}</p>` : ``}
         </div>
       </details>
     `;

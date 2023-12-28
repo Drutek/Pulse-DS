@@ -75,18 +75,6 @@ export const AccordionSmaller: Story = {
     </pulse-accordion>`,
 };
 
-export const AccordionEmpty: Story = {
-  render: () =>
-    html`<pulse-accordion>
-      <pulse-accordion-panel>
-        <span slot="heading">No content default prop</span>
-      </pulse-accordion-panel>
-      <pulse-accordion-panel noContent="pleaseee add content">
-        <span slot="heading">No content custom message</span>
-      </pulse-accordion-panel>
-    </pulse-accordion>`,
-};
-
 Primary.play = async ({ canvasElement }) => {
   const accordionOne = canvasElement.querySelector(
     "pulse-accordion-panel:nth-child(1)",
