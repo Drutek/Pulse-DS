@@ -1,4 +1,4 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 /*------------------------------------*\
     #LAYOUT CONTAINER
 \*------------------------------------*/
@@ -9,11 +9,11 @@
  *    and centers the container
  */
 .pulse-c-layout-container {
-  width: 100%;
-  max-width: var(--pulse-l-max-width);
-  padding-right: 16px;
-  padding-left: 16px;
   margin: 0 auto;
+  max-width: var(--pulse-l-max-width);
+  padding-left: 16px;
+  padding-right: 16px;
+  width: 100%;
 }
 
 .pulse-c-layout-container--sm {
