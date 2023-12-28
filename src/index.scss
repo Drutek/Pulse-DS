@@ -4,43 +4,43 @@
 @import "./tokens/utilities.scss";
 @font-face {
   font-family: "Majer";
-  src: url("./fonts/Majer.woff2");
   font-weight: 400;
+  src: url("./fonts/Majer.woff2");
 }
 
 // import the geist variable font from the geist directory in the fonts directory
 // @font-face {
-//     font-family: 'Geist';
-//     src: url('./fonts/geist/GeistVF.woff2');
-//     font-weight: 400 700;
-//     font-style: normal;
-//     font-display: swap;
+//     font-family: 'Geist';font-family
+//     src: url('./fonts/geist/GeistVF.woff2');src
+//     font-weight: 400 700;font-weight
+//     font-style: normal;font-style
+//     font-display: swap;font-display
 // }
 
 @font-face {
+  font-display: swap;
   font-family: "Geist";
-  src: url("./fonts/geist/Geist-Thin.woff2");
   font-weight: 200;
-  font-display: swap;
+  src: url("./fonts/geist/Geist-Thin.woff2");
 }
 
 @font-face {
+  font-display: swap;
   font-family: "Geist";
-  src: url("./fonts/geist/Geist-Regular.woff2");
   font-weight: 400;
-  font-display: swap;
+  src: url("./fonts/geist/Geist-Regular.woff2");
 }
 
 @font-face {
+  font-display: swap;
   font-family: "Geist";
-  src: url("./fonts/geist/Geist-Medium.woff2");
   font-weight: 500;
-  font-display: swap;
+  src: url("./fonts/geist/Geist-Medium.woff2");
 }
 
 @font-face {
-  font-family: "Geist";
-  src: url("./fonts/geist/Geist-Bold.woff2");
-  font-weight: 700;
   font-display: swap;
+  font-family: "Geist";
+  font-weight: 700;
+  src: url("./fonts/geist/Geist-Bold.woff2");
 }

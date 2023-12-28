@@ -6,10 +6,10 @@
 }
 
 .pulse-c-breadcrumb__link {
-  color: var(--pulse-color-neutral-800);
-  text-decoration: none;
-  padding-bottom: 4px;
   border-bottom: 2px solid var(--pulse-theme-color-content-knockout-brand);
+  color: var(--pulse-color-neutral-800);
+  padding-bottom: 4px;
+  text-decoration: none;
 }
 
 :host {

@@ -1,26 +1,26 @@
 @import "../../tokens/head.scss";
 .pulse-c-button {
-  display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 14px 32px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
   font-weight: 700;
-  cursor: pointer;
-  transition: all 0.2s ease-in-out;
-  text-transform: uppercase;
   gap: 8px;
-  text-decoration: none;
-  border-radius: 8px;
-  border: 1px solid transparent;
+  justify-content: center;
   line-height: 1;
+  padding: 14px 32px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
 }
 
 .pulse-c-button--primary {
   background: var(--pulse-theme-color-content-default);
-  color: var(--pulse-color-neutral-white);
   border: 1px solid var(--pulse-theme-color-content-default);
+  color: var(--pulse-color-neutral-white);
   &:hover {
     background: darken(#263238, 5%);
   }
@@ -36,24 +36,24 @@
 
 .pulse-c-button--secondary {
   background: var(--pulse-color-neutral-white);
-  color: var(--pulse-theme-color-content-default);
   border: 1px solid var(--pulse-theme-color-content-default);
   border-radius: 8px;
+  color: var(--pulse-theme-color-content-default);
   &:hover {
     background: darken(#ffffff, 5%);
   }
 }
 
 .pulse-c-button--lg {
-  padding: 28px 58px;
-  font-size: 20px;
   font-family: --var(--pulse-font-family-secondary);
-  max-height: 74px; // Not sure how to handle this right with the icon.
+  font-size: 20px;
+  max-height: 74px;
+  padding: 28px 58px; // Not sure how to handle this right with the icon.
 }
 
 .pulse-c-button--full-width {
-  width: 100%;
   text-align: center;
+  width: 100%;
 }
 
 .pulse-c-button--bare {

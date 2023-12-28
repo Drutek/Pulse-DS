@@ -2,29 +2,29 @@
 /* fallback */
 :host {
   align-items: center;
-  pointer-events: none;
   display: flex;
   justify-content: center;
+  pointer-events: none;
 }
 .material-symbols-outlined {
-  font-family: "Material Symbols Outlined";
-  font-weight: normal;
-  font-style: normal;
-  font-size: 24px;
-  line-height: 1;
-  letter-spacing: normal;
-  text-transform: none;
+  direction: ltr;
   display: inline-block;
+  font-family: "Material Symbols Outlined";
+  -webkit-font-feature-settings: "liga";
+  font-size: 24px;
+  -webkit-font-smoothing: antialiased;
+  font-style: normal;
+  font-weight: normal;
+  letter-spacing: normal;
+  line-height: 1;
+  text-transform: none;
   white-space: nowrap;
   word-wrap: normal;
-  direction: ltr;
-  -webkit-font-feature-settings: "liga";
-  -webkit-font-smoothing: antialiased;
 }
 
 .pulse-c-icon {
-  pointer-events: none;
   color: inherit;
+  pointer-events: none;
   visibility: hidden;
 }
 

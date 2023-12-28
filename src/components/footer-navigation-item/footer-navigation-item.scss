@@ -16,14 +16,14 @@
   @include pulse-theme-typography-link;
 
   .pulse-c-footer-navigation-item__link {
-    display: block;
-    @include pulse-theme-typography-label-sm;
-    color: var(--pulse-theme-color-content-default);
-    text-transform: uppercase;
-    text-decoration: none;
-    padding-right: 0.5rem;
-    padding-bottom: calc(0.5rem - 3px);
     border-bottom: 3px solid transparent;
+    color: var(--pulse-theme-color-content-default);
+    display: block;
+    padding-bottom: calc(0.5rem - 3px);
+    padding-right: 0.5rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    @include pulse-theme-typography-label-sm;
 
     &:hover,
     &.pulse-c-primary-navigation-item--active {

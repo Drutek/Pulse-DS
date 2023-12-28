@@ -6,11 +6,11 @@
 
 .pulse-c-footer {
   display: grid;
+  gap: 3.125rem;
   grid-template-areas:
     "left right"
     "bottom bottom";
   grid-template-columns: 1fr 1fr;
-  gap: 3.125rem;
 
   @media (max-width: $pulse-bp-md) {
     grid-template-areas:
@@ -45,9 +45,9 @@
 }
 
 .pulse-c-footer__left {
-  grid-area: left;
-  display: flex;
   align-items: flex-end;
+  display: flex;
+  grid-area: left;
 }
 
 .pulse-c-footer__right {

@@ -2,13 +2,13 @@
 
 .pulse-c-alert {
   @include pulse-theme-typography-body-sm;
-  display: flex;
   align-items: top;
+  background: var(--pulse-color-neutral-white);
   border: 2px solid var(--pulse-color-neutral-700);
   border-radius: 0.5rem;
-  padding: 1rem;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  background: var(--pulse-color-neutral-white);
+  display: flex;
+  padding: 1rem;
 }
 
 .pulse-c-alert--info {
@@ -28,10 +28,10 @@
 }
 
 .pulse-c-alert__icon {
+  flex-shrink: 0;
+  height: 30px;
   margin-right: 1rem;
   width: 30px;
-  height: 30px;
-  flex-shrink: 0;
 
   .pulse-c-alert--error & {
     color: var(--pulse-theme-color-content-utility-error);
