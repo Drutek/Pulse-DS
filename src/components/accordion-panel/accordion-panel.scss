@@ -18,9 +18,15 @@
   padding: 0.75rem;
   border-radius: 0.5rem 0.5rem 0 0;
 
-  &:hover,
+  &:hover {
+    background-color: var(--pulse-color-neutral-100);
+    border-radius: 0.5rem;
+  }
+
   .pulse-c-accordion-panel--open & {
     background-color: var(--pulse-color-neutral-100);
+    border-bottom: 1px solid var(--pulse-color-neutral-200);
+    border-radius: 0.5rem 0.5rem 0 0;
   }
 
   // smaller header
