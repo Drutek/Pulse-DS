@@ -4,9 +4,9 @@
 }
 
 .pulse-c-avatar__image {
-  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
   aspect-ratio: 1;
   border-radius: 50%;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
   object-fit: contain;
   .pulse-c-avatar--small & {
     width: 75px;
