@@ -2,9 +2,9 @@
 
 .pulse-c-badge {
   @include pulse-theme-typography-label-sm;
-  padding: 0.25rem 0.5rem;
   border-radius: 0.25rem;
   display: inline-block;
+  padding: 0.25rem 0.5rem;
 }
 .pulse-c-badge--info {
   background-color: var(--pulse-color-other-blue);

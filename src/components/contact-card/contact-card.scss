@@ -1,13 +1,13 @@
 @import "../../tokens/head.scss";
 .pulse-c-contact-card {
-  padding-left: 0;
   display: flex;
   gap: 0.75rem;
+  padding-left: 0;
   &::before {
-    content: "";
-    border: 2px solid var(--pulse-theme-color-content-knockout-brand);
     background-color: var(--pulse-theme-color-content-knockout-brand);
+    border: 2px solid var(--pulse-theme-color-content-knockout-brand);
     border-radius: 0.75rem;
+    content: "";
   }
 }
 
