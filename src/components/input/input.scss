@@ -1,17 +1,17 @@
 @import "../../tokens/head.scss";
 
 .pulse-c-input {
-  border-radius: 0.5rem;
-  border: 1px solid rgba(38, 50, 56, 0.33);
-  width: 100%;
-  padding: 1rem;
   @include pulse-theme-typography-label;
+  border: 1px solid rgba(38, 50, 56, 0.33);
+  border-radius: 0.5rem;
   font-weight: normal;
+  padding: 1rem;
+  width: 100%;
 }
 
 .pulse-c-input__label {
   @include pulse-theme-typography-label;
-  margin-bottom: 1rem;
   display: block;
   font-weight: normal;
+  margin-bottom: 1rem;
 }
