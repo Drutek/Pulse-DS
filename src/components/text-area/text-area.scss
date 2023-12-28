@@ -1,17 +1,17 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 .pulse-c-text-area {
-    border-radius: 0.5rem;
-    border: 1px solid rgba(38, 50, 56, 0.33);
-    width: 100%;
-    padding: 1.5rem 3rem;
-    @include pulse-theme-typography-label;
-    font-weight: normal;
+  border: 1px solid rgba(38, 50, 56, 0.33);
+  border-radius: 0.5rem;
+  font-weight: normal;
+  padding: 1.5rem 3rem;
+  width: 100%;
+  @include pulse-theme-typography-label;
 }
 
 .pulse-c-text-area__label {
-    @include pulse-theme-typography-label;
-    margin-bottom: 1rem;
-    display: block;
-    font-weight: normal;
+  @include pulse-theme-typography-label;
+  display: block;
+  font-weight: normal;
+  margin-bottom: 1rem;
 }

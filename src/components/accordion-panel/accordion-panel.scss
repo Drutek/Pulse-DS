@@ -5,20 +5,17 @@
   border-radius: 0.5rem;
   &.pulse-c-accordion-panel--animating {
     overflow: hidden;
-  
   }
 }
 
 .pulse-c-accordion-panel__summary {
   @include pulse-theme-typography-headline-sm;
+  align-items: center;
+  cursor: pointer;
   display: flex;
   justify-content: space-between;
-  align-items: center;
   list-style: none;
-  cursor: pointer;
   padding: 1rem 0.5rem;
-
-
 
   &:hover {
     background-color: var(--pulse-color-neutral-100);
@@ -31,12 +28,12 @@
 }
 
 .pulse-c-accordion-panel__arrow-image {
-  transition: transform 0.250s ease-in-out;
+  transition: transform 0.25s ease-in-out;
   .pulse-c-accordion-panel--open & {
     transform: rotate(180deg);
   }
 }
 
 .pulse-c-accordion-panel__summary::-webkit-details-marker {
-  display:none;
+  display: none;
 }
