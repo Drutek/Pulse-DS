@@ -1,18 +1,17 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
 .pulse-c-field-note {
-    @include pulse-theme-typography-label-sm;
+  @include pulse-theme-typography-label-sm;
 }
 
-
 .pulse-c-field-note--error {
-    color: var(--pulse-theme-color-content-utility-error);
+  color: var(--pulse-theme-color-content-utility-error);
 }
 
 .pulse-c-field-note--warning {
-    color: var(--pulse-theme-color-content-utility-warning);
+  color: var(--pulse-theme-color-content-utility-warning);
 }
 
 .pulse-c-field-note--success {
-    color: var(--pulse-theme-color-content-utility-success);
+  color: var(--pulse-theme-color-content-utility-success);
 }

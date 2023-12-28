@@ -1,43 +1,56 @@
-@import '../../tokens/head.scss';
+@import "../../tokens/head.scss";
 
-.pulse-c-dialog-card {
-
-}
+// .pulse-c-dialog-card {}
 
 .container {
-    width: 100%; /* Adjust to your desired size or match the SVG's dimensions */
-    background-image: url('data:image/svg+xml, <svg width="701" height="442" viewBox="0 0 701 442" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M117.644 30.1123C122.849 13.3913 138.325 1.99988 155.837 1.99988H660.657C687.624 1.99988 706.864 28.1392 698.85 53.8874L588.356 408.887C583.151 425.608 567.675 437 550.163 437H45.3429C18.3763 437 -0.864095 410.861 7.15005 385.112L117.644 30.1123Z" fill="%23DB45A8"/><path d="M664.451 2.41992C514.281 3.59992 326.161 4.32992 175.801 4.64992C171.691 4.49992 162.371 4.55992 158.411 4.58992C154.781 4.60992 151.101 5.02992 147.661 6.25992C123.801 15.2799 108.651 48.2899 99.661 71.1899C93.981 85.4599 89.671 100.32 85.191 115.18C76.241 171.8 26.301 324.01 8.63095 382.51C6.44095 389.87 4.55095 397.26 4.65095 404.62C4.54095 420.64 17.721 430.26 32.091 434.23C43.131 437.83 54.581 435.95 65.981 435.14C77.801 434.66 89.451 434.77 101.221 436.22C108.711 437.43 116.281 436.78 124.161 436.68C133.731 436.59 319.191 437.47 333.611 437.45C379.891 437.62 473.461 438.39 519.761 438.68C400.921 440.08 232.141 439.69 112.591 441.05C108.691 441.18 104.601 440.89 100.711 440.38C93.131 439.47 85.451 439.17 77.751 439.19C65.961 438.81 54.591 441.22 42.761 440.71C34.721 440.09 26.861 437.77 19.631 434.16C8.05095 428.38 0.0309525 417.99 0.000952505 404.7C-0.139047 396.48 1.90095 388.64 4.09095 381.17L57.631 202.87L80.521 113.76C87.261 91.4999 93.791 68.6199 105.191 48.0599C115.841 29.4399 129.741 4.21992 152.221 0.459922C159.071 -0.420078 168.851 0.229922 175.811 0.189922C326.201 0.569922 514.221 1.18992 664.441 2.41992H664.451Z" fill="%23263238"/></svg>');
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    background-size: 100% 100%;
-    padding-bottom: 2rem;
-    background-repeat: no-repeat;
-  }
-  
-  .content {
-    width: 100%; 
-    max-height: 80%;  /* Adjust based on your needs */
-    background-color: #FFFFFF;  /* White background */
-    border-radius: 40px;  /* More rounded corners for the inset */
-    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);  /* Subtle shadow for depth */
-    padding: 2rem;
-    padding-right: 75px;
-    overflow:hidden;
-    margin-top: 1rem;
-  }
-  .inner-content {
-    overflow-y: auto;
-    max-height: 400px;
-    position: relative;
-    margin-bottom: 1rem;
-  }
-  
-  
-  .avatar {
+  align-items: center;
+  background-image: url('data:image/svg+xml, <svg width="701" height="442" viewBox="0 0 701 442" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M117.644 30.1123C122.849 13.3913 138.325 1.99988 155.837 1.99988H660.657C687.624 1.99988 706.864 28.1392 698.85 53.8874L588.356 408.887C583.151 425.608 567.675 437 550.163 437H45.3429C18.3763 437 -0.864095 410.861 7.15005 385.112L117.644 30.1123Z" fill="%23DB45A8"/><path d="M664.451 2.41992C514.281 3.59992 326.161 4.32992 175.801 4.64992C171.691 4.49992 162.371 4.55992 158.411 4.58992C154.781 4.60992 151.101 5.02992 147.661 6.25992C123.801 15.2799 108.651 48.2899 99.661 71.1899C93.981 85.4599 89.671 100.32 85.191 115.18C76.241 171.8 26.301 324.01 8.63095 382.51C6.44095 389.87 4.55095 397.26 4.65095 404.62C4.54095 420.64 17.721 430.26 32.091 434.23C43.131 437.83 54.581 435.95 65.981 435.14C77.801 434.66 89.451 434.77 101.221 436.22C108.711 437.43 116.281 436.78 124.161 436.68C133.731 436.59 319.191 437.47 333.611 437.45C379.891 437.62 473.461 438.39 519.761 438.68C400.921 440.08 232.141 439.69 112.591 441.05C108.691 441.18 104.601 440.89 100.711 440.38C93.131 439.47 85.451 439.17 77.751 439.19C65.961 438.81 54.591 441.22 42.761 440.71C34.721 440.09 26.861 437.77 19.631 434.16C8.05095 428.38 0.0309525 417.99 0.000952505 404.7C-0.139047 396.48 1.90095 388.64 4.09095 381.17L57.631 202.87L80.521 113.76C87.261 91.4999 93.791 68.6199 105.191 48.0599C115.841 29.4399 129.741 4.21992 152.221 0.459922C159.071 -0.420078 168.851 0.229922 175.811 0.189922C326.201 0.569922 514.221 1.18992 664.441 2.41992H664.451Z" fill="%23263238"/></svg>');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 2rem;
+  position: relative;
+  width: 100%; /* Adjust to your desired size or match the SVG's dimensions */
+}
+
+.content {
+  --pulse-theme-typography-body-font-size: 90%;
+  --pulse-theme-typography-body-line-height: 145%;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid white;
+  border-radius: 40px;
+  box-shadow: rgba(118, 118, 118, 0.2) 0px 0px 15px 5px;
+  height: 100%;
+  margin-top: 1rem;
+  max-height: 85%;
+  overflow: hidden;
+  padding: 1.3rem 1.6rem;
+  position: relative;
+  width: 100%;
+
+  &::after {
+    background: linear-gradient(to bottom, transparent, white);
+    bottom: 1rem;
+    content: "";
+    height: 70px;
+    left: 0;
     position: absolute;
-    right:0;
-    top:20px;
-    z-index:2;
+    width: 100%;
   }
+}
+
+.inner-content {
+  height: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 10px 0 20px;
+  position: relative;
+}
+
+.avatar {
+  position: absolute;
+  right: -3px;
+  top: 1px;
+  z-index: 2;
+}
