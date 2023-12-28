@@ -10,13 +10,13 @@
 
 .pulse-c-accordion-panel__summary {
   @include pulse-theme-typography-headline-sm;
+  align-items: center;
+  border-radius: 0.5rem 0.5rem 0 0;
+  cursor: pointer;
   display: flex;
   justify-content: space-between;
-  align-items: center;
   list-style: none;
-  cursor: pointer;
   padding: 0.75rem;
-  border-radius: 0.5rem 0.5rem 0 0;
 
   &:hover {
     background-color: var(--pulse-color-neutral-100);

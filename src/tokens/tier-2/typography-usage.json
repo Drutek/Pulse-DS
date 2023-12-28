@@ -111,14 +111,11 @@
         "font-weight": {
           "value": "{theme.typography.headline-lg.font-weight}"
         },
-        "font-size": {
-          "value": "{font-size.48}"
+        "letter-spacing": {
+          "value": "-1.5px"
         },
         "line-height": {
           "value": "{line-height.48}"
-        },
-        "letter-spacing": {
-          "value": "-1.5px"
         },
         "text-transform": {
           "value": "{theme.typography.headline-lg.text-transform}"
