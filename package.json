@@ -60,7 +60,7 @@
     "react-dom": "^18.2.0",
     "sass": "^1.69.6",
     "storybook": "^7.6.6",
-    "style-dictionary": "^3.8.0",
+    "style-dictionary": "^3.9.1",
     "stylelint": "^16.1.0",
     "stylelint-order": "^6.0.4",
     "typescript": "^5.0.2",
