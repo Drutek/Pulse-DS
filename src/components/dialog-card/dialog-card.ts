@@ -25,7 +25,6 @@ export class PulseDialogCard extends LitElement {
     const target = event.target as HTMLElement;
     const isAtBottom =
       target.scrollHeight - target.scrollTop === target.clientHeight;
-
     this.isAtBottom = isAtBottom;
   }
 
@@ -36,7 +35,6 @@ export class PulseDialogCard extends LitElement {
   }
 
   render() {
-    console.log("render");
     const classes = {
       "pulse-c-dialog-card": true,
       "pulse-c-dialog-card--scroll-at-bottom": this.isAtBottom,
