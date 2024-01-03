@@ -11,8 +11,11 @@ export class PulseBreadcrumb extends LitElement {
   @property({ type: String })
   href?: string = "";
 
-  @property({ type: String })
-  title?: string = "";
+  @query("slot")
+  defaultSlot!: HTMLSlotElement;
+
+  get title() {
+    return this.defaultSlot?.assignedNodes()[0]?.textContent ?? "";
   }
 
   render() {
@@ -22,10 +25,7 @@ export class PulseBreadcrumb extends LitElement {
 
     return html`<li class="${classMap(classes)}">
       ${this.href
-        ? html`<a
-            class="pulse-c-breadcrumb__link"
-            href="${this.href}"
-          >
+        ? html`<a class="pulse-c-breadcrumb__link" href="${this.href}">
             <slot>${this.title}</slot>
           </a>`
         : html`<span><slot>${this.title}</slot></span>`}
