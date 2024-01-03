@@ -25,11 +25,10 @@ export class PulseBreadcrumb extends LitElement {
         ? html`<a
             class="pulse-c-breadcrumb__link"
             href="${this.href}"
-            title="${this.title}"
           >
-            <slot></slot>
+            <slot>${this.title}</slot>
           </a>`
-        : html`<span title="${this.title}"><slot></slot></span>`}
+        : html`<span><slot>${this.title}</slot></span>`}
     </li>`;
   }
 }
