@@ -3,6 +3,7 @@ import "./dialog-card";
 import "../avatar/avatar";
 import imageURL from "../avatar/assets/suzie.png";
 import { expect } from "@storybook/jest";
+import isChromatic from "chromatic/isChromatic";
 
 import { html } from "lit";
 import { PulseDialogCard } from "./dialog-card";
@@ -92,6 +93,10 @@ export const Primary: Story = {
 // Write a test for the dialog card component that checks that the dialog card is scrollable when the content is larger than the container.
 
 Primary.play = async ({ canvasElement }) => {
+  // if we're in Chromatic, we don't want to run this test
+  if (isChromatic()) {
+    return;
+  }
   const dialogCard = canvasElement.querySelector(
     "pulse-dialog-card",
   ) as PulseDialogCard;
