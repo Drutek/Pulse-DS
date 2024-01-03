@@ -29,14 +29,18 @@
   position: relative;
   width: 100%;
 
-  &::after {
-    background: linear-gradient(to bottom, transparent, white);
-    bottom: 1rem;
-    content: "";
-    height: 70px;
-    left: 0;
-    position: absolute;
-    width: 100%;
+  /** This is a little complex and I think it can be simplified */
+  .pulse-c-dialog-card--scrollable:not(.pulse-c-dialog-card--scroll-at-bottom)
+    & {
+    &::after {
+      background: linear-gradient(to bottom, transparent, white);
+      bottom: 1rem;
+      content: "";
+      height: 70px;
+      left: 0;
+      position: absolute;
+      width: 100%;
+    }
   }
 }
 
