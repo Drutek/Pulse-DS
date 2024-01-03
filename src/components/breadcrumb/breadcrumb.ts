@@ -11,12 +11,8 @@ export class PulseBreadcrumb extends LitElement {
   @property({ type: String })
   href?: string = "";
 
-  @query("slot")
-  defaultSlot!: HTMLSlotElement;
-
-  get title() {
-    return this.defaultSlot?.assignedNodes()[0]?.textContent ?? "";
-  }
+  @property({ type: String })
+  title?: string = "";
   }
 
   render() {
