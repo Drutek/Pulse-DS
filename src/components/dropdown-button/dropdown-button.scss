@@ -1,5 +1,11 @@
 @import "../../tokens/head.scss";
 
+:root {
+  display: block;
+  position: relative;
+  z-index: 10;
+}
+
 .pulse-c-dropdown-button {
   background: var(--pulse-color-neutral-white);
   border: 1px solid var(--pulse-theme-color-content-default);
@@ -16,12 +22,14 @@
   border-bottom-right-radius: 0;
   border-top: 1px solid var(--pulse-theme-color-content-default);
   box-shadow: unset;
+  position: relative;
+  z-index: 5;
 }
 
 .pulse-c-dropdown-button__button {
   background: none;
   border: none;
-
+  cursor: pointer;
   line-height: 1 !important;
   padding: 0.5rem;
 
@@ -39,8 +47,8 @@
     border-bottom: 1px solid var(--pulse-theme-color-content-default);
     border-bottom-left-radius: 0.25rem;
     border-bottom-right-radius: 0.25rem;
-
     border-left: 1px solid var(--pulse-theme-color-content-default);
+
     border-right: 1px solid var(--pulse-theme-color-content-default);
     border-top: 1px solid var(--pulse-theme-color-content-default);
     display: block;

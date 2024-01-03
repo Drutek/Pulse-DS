@@ -179,10 +179,6 @@ export const Primary: Story = {
     </pulse-card>`,
 };
 
-// export const Info: Story = () => ({
-//   render: () => html``;
-// });
-
 export const Info: Story = {
   render: () =>
     html`<pulse-card variant="info" title="Pulse App">
