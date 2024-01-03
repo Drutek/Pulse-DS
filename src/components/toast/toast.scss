@@ -7,9 +7,10 @@
   box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
   isolation: isolate;
   max-width: fit-content;
-  padding: 0.5rem;
+  padding: 0.75rem;
   position: fixed;
   z-index: 1000;
+
   @media (min-width: $pulse-bp-md) {
     max-width: 400px;
   }
@@ -32,17 +33,17 @@
 }
 
 .pulse-c-toast--dismissable {
-  padding-right: 48px;
+  padding-right: 32px;
 }
 
 .pulse-c-toast--top-right {
-  right: 1rem;
-  top: 1rem;
+  right: 0.75rem;
+  top: 0.75rem;
 }
 
 .pulse-c-toast--top-left {
-  left: 1rem;
-  top: 1rem;
+  left: 0.75rem;
+  top: 0.75rem;
 }
 
 .pulse-c-toast--bottom-right {
