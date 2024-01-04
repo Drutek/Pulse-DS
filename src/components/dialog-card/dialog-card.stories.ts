@@ -2,8 +2,11 @@ import type { Meta, StoryObj } from "@storybook/web-components";
 import "./dialog-card";
 import "../avatar/avatar";
 import imageURL from "../avatar/assets/suzie.png";
+import { expect } from "@storybook/jest";
+import isChromatic from "chromatic/isChromatic";
 
 import { html } from "lit";
+import { PulseDialogCard } from "./dialog-card";
 
 const meta: Meta = {
   component: "pulse-dialog-card",
@@ -85,4 +88,44 @@ export const Primary: Story = {
         Suzy 🌷
       </p></pulse-dialog-card
     >`,
+};
+
+// Write a test for the dialog card component that checks that the dialog card is scrollable when the content is larger than the container.
+
+Primary.play = async ({ canvasElement }) => {
+  // if we're in Chromatic, we don't want to run this test
+  if (isChromatic()) {
+    return;
+  }
+  const dialogCard = canvasElement.querySelector(
+    "pulse-dialog-card",
+  ) as PulseDialogCard;
+  const componentWrapper = dialogCard.shadowRoot?.querySelector(
+    ".pulse-c-dialog-card",
+  ) as HTMLElement;
+  const content = dialogCard.shadowRoot?.querySelector(
+    ".inner-content",
+  ) as HTMLElement;
+  const container = dialogCard.shadowRoot?.querySelector(
+    ".container",
+  ) as HTMLElement;
+  // check that the dialog card is scrollable
+  expect(content.scrollHeight).toBeGreaterThan(container.clientHeight);
+  // Check it has a class of pulse-c-dialog-card--scrollable
+  expect(
+    componentWrapper.classList.contains("pulse-c-dialog-card--scrollable"),
+  ).toBe(true);
+  // Wait for the component to update
+  await dialogCard.updateComplete;
+  // Wait 300ms for the animation to finish
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  // Now scroll to the bottom and check that the dialog card has a class of pulse-c-dialog-card--scroll-at-bottom
+  content.scrollTop = content.scrollHeight - content.clientHeight;
+  // Wait for the component to update
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  expect(
+    componentWrapper.classList.contains(
+      "pulse-c-dialog-card--scroll-at-bottom",
+    ),
+  ).toBe(true);
 };
