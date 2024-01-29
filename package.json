@@ -61,7 +61,7 @@
     "sass": "^1.69.6",
     "storybook": "^7.6.6",
     "style-dictionary": "^3.9.2",
-    "stylelint": "^16.1.0",
+    "stylelint": "^16.2.0",
     "stylelint-order": "^6.0.4",
     "typescript": "^5.0.2",
     "vite": "^5.0.12",
