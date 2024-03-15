@@ -72,3 +72,10 @@ export const mixedButtons: Story = {
       </pulse-button>
     </pulse-button-group>`,
 };
+export const NarrowButtonGroup: Story = {
+  render: () =>
+    html`<pulse-button-group isNarrow>
+      <pulse-button variant="primary" text="Narrow Button 1"></pulse-button>
+      <pulse-button variant="secondary" text="Narrow Button 2"></pulse-button>
+    </pulse-button-group>`,
+};
