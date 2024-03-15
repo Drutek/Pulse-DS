@@ -14,7 +14,7 @@ export class PulseButton extends PulseFormElement {
   variant: "primary" | "secondary" | "danger" = "primary";
 
   @property()
-  size: "lg" | "md" | "sm" = "md";
+  size: "lg" | "md" | "sm" | "xs" = "md";
 
   @property({ type: Boolean })
   fullWidth: boolean;

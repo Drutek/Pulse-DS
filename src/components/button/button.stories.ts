@@ -92,3 +92,46 @@ export const Danger: Story = {
   render: () =>
     html`<pulse-button variant="danger" text="Delete"></pulse-button>`,
 };
+
+export const Small: Story = {
+  render: () =>
+    html`<pulse-button
+      variant="primary"
+      size="sm"
+      text="Small Button"
+    ></pulse-button>`,
+};
+
+export const Medium: Story = {
+  render: () =>
+    html`<pulse-button
+      variant="primary"
+      size="md"
+      text="Medium Button"
+    ></pulse-button>`,
+};
+
+export const ExtraSmall: Story = {
+  render: () =>
+    html`<pulse-button
+      variant="primary"
+      size="xs"
+      text="Extra Small Button"
+    ></pulse-button>`,
+};
+
+export const Large: Story = {
+  render: () =>
+    html`<pulse-button
+      variant="primary"
+      size="lg"
+      text="Large Button"
+    ></pulse-button>`,
+};
+
+export const IconOnlyEdit: Story = {
+  render: () =>
+    html`<pulse-button variant="primary" size="xs" aria-label="Edit">
+      <pulse-icon slot="icon" icon="edit"></pulse-icon>
+    </pulse-button>`,
+};
