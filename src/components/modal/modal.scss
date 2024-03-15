@@ -1,0 +1,36 @@
+@import "../../tokens/head.scss";
+
+.pulse-c-modal {
+  background-color: var(--pulse-color-neutral-700);
+  display: none;
+  height: 100%;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.pulse-c-modal__content {
+  background-color: var(--pulse-color-neutral-100);
+  border: 0.25rem solid var(--pulse-theme-color-content-knockout-brand);
+  border-radius: 5px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  left: 50%;
+  max-width: calc(100% - 40px);
+  min-width: 300px;
+  padding: 20px;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.pulse-c-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 2rem;
+}
+
+.pulse-c-modal--open {
+  display: block;
+}
