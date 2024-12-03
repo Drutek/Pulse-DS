@@ -1,5 +1,5 @@
 import { LitElement, html, unsafeCSS } from "lit";
-import { customElement, query, state } from "lit/decorators.js";
+import { customElement, query, state, property } from "lit/decorators.js";
 import { classMap } from "lit/directives/class-map.js";
 
 import style from "./accordion-panel.scss?inline";
@@ -7,6 +7,9 @@ import style from "./accordion-panel.scss?inline";
 @customElement("pulse-accordion-panel")
 export class PulseAccordionPanel extends LitElement {
   static styles = unsafeCSS(style);
+
+  @property()
+  size: "standard" | "small" = "standard";
 
   @query("details")
   details!: HTMLDetailsElement;
@@ -22,6 +25,9 @@ export class PulseAccordionPanel extends LitElement {
 
   @state()
   animation!: Animation;
+
+  @state()
+  hasContentSlot = false;
 
   handleClick(event: PointerEvent): void {
     event.preventDefault();
@@ -89,6 +95,7 @@ export class PulseAccordionPanel extends LitElement {
       "pulse-c-accordion-panel": true,
       "pulse-c-accordion-panel--open": this.isOpen,
       "pulse-c-accordion-panel--animating": this.isAnimating,
+      [`pulse-c-accordion-panel--${this.size}`]: true,
     };
 
     const toggleSvg = () =>
@@ -112,11 +119,11 @@ export class PulseAccordionPanel extends LitElement {
             class="pulse-c-accordion-panel__arrow ${this.isOpen
               ? "open"
               : "closed"}"
-            >${toggleSvg()}</span
-          >
+            >${toggleSvg()}
+          </span>
         </summary>
         <div class="pulse-c-accordion-panel__content">
-          <slot>content</slot>
+          <slot></slot>
         </div>
       </details>
     `;

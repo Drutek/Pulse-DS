@@ -51,6 +51,30 @@ export const Primary: Story = {
     </pulse-accordion>`,
 };
 
+export const AccordionSmaller: Story = {
+  render: () =>
+    html`<pulse-accordion>
+      <pulse-accordion-panel size="small">
+        <span slot="heading">Smaller Heading</span>
+        <p>
+          lorem ipsum lorem ipsumlorem ipsumlorem ipsum lorem ipsum lorem ipsum
+          lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem
+          ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum
+          lorem ipsum lorem ipsum lorem ipsum
+        </p>
+      </pulse-accordion-panel>
+      <pulse-accordion-panel size="small">
+        <span slot="heading">Smaller Heading</span>
+        <p>
+          lorem ipsum lorem ipsumlorem ipsumlorem ipsum lorem ipsum lorem ipsum
+          lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem
+          ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum
+          lorem ipsum lorem ipsum lorem ipsum
+        </p>
+      </pulse-accordion-panel>
+    </pulse-accordion>`,
+};
+
 Primary.play = async ({ canvasElement }) => {
   const accordionOne = canvasElement.querySelector(
     "pulse-accordion-panel:nth-child(1)",

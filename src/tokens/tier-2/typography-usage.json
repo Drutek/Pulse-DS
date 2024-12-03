@@ -111,14 +111,11 @@
         "font-weight": {
           "value": "{theme.typography.headline-lg.font-weight}"
         },
-        "font-size": {
-          "value": "{font-size.48}"
+        "letter-spacing": {
+          "value": "-1.5px"
         },
         "line-height": {
           "value": "{line-height.48}"
-        },
-        "letter-spacing": {
-          "value": "-1.5px"
         },
         "text-transform": {
           "value": "{theme.typography.headline-lg.text-transform}"
@@ -214,6 +211,29 @@
         },
         "text-transform": {
           "value": "{theme.typography.headline-sm.text-transform}"
+        },
+        "text-wrap": {
+          "value": "balance"
+        }
+      },
+      "headline-xs": {
+        "font-family": {
+          "value": "{font-family.primary}"
+        },
+        "font-weight": {
+          "value": "{font-weight.600}"
+        },
+        "font-size": {
+          "value": "{font-size.16}"
+        },
+        "line-height": {
+          "value": "{line-height.20}"
+        },
+        "letter-spacing": {
+          "value": "normal"
+        },
+        "text-transform": {
+          "value": "none"
         },
         "text-wrap": {
           "value": "balance"
