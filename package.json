@@ -54,7 +54,7 @@
     "http-server": "^14.1.1",
     "netcat": "^1.5.0",
     "playwright": "^1.39.0",
-    "plop": "^4.0.0",
+    "plop": "^4.0.1",
     "prettier": "^3.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
